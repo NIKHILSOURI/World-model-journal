@@ -1,0 +1,1542 @@
+{
+ "tool": "screening-desk-3",
+ "schema": 2,
+ "kind": "decisions",
+ "phase": "agreement",
+ "reviewer_id": "Nikhil",
+ "reviewer_slot": 1,
+ "set": "agreement",
+ "corpus_name": "agreement_sample_133.ris",
+ "corpus_size": 133,
+ "criteria_source": "built-in",
+ "exported_at": "2026-10-29T02:30:00.532Z",
+ "decisions": [
+  {
+   "corpus_id": "S138",
+   "title": "MODEL BASED REINFORCEMENT LEARNING FOR ATARI",
+   "decision": "include",
+   "codes": [
+    "I1",
+    "I2",
+    "I3",
+    "I4",
+    "I5",
+    "I6"
+   ],
+   "reason": "SimPLe learns to predict Atari frames from actions, allowing the agent to train inside its learned game model.",
+   "ts": "2026-10-27T15:40:24.547Z"
+  },
+  {
+   "corpus_id": "I139",
+   "title": "Unity3D Serious Game Engine for High Fidelity Virtual Reality Training of Remotely-Operated Vehicle Pilot",
+   "decision": "exclude",
+   "codes": [
+    "E3"
+   ],
+   "reason": "This is a manually built Unity VR simulator for training ROV pilots, rather than a learned environment model.",
+   "ts": "2026-10-27T15:54:41.454Z"
+  },
+  {
+   "corpus_id": "I080",
+   "title": "End-to-End Learning of Deep Visuomotor Policy for Needle Picking",
+   "decision": "exclude",
+   "codes": [
+    "E6"
+   ],
+   "reason": "Although it uses a Dreamer-based world model, the application is robotic needle picking in surgery, outside the game and virtual-world scope.",
+   "ts": "2026-10-27T16:00:37.232Z"
+  },
+  {
+   "corpus_id": "S423",
+   "title": "Modeling Cyber Attacks and Resource Optimization for Enhancing Cyber Resilience",
+   "decision": "exclude",
+   "codes": [
+    "E5",
+    "E6"
+   ],
+   "reason": "The paper proposes a cyber-resilience framework but leaves empirical testing for future work.",
+   "ts": "2026-10-27T16:06:33.655Z"
+  },
+  {
+   "corpus_id": "I122",
+   "title": "On the Influence of the Supine Posture on Simulation Sickness in Virtual Reality",
+   "decision": "exclude",
+   "codes": [
+    "E6"
+   ],
+   "reason": "This VR study examines simulation sickness in users; it does not develop or evaluate a world model.",
+   "ts": "2026-10-27T16:15:18.994Z"
+  },
+  {
+   "corpus_id": "S306",
+   "title": "PMA-DRL: A parallel model-augmented framework for deep reinforcement learning algorithms",
+   "decision": "include",
+   "codes": [
+    "I1",
+    "I2",
+    "I3",
+    "I4",
+    "I5",
+    "I6"
+   ],
+   "reason": "An ensemble of learned dynamics models predicts transitions to support reinforcement learning, with experiments on Atari games.",
+   "ts": "2026-10-27T16:26:55.358Z"
+  },
+  {
+   "corpus_id": "S457",
+   "title": "Vrbox: A virtual reality augmented sandbox for immersive playfulness, creativity and exploration",
+   "decision": "exclude",
+   "codes": [
+    "E3"
+   ],
+   "reason": "The VR sandbox responds to depth-sensor input, but it does not learn a model of how the environment changes.",
+   "ts": "2026-10-27T16:31:30.472Z"
+  },
+  {
+   "corpus_id": "S181",
+   "title": "Planning Rational Behavior of Cognitive Semiotic Agents in a Dynamic Environment",
+   "decision": "exclude",
+   "codes": [
+    "E3"
+   ],
+   "reason": "Its sign-based world representation supports symbolic planning, not learned generative simulation.",
+   "ts": "2026-10-27T16:35:57.291Z"
+  },
+  {
+   "corpus_id": "S102",
+   "title": "Neural signatures of reinforcement learning correlate with strategy adoption during spatial navigation",
+   "decision": "exclude",
+   "codes": [
+    "E6"
+   ],
+   "reason": "The focus is on brain activity during human spatial navigation, rather than computational world-model learning.",
+   "ts": "2026-10-27T16:53:44.186Z"
+  },
+  {
+   "corpus_id": "I195",
+   "title": "Towards Dynamic World Model Generation with Monocular Video",
+   "decision": "include",
+   "codes": [
+    "I1",
+    "I2",
+    "I3",
+    "I4",
+    "I5"
+   ],
+   "reason": "The method reconstructs editable 3D scenes from monocular video, which could support agent simulation. However, the use of real-world UAV footage needs checking against E6.",
+   "ts": "2026-10-29T02:27:32.192Z"
+  },
+  {
+   "corpus_id": "I092",
+   "title": "Tutorial Sessions",
+   "decision": "exclude",
+   "codes": [
+    "E1",
+    "E5"
+   ],
+   "reason": "This entry lists tutorial sessions and is not a research paper.",
+   "ts": "2026-10-27T17:09:36.702Z"
+  },
+  {
+   "corpus_id": "S239",
+   "title": "Dyn-O: Building Structured World Models with Object-Centric Representations",
+   "decision": "include",
+   "codes": [
+    "I1",
+    "I2",
+    "I3",
+    "I4",
+    "I5",
+    "I6"
+   ],
+   "reason": "Dyn-O learns an object-centred world representation from pixels and predicts future states in Procgen games.",
+   "ts": "2026-10-27T17:19:08.470Z"
+  },
+  {
+   "corpus_id": "I097",
+   "title": "Deductive Reinforcement Learning for Visual Autonomous Urban Driving Navigation",
+   "decision": "exclude",
+   "codes": [
+    "E6"
+   ],
+   "reason": "The environment model is designed for autonomous urban driving in CARLA, which falls outside the review's scope.",
+   "ts": "2026-10-27T17:32:19.710Z"
+  },
+  {
+   "corpus_id": "S278",
+   "title": "Global Lighting Based on Functionally Defined Surfaces and Voxels in Real Time Using a GPU",
+   "decision": "exclude",
+   "codes": [
+    "E6"
+   ],
+   "reason": "The work addresses real-time global illumination in graphics rendering, without a learned world model.",
+   "ts": "2026-10-27T17:42:25.435Z"
+  },
+  {
+   "corpus_id": "S055",
+   "title": "MA2MB: Multi-agent mutual-advising model-based reinforcement learning for pursuit and evasion games",
+   "decision": "include",
+   "codes": [
+    "I1",
+    "I2",
+    "I3",
+    "I4",
+    "I5"
+   ],
+   "reason": "The paper uses a world model for imagined planning in multi-agent pursuit and evasion. I would need to check whether its three environments are games or robotics scenarios.",
+   "ts": "2026-10-29T02:28:01.866Z"
+  },
+  {
+   "corpus_id": "S173",
+   "title": "The neural architecture of theory-based reinforcement learning",
+   "decision": "exclude",
+   "codes": [
+    "E6"
+   ],
+   "reason": "This is an fMRI study of how people learn Atari-style games, not a study of learned environment simulation.",
+   "ts": "2026-10-27T17:58:49.090Z"
+  },
+  {
+   "corpus_id": "I263",
+   "title": "Domain-Specific Probabilistic Programming with Multiverse Explorer",
+   "decision": "exclude",
+   "codes": [
+    "E3",
+    "E6"
+   ],
+   "reason": "The driving scenarios are simulated using a causal graph and Monte Carlo sampling, not a learned world model.",
+   "ts": "2026-10-27T18:08:54.801Z"
+  },
+  {
+   "corpus_id": "S063",
+   "title": "Model-Based Reinforcement Learning with Automated Planning for Network Management",
+   "decision": "exclude",
+   "codes": [
+    "E6"
+   ],
+   "reason": "This application of model-based reinforcement learning concerns network management rather than games or virtual worlds.",
+   "ts": "2026-10-27T18:19:42.278Z"
+  },
+  {
+   "corpus_id": "S004",
+   "title": "Accurate and Efficient World Modeling with Masked Latent Transformer",
+   "decision": "include",
+   "codes": [
+    "I1",
+    "I2",
+    "I3",
+    "I4",
+    "I5",
+    "I6"
+   ],
+   "reason": "EMERALD uses a transformer world model to generate imagined trajectories for agent training in Crafter, similar in approach to Dreamer-style agents.",
+   "ts": "2026-10-28T02:34:21.713Z"
+  },
+  {
+   "corpus_id": "I225",
+   "title": "UniFuture: A 4D Driving World Model for Future Generation and Perception",
+   "decision": "exclude",
+   "codes": [
+    "E6"
+   ],
+   "reason": "The model focuses on real-world autonomous driving datasets such as nuScenes and Waymo, outside the target domain.",
+   "ts": "2026-10-28T02:49:05.268Z"
+  },
+  {
+   "corpus_id": "S486",
+   "title": "Efficient Reinforcement Learning for StarCraft by Abstract Forward Models and Transfer Learning",
+   "decision": "exclude",
+   "codes": [
+    "E3"
+   ],
+   "reason": "The StarCraft II forward model is designed by hand as a simplified 'thought-game', rather than learned from experience.",
+   "ts": "2026-10-28T02:59:17.151Z"
+  },
+  {
+   "corpus_id": "S369",
+   "title": "Open-world reasoning for service robots",
+   "decision": "exclude",
+   "codes": [
+    "E6"
+   ],
+   "reason": "This uses a knowledge-base representation for a real service robot, not a learned game or virtual-world simulator.",
+   "ts": "2026-10-28T03:04:05.434Z"
+  },
+  {
+   "corpus_id": "I146",
+   "title": "Gesture-Based Model of Mixed Reality Human-Computer Interface",
+   "decision": "exclude",
+   "codes": [
+    "E5",
+    "E6"
+   ],
+   "reason": "The paper describes a gesture-controlled mixed-reality interface at a conceptual level and does not report an evaluation.",
+   "ts": "2026-10-28T03:13:04.936Z"
+  },
+  {
+   "corpus_id": "S422",
+   "title": "Invisible Dynamic Mechanic Adjustment in Virtual Reality Games",
+   "decision": "exclude",
+   "codes": [
+    "E3"
+   ],
+   "reason": "The VR game adjusts mechanics using fixed rules and a player-knowledge tracker; it does not learn environment dynamics.",
+   "ts": "2026-10-28T03:26:00.895Z"
+  },
+  {
+   "corpus_id": "S371",
+   "title": "Task-aware world model learning with meta weighting via bi-level optimization",
+   "decision": "include",
+   "codes": [
+    "I1",
+    "I2",
+    "I3",
+    "I4",
+    "I5",
+    "I6"
+   ],
+   "reason": "TEMPO studies how to train a world model for model-based reinforcement learning and includes experiments on Atari and DMC.",
+   "ts": "2026-10-28T03:37:33.675Z"
+  },
+  {
+   "corpus_id": "I205",
+   "title": "Towards a Multivariate Scoring Metric for the Evaluation of Simulation Scenarios in Automated Driving",
+   "decision": "exclude",
+   "codes": [
+    "E3",
+    "E6"
+   ],
+   "reason": "The contribution is a scoring metric for automated-driving simulation scenarios, not a learned game-world model.",
+   "ts": "2026-10-28T03:46:52.237Z"
+  },
+  {
+   "corpus_id": "S406",
+   "title": "AI-Driven Personalized Fall Prevention for Older Adults",
+   "decision": "exclude",
+   "codes": [
+    "E1",
+    "E5",
+    "E6"
+   ],
+   "reason": "This is a short research proposal about fall prevention for older adults, without the required empirical study.",
+   "ts": "2026-10-28T04:01:22.899Z"
+  },
+  {
+   "corpus_id": "S480",
+   "title": "Review of Video Games & Simulation in Computer Science Education",
+   "decision": "exclude",
+   "codes": [
+    "E1",
+    "E6"
+   ],
+   "reason": "The article reviews uses of video games in computer science education rather than presenting a learned world model.",
+   "ts": "2026-10-28T04:13:11.513Z"
+  },
+  {
+   "corpus_id": "S125",
+   "title": "Industrial Robotic Intelligence Simulation in Metaverse Scenes",
+   "decision": "exclude",
+   "codes": [
+    "E3"
+   ],
+   "reason": "The metaverse digital-twin scene is hand-built. Reinforcement learning optimises a robot's route but does not learn the environment itself.",
+   "ts": "2026-10-28T04:19:52.138Z"
+  },
+  {
+   "corpus_id": "S444",
+   "title": "Vehicle Dynamics Embedded World Models for Autonomous Driving",
+   "decision": "exclude",
+   "codes": [
+    "E6"
+   ],
+   "reason": "Although a Dreamer-based world model is used, the application is autonomous driving rather than an in-scope game or virtual world.",
+   "ts": "2026-10-28T04:25:16.262Z"
+  },
+  {
+   "corpus_id": "S433",
+   "title": "Learning Knowledge Graph-based World Models of Textual Environments",
+   "decision": "include",
+   "codes": [
+    "I1",
+    "I2",
+    "I3",
+    "I4",
+    "I5",
+    "I6"
+   ],
+   "reason": "A transformer predicts how the knowledge graph of a text-based game changes in response to player or agent actions.",
+   "ts": "2026-10-28T04:29:16.372Z"
+  },
+  {
+   "corpus_id": "S358",
+   "title": "Long-Context State-Space Video World Models",
+   "decision": "include",
+   "codes": [
+    "I1",
+    "I2",
+    "I3",
+    "I4",
+    "I5",
+    "I6"
+   ],
+   "reason": "The action-conditioned diffusion model predicts game video over time and incorporates long-term memory, with Minecraft and Memory Maze evaluations.",
+   "ts": "2026-10-28T04:34:29.942Z"
+  },
+  {
+   "corpus_id": "S062",
+   "title": "Integrated world modeling theory expanded: Implications for the future of consciousness",
+   "decision": "exclude",
+   "codes": [
+    "E5",
+    "E6"
+   ],
+   "reason": "Here 'world model' refers to a theory of consciousness, not a model trained to simulate an interactive environment.",
+   "ts": "2026-10-28T04:42:28.963Z"
+  },
+  {
+   "corpus_id": "I058",
+   "title": "Enhancing Scalability in Reinforcement Learning for Open Spaces",
+   "decision": "exclude",
+   "codes": [
+    "E1",
+    "E5"
+   ],
+   "reason": "This is a broad discussion of reinforcement learning in open-ended environments rather than an evaluated world-model method.",
+   "ts": "2026-10-28T04:54:32.600Z"
+  },
+  {
+   "corpus_id": "I228",
+   "title": "Toxic Comment Detection and Suggestion System",
+   "decision": "exclude",
+   "codes": [
+    "E6"
+   ],
+   "reason": "The paper is about detecting toxic comments and does not address virtual environment modelling.",
+   "ts": "2026-10-28T04:59:46.938Z"
+  },
+  {
+   "corpus_id": "S240",
+   "title": "Multi-Agent Model-Based Reinforcement Learning with Joint State-Action Learned Embeddings",
+   "decision": "include",
+   "codes": [
+    "I1",
+    "I2",
+    "I3",
+    "I4",
+    "I5",
+    "I6"
+   ],
+   "reason": "A variational autoencoder-based world model generates imagined rollouts for multi-agent learning, evaluated in StarCraft II micromanagement.",
+   "ts": "2026-10-28T05:07:23.923Z"
+  },
+  {
+   "corpus_id": "S029",
+   "title": "Promptable Game Models: Text-guided Game Simulation via Masked Diffusion Models",
+   "decision": "include",
+   "codes": [
+    "I1",
+    "I2",
+    "I3",
+    "I4",
+    "I5",
+    "I6"
+   ],
+   "reason": "Promptable Game Models simulates games from action and text prompts, with examples including Tennis and Minecraft.",
+   "ts": "2026-10-28T05:15:27.108Z"
+  },
+  {
+   "corpus_id": "S490",
+   "title": "UNBOUNDED: A GENERATIVE INFINITE GAME OF CHARACTER LIFE SIMULATION",
+   "decision": "include",
+   "codes": [
+    "I1",
+    "I2",
+    "I3",
+    "I4",
+    "I5",
+    "I6"
+   ],
+   "reason": "Unbounded uses language and image generation models to produce an ongoing game world that responds to player interactions.",
+   "ts": "2026-10-28T05:28:26.792Z"
+  },
+  {
+   "corpus_id": "S231",
+   "title": "Dynamic Neural Network Training for Self-Driving Cars in Generative Virtual Environments",
+   "decision": "exclude",
+   "codes": [
+    "E3",
+    "E6"
+   ],
+   "reason": "The study generates driving scenes from OpenStreetMap data, so the setting is outside the review's game-world scope.",
+   "ts": "2026-10-28T05:35:25.251Z"
+  },
+  {
+   "corpus_id": "I134",
+   "title": "Learning Robotic Policy with Imagined Transition: Mitigating the Trade-Off Between Robustness and Optimality",
+   "decision": "exclude",
+   "codes": [
+    "E6"
+   ],
+   "reason": "The learned imagined-transition model is used for quadruped locomotion, a robotics application rather than a game or virtual world.",
+   "ts": "2026-10-28T06:02:07.087Z"
+  },
+  {
+   "corpus_id": "I071",
+   "title": "Towards a multi-agent reinforcement learning approach for joint sensing and sharing in cognitive radio networks",
+   "decision": "exclude",
+   "codes": [
+    "E1",
+    "E6"
+   ],
+   "reason": "This is a review of multi-agent reinforcement learning for cognitive radio networks, not an eligible environment model study.",
+   "ts": "2026-10-28T06:12:57.321Z"
+  },
+  {
+   "corpus_id": "S324",
+   "title": "From Text to Space: Mapping Abstract Spatial Models in LLMs During a Grid-World Navigation Task",
+   "decision": "exclude",
+   "codes": [
+    "E4"
+   ],
+   "reason": "The authors probe spatial representations within an LLM during grid-world navigation, but do not train it to predict environment transitions.",
+   "ts": "2026-10-28T06:18:57.996Z"
+  },
+  {
+   "corpus_id": "S153",
+   "title": "ROS-based navigation in unknown environment with TangentBug Algorithm: issues of practical usage",
+   "decision": "exclude",
+   "codes": [
+    "E3",
+    "E6"
+   ],
+   "reason": "TangentBug is a conventional path-planning method tested with Gazebo robots; no learned environment model is involved.",
+   "ts": "2026-10-28T06:26:09.287Z"
+  },
+  {
+   "corpus_id": "S142",
+   "title": "Model-based or model-free, a review of approaches in reinforcement learning",
+   "decision": "exclude",
+   "codes": [
+    "E1"
+   ],
+   "reason": "This short article compares model-based and model-free reinforcement learning approaches without presenting a primary evaluation.",
+   "ts": "2026-10-28T06:39:19.201Z"
+  },
+  {
+   "corpus_id": "S261",
+   "title": "EDELINE: Enhancing Memory in Diffusion-based World Models via Linear-Time Sequence Modeling",
+   "decision": "include",
+   "codes": [
+    "I1",
+    "I2",
+    "I3",
+    "I4",
+    "I5",
+    "I6"
+   ],
+   "reason": "EDELINE uses a diffusion world model to predict future observations and is tested on Atari 100k, Crafter and ViZDoom.",
+   "ts": "2026-10-28T06:46:21.451Z"
+  },
+  {
+   "corpus_id": "I086",
+   "title": "AnimeGamer: Infinite Anime Life Simulation with Next Game State Prediction",
+   "decision": "include",
+   "codes": [
+    "I1",
+    "I2",
+    "I3",
+    "I4",
+    "I5",
+    "I6"
+   ],
+   "reason": "AnimeGamer uses a multimodal language model to predict the next game state from player instructions and render the result as video.",
+   "ts": "2026-10-28T06:58:50.406Z"
+  },
+  {
+   "corpus_id": "I111",
+   "title": "From Crystallized Adaptivity to Fluid Adaptivity in Deep Reinforcement Learning — Insights from Biological Systems on Adaptive Flexibility",
+   "decision": "exclude",
+   "codes": [
+    "E1",
+    "E5"
+   ],
+   "reason": "The paper discusses adaptive flexibility in reinforcement learning through biological analogies rather than reporting a world-model experiment.",
+   "ts": "2026-10-28T07:04:09.207Z"
+  },
+  {
+   "corpus_id": "S154",
+   "title": "Singulation of objects in cluttered environment using dynamic estimation of physical properties",
+   "decision": "exclude",
+   "codes": [
+    "E3",
+    "E6"
+   ],
+   "reason": "Object singulation is handled with an analytical physics simulator for robots, not a learned virtual-world model.",
+   "ts": "2026-10-28T07:10:40.204Z"
+  },
+  {
+   "corpus_id": "S097",
+   "title": "Model-Based DRL for Task Scheduling in Dynamic Environments for Cognitive Multifunction Radar",
+   "decision": "exclude",
+   "codes": [
+    "E6"
+   ],
+   "reason": "The MuZero-style latent model schedules radar tasks; the application is radar management rather than an interactive game world.",
+   "ts": "2026-10-28T07:18:05.536Z"
+  },
+  {
+   "corpus_id": "S415",
+   "title": "STEP-UP: Enabling Low-Cost IMU Sensors to Predict the Type of Dementia During Everyday Stair Climbing",
+   "decision": "exclude",
+   "codes": [
+    "E6"
+   ],
+   "reason": "The study predicts dementia type from motion-sensor readings and is unrelated to world-model simulation.",
+   "ts": "2026-10-28T07:28:43.519Z"
+  },
+  {
+   "corpus_id": "S460",
+   "title": "Variational Causal Dynamics: Discovering Modular World Models from Interventions",
+   "decision": "include",
+   "codes": [
+    "I1",
+    "I2",
+    "I3",
+    "I4",
+    "I5"
+   ],
+   "reason": "The paper learns a causal latent model that predicts observations, but the abstract only says 'simulated environments'. I would check whether these are games or virtual worlds.",
+   "ts": "2026-10-29T02:28:15.333Z"
+  },
+  {
+   "corpus_id": "S489",
+   "title": "Multiagent Model-based Credit Assignment for Continuous Control",
+   "decision": "exclude",
+   "codes": [
+    "E6"
+   ],
+   "reason": "The experiments involve multi-agent MuJoCo locomotion, which is continuous-control robotics rather than the target setting.",
+   "ts": "2026-10-28T07:47:07.868Z"
+  },
+  {
+   "corpus_id": "S081",
+   "title": "When Boston Isn’t Boston: Useful Lies of Reconstructive Game Models",
+   "decision": "exclude",
+   "codes": [
+    "E3",
+    "E6"
+   ],
+   "reason": "This qualitative study examines historically reconstructed cities in Assassin's Creed III; the models are hand-built, not learned.",
+   "ts": "2026-10-28T07:51:56.104Z"
+  },
+  {
+   "corpus_id": "S294",
+   "title": "DYNAMIC UPDATE-TO-DATA RATIO: MINIMIZING WORLD MODEL OVERFITTING",
+   "decision": "include",
+   "codes": [
+    "I1",
+    "I2",
+    "I3",
+    "I4",
+    "I5",
+    "I6"
+   ],
+   "reason": "The method improves how DreamerV2's world model is trained, with evaluation on Atari 100k and DMC.",
+   "ts": "2026-10-28T07:55:56.191Z"
+  },
+  {
+   "corpus_id": "I238",
+   "title": "Towards Scalable P&ID Digitization: Evaluating Open-World Object Detectors for Symbol Recognition in P&ID Digitization Workflows",
+   "decision": "exclude",
+   "codes": [
+    "E6"
+   ],
+   "reason": "The research recognises symbols in P&ID diagrams using object detection; it does not model interactive worlds.",
+   "ts": "2026-10-28T08:07:07.316Z"
+  },
+  {
+   "corpus_id": "S126",
+   "title": "Peer-to-peer energy trading: A review of the literature",
+   "decision": "exclude",
+   "codes": [
+    "E1",
+    "E6"
+   ],
+   "reason": "This is a literature review of peer-to-peer energy trading and is outside the topic.",
+   "ts": "2026-10-28T08:19:30.105Z"
+  },
+  {
+   "corpus_id": "S165",
+   "title": "A Model of Virtual Learning Environments Using Micro-Lecture, MOODLE, and SLOODLE",
+   "decision": "exclude",
+   "codes": [
+    "E6"
+   ],
+   "reason": "Moodle and SLOODLE are used to design a virtual learning environment, not to train a world model.",
+   "ts": "2026-10-28T08:35:35.220Z"
+  },
+  {
+   "corpus_id": "S315",
+   "title": "Impact of an Endovascular Simulator and Video Games on Medical Student Procedural Outcomes and Interventional Radiology Interest",
+   "decision": "exclude",
+   "codes": [
+    "E6"
+   ],
+   "reason": "This medical education study uses an endovascular simulator to assess students, rather than learning environment dynamics.",
+   "ts": "2026-10-28T08:43:54.669Z"
+  },
+  {
+   "corpus_id": "S353",
+   "title": "Thinker: Learning to Plan and Act",
+   "decision": "include",
+   "codes": [
+    "I1",
+    "I2",
+    "I3",
+    "I4",
+    "I5",
+    "I6"
+   ],
+   "reason": "Thinker learns a world model that an agent can interact with while planning, and evaluates it on Sokoban and Atari.",
+   "ts": "2026-10-28T08:57:16.499Z"
+  },
+  {
+   "corpus_id": "S115",
+   "title": "Arm Model for Elbow Motor Control",
+   "decision": "exclude",
+   "codes": [
+    "E6"
+   ],
+   "reason": "The model describes human arm biomechanics for motor control, not a simulated game environment.",
+   "ts": "2026-10-28T09:07:51.299Z"
+  },
+  {
+   "corpus_id": "S479",
+   "title": "World Model Agents with Change-Based Intrinsic Motivation",
+   "decision": "include",
+   "codes": [
+    "I1",
+    "I2",
+    "I3",
+    "I4",
+    "I5",
+    "I6"
+   ],
+   "reason": "The agent uses DreamerV3 to learn through imagined experience in Crafter and Minigrid. Its main contribution is exploration rewards, so the full text should clarify the world-model component.",
+   "ts": "2026-10-28T09:13:23.428Z"
+  },
+  {
+   "corpus_id": "S356",
+   "title": "Inferring Time-delayed Causal Relations in POMDPs from the Principle of Independence of Cause and Mechanism",
+   "decision": "include",
+   "codes": [
+    "I1",
+    "I2",
+    "I3",
+    "I4",
+    "I5",
+    "I6"
+   ],
+   "reason": "A learned transition model predicts observations for planning, and the evaluations include the 3D game Doom alongside robot tasks.",
+   "ts": "2026-10-28T09:26:41.133Z"
+  },
+  {
+   "corpus_id": "S056",
+   "title": "The ETS2 Dataset, Synthetic Data from Video Games for Monocular Depth Estimation",
+   "decision": "exclude",
+   "codes": [
+    "E6"
+   ],
+   "reason": "The dataset supplies game-derived images for depth estimation in a driving setting; it does not involve a learned world model.",
+   "ts": "2026-10-28T09:42:34.139Z"
+  },
+  {
+   "corpus_id": "S068",
+   "title": "The Looking Glass Framework: Using Virtual Reality and Video Game Simulations to Improve Clinical Decision-Making and Reduce Healthcare Disparities in African Americans",
+   "decision": "exclude",
+   "codes": [
+    "E5",
+    "E6"
+   ],
+   "reason": "The paper proposes VR-based healthcare bias training but does not report an empirical evaluation.",
+   "ts": "2026-10-28T09:54:54.554Z"
+  },
+  {
+   "corpus_id": "S334",
+   "title": "Building a Unified Transportation Digital Twin: Integrating Rapidex for Next-Gen 3D Traffic Modeling and Road Scene Generation",
+   "decision": "exclude",
+   "codes": [
+    "E1",
+    "E3",
+    "E6"
+   ],
+   "reason": "This brief paper builds a transportation digital twin using existing traffic simulation tools, rather than learning a world model.",
+   "ts": "2026-10-28T10:02:07.894Z"
+  },
+  {
+   "corpus_id": "S095",
+   "title": "Action-Conditioned Transformers for Decentralized Multi-Agent World Models",
+   "decision": "include",
+   "codes": [
+    "I1",
+    "I2",
+    "I3",
+    "I4",
+    "I5",
+    "I6"
+   ],
+   "reason": "MACT predicts future latent states from agents' actions using a transformer world model, with evaluation on StarCraft Multi-Agent Challenge.",
+   "ts": "2026-10-28T10:11:41.986Z"
+  },
+  {
+   "corpus_id": "S360",
+   "title": "Regularizing Model Predictive Control for pixel-based long-horizon tasks",
+   "decision": "exclude",
+   "codes": [
+    "E6"
+   ],
+   "reason": "The method performs model predictive control on pixel-based DMC tasks only, without a game or virtual-world evaluation.",
+   "ts": "2026-10-28T10:32:46.880Z"
+  },
+  {
+   "corpus_id": "S065",
+   "title": "The World of Screen Creatures",
+   "decision": "exclude",
+   "codes": [
+    "E1",
+    "E6"
+   ],
+   "reason": "This is a philosophical discussion of constructivist world models, not a computational environment simulation study.",
+   "ts": "2026-10-28T10:36:48.617Z"
+  },
+  {
+   "corpus_id": "I124",
+   "title": "Transfer Learning in Deep Reinforcement Learning: A Survey",
+   "decision": "exclude",
+   "codes": [
+    "E1"
+   ],
+   "reason": "The article surveys transfer learning in deep reinforcement learning rather than presenting primary world-model research.",
+   "ts": "2026-10-28T10:42:07.460Z"
+  },
+  {
+   "corpus_id": "I191",
+   "title": "World Models: The Safety Perspective",
+   "decision": "exclude",
+   "codes": [
+    "E1"
+   ],
+   "reason": "This workshop paper surveys world models from a safety perspective; it is not a primary experimental study.",
+   "ts": "2026-10-28T10:48:25.904Z"
+  },
+  {
+   "corpus_id": "S398",
+   "title": "Peer Effects on Individual Performance in a Team Sport",
+   "decision": "exclude",
+   "codes": [
+    "E6"
+   ],
+   "reason": "The paper analyses team-sport performance through FIFA ratings, which is unrelated to learned game-world simulation.",
+   "ts": "2026-10-28T10:54:03.637Z"
+  },
+  {
+   "corpus_id": "S067",
+   "title": "DReCon: Data-driven responsive control of physics-based characters",
+   "decision": "exclude",
+   "codes": [
+    "E3"
+   ],
+   "reason": "The model learns to control a character, while the environment remains a conventional physics simulator rather than a learned world model.",
+   "ts": "2026-10-28T10:59:26.486Z"
+  },
+  {
+   "corpus_id": "S132",
+   "title": "Robust website fingerprinting through the cache occupancy channel",
+   "decision": "exclude",
+   "codes": [
+    "E6"
+   ],
+   "reason": "The work concerns a website-fingerprinting side-channel attack, not world models or interactive environments.",
+   "ts": "2026-10-28T11:11:17.413Z"
+  },
+  {
+   "corpus_id": "S420",
+   "title": "PHYSICAL WORLD GENERATION MODELS EMBEDDED IN DIGITAL TWIN FRAMEWORK: A NOVEL PARADIGM",
+   "decision": "exclude",
+   "codes": [
+    "E5",
+    "E6"
+   ],
+   "reason": "This is a proposed framework for using existing generators such as Genie 3 in industrial digital twins; its results are anticipated rather than measured.",
+   "ts": "2026-10-28T11:18:15.433Z"
+  },
+  {
+   "corpus_id": "I068",
+   "title": "Missed Information: A Video Game Designed to Teach Methods of Spotting Fake News in Social Media",
+   "decision": "exclude",
+   "codes": [
+    "E6"
+   ],
+   "reason": "The educational game teaches users to identify fake news, but it does not include a learned environment model.",
+   "ts": "2026-10-28T11:23:23.773Z"
+  },
+  {
+   "corpus_id": "S120",
+   "title": "Evaluating the World Model Implicit in a Generative Model",
+   "decision": "exclude",
+   "codes": [
+    "E4"
+   ],
+   "reason": "The work evaluates world knowledge implicit in sequence models, without using actions to predict or simulate environment transitions.",
+   "ts": "2026-10-28T11:27:57.796Z"
+  },
+  {
+   "corpus_id": "S192",
+   "title": "Bridging the gaps: an updated mapping of the uses of immersive learning environments",
+   "decision": "exclude",
+   "codes": [
+    "E1"
+   ],
+   "reason": "This is a survey of earlier reviews on immersive learning environments, not an empirical world-model paper.",
+   "ts": "2026-10-28T11:36:28.016Z"
+  },
+  {
+   "corpus_id": "S320",
+   "title": "Addressing Optimism Bias in Sequence Modeling for Reinforcement Learning",
+   "decision": "exclude",
+   "codes": [
+    "E6"
+   ],
+   "reason": "Although the transformer separates policy and world-model components, its evaluation is limited to autonomous-driving simulations.",
+   "ts": "2026-10-28T11:52:56.501Z"
+  },
+  {
+   "corpus_id": "S257",
+   "title": "Predicting Other's Minds Using Model-based Reinforcement Learning",
+   "decision": "exclude",
+   "codes": [
+    "E6"
+   ],
+   "reason": "The model-based reinforcement learning method addresses an abstract beauty-contest game, without simulating an interactive environment.",
+   "ts": "2026-10-28T12:01:24.848Z"
+  },
+  {
+   "corpus_id": "S327",
+   "title": "Learning to play with intrinsically-motivated, self-aware agents",
+   "decision": "include",
+   "codes": [
+    "I1",
+    "I2",
+    "I3",
+    "I4",
+    "I5",
+    "I6"
+   ],
+   "reason": "The agent learns a world-model network that predicts what its actions will cause in a simulated 3D environment.",
+   "ts": "2026-10-28T12:06:04.915Z"
+  },
+  {
+   "corpus_id": "I190",
+   "title": "EmoFace: Audio-driven Emotional 3D Face Animation",
+   "decision": "exclude",
+   "codes": [
+    "E4",
+    "E6"
+   ],
+   "reason": "The paper generates facial animation from audio; it does not simulate the dynamics of an interactive world.",
+   "ts": "2026-10-28T12:10:24.612Z"
+  },
+  {
+   "corpus_id": "S453",
+   "title": "Causal Dynamics Learning for Task-Independent State Abstraction",
+   "decision": "include",
+   "codes": [
+    "I1",
+    "I2",
+    "I3",
+    "I4",
+    "I5"
+   ],
+   "reason": "The method learns causal dynamics, but the abstract identifies the tests only as 'two simulated environments'. Their domain needs verification.",
+   "ts": "2026-10-29T02:28:44.591Z"
+  },
+  {
+   "corpus_id": "I185",
+   "title": "Enhanced Transfer Learning for Autonomous Driving with Systematic Accident Simulation",
+   "decision": "exclude",
+   "codes": [
+    "E6"
+   ],
+   "reason": "This work produces accident scenarios for autonomous driving, which is outside the intended domain.",
+   "ts": "2026-10-28T12:21:42.042Z"
+  },
+  {
+   "corpus_id": "S130",
+   "title": "Security and privacy issues related to the workplace-based security robot system",
+   "decision": "exclude",
+   "codes": [
+    "E6"
+   ],
+   "reason": "The study discusses security and privacy concerns for robots in workplaces, not learned world models.",
+   "ts": "2026-10-28T12:25:20.527Z"
+  },
+  {
+   "corpus_id": "I073",
+   "title": "Reinforcement Learning in Mathematical Decision-Making: Bridging Theory and Applications",
+   "decision": "exclude",
+   "codes": [
+    "E1",
+    "E6"
+   ],
+   "reason": "This is a general overview of reinforcement learning in mathematical decision-making, rather than a qualifying experimental study.",
+   "ts": "2026-10-28T12:40:02.610Z"
+  },
+  {
+   "corpus_id": "S454",
+   "title": "Empowering Multimodal Large Language Model as A Small Rule-Abiding World Simulator",
+   "decision": "include",
+   "codes": [
+    "I1",
+    "I2",
+    "I3",
+    "I4",
+    "I5",
+    "I6"
+   ],
+   "reason": "A fine-tuned multimodal language model predicts puzzle-game states from action instructions, evaluated using the LAFG benchmark.",
+   "ts": "2026-10-28T12:45:47.651Z"
+  },
+  {
+   "corpus_id": "S339",
+   "title": "A survey of unmanned aerial vehicle vision-language navigation from the perspective of embodied intelligence",
+   "decision": "exclude",
+   "codes": [
+    "E1",
+    "E6"
+   ],
+   "reason": "The article surveys vision-language navigation for UAVs, outside the review's scope.",
+   "ts": "2026-10-28T13:00:12.911Z"
+  },
+  {
+   "corpus_id": "S215",
+   "title": "DRAMA: MAMBA-ENABLED MODEL-BASED REINFORCEMENT LEARNING IS SAMPLE AND PARAMETER EFFICIENT",
+   "decision": "include",
+   "codes": [
+    "I1",
+    "I2",
+    "I3",
+    "I4",
+    "I5",
+    "I6"
+   ],
+   "reason": "Drama uses a Mamba-based world model for sample-efficient model-based reinforcement learning on Atari 100k.",
+   "ts": "2026-10-28T13:06:12.646Z"
+  },
+  {
+   "corpus_id": "S488",
+   "title": "Bootstrap estimated uncertainty of the environment model for model-based reinforcement learning",
+   "decision": "include",
+   "codes": [
+    "I1",
+    "I2",
+    "I3",
+    "I4",
+    "I5",
+    "I6"
+   ],
+   "reason": "The approach estimates uncertainty in a learned environment model using bootstrapping over TreeQN-style latent planning, tested on several Atari games.",
+   "ts": "2026-10-28T13:10:33.294Z"
+  },
+  {
+   "corpus_id": "S027",
+   "title": "Modular Networks Prevent Catastrophic Interference in Model-Based Multi-task Reinforcement Learning",
+   "decision": "include",
+   "codes": [
+    "I1",
+    "I2",
+    "I3",
+    "I4",
+    "I5",
+    "I6"
+   ],
+   "reason": "A learned latent-dynamics model supports multi-task reinforcement learning, with experiments in gridworld and ViZDoom.",
+   "ts": "2026-10-28T13:20:53.857Z"
+  },
+  {
+   "corpus_id": "S464",
+   "title": "Smaller World Models for Reinforcement Learning",
+   "decision": "include",
+   "codes": [
+    "I1",
+    "I2",
+    "I3",
+    "I4",
+    "I5",
+    "I6"
+   ],
+   "reason": "The VQ-VAE and ConvLSTM world model lets the agent train entirely on imagined Atari experience.",
+   "ts": "2026-10-28T13:41:59.650Z"
+  },
+  {
+   "corpus_id": "I035",
+   "title": "A Model-Based Reinforcement Learning Algorithm for Multi-Agent Cooperation Nash Equilibrium With Unstable Communication",
+   "decision": "exclude",
+   "codes": [
+    "E1",
+    "E6"
+   ],
+   "reason": "This short paper studies multi-agent Nash equilibria under unstable communication, without a relevant game or virtual-world environment.",
+   "ts": "2026-10-28T13:51:22.926Z"
+  },
+  {
+   "corpus_id": "S066",
+   "title": "Deriving a Data-Efficient, Generalist Agent Through World Models",
+   "decision": "include",
+   "codes": [
+    "I1",
+    "I2",
+    "I3",
+    "I4",
+    "I5",
+    "I6"
+   ],
+   "reason": "The proposed agent uses a transformer world model across Atari 100k games and a 3D first-person environment.",
+   "ts": "2026-10-28T14:00:48.479Z"
+  },
+  {
+   "corpus_id": "I251",
+   "title": "Digital Twin-Based Obstacle Avoidance for Unmanned Aerial Vehicles Using Feedforward-Feedback Control",
+   "decision": "exclude",
+   "codes": [
+    "E3",
+    "E6"
+   ],
+   "reason": "A digital twin supports UAV obstacle avoidance with model predictive control, which is a robotics application.",
+   "ts": "2026-10-28T14:12:40.337Z"
+  },
+  {
+   "corpus_id": "S445",
+   "title": "Building a market simulation to teach business process analysis: effects of realism on engaged learning",
+   "decision": "exclude",
+   "codes": [
+    "E6"
+   ],
+   "reason": "Second Life is used for a business education simulation, but no learned world model is presented.",
+   "ts": "2026-10-28T14:22:51.130Z"
+  },
+  {
+   "corpus_id": "S042",
+   "title": "Empirically Evaluating Flaky Tests for Autonomous Driving Systems in Simulated Environments",
+   "decision": "exclude",
+   "codes": [
+    "E6"
+   ],
+   "reason": "The research studies unreliable tests in CARLA and MetaDrive autonomous-driving simulators, not an in-scope learned game model.",
+   "ts": "2026-10-28T14:28:06.449Z"
+  },
+  {
+   "corpus_id": "I166",
+   "title": "Research on Development and Implementation of Virtual FilScene Based on Unity3D Technology",
+   "decision": "exclude",
+   "codes": [
+    "E3",
+    "E5"
+   ],
+   "reason": "This is a Unity3D virtual teaching scene built without a learned environment model or reported empirical evaluation.",
+   "ts": "2026-10-28T14:34:40.452Z"
+  },
+  {
+   "corpus_id": "S431",
+   "title": "WALL-E: World Alignment by NeuroSymbolic Learning improves World Model-based LLM Agents",
+   "decision": "include",
+   "codes": [
+    "I1",
+    "I2",
+    "I3",
+    "I4",
+    "I5",
+    "I6"
+   ],
+   "reason": "WALL-E aligns an LLM world model with learned symbolic rules to predict transitions for planning in Mars and ALFWorld.",
+   "ts": "2026-10-28T14:51:03.657Z"
+  },
+  {
+   "corpus_id": "S088",
+   "title": "Model-Based Reinforcement Learning Method for Microgrid Optimization Scheduling",
+   "decision": "exclude",
+   "codes": [
+    "E6"
+   ],
+   "reason": "The MuZero-style approach schedules microgrid operations, so its application is energy management rather than games.",
+   "ts": "2026-10-28T14:59:26.315Z"
+  },
+  {
+   "corpus_id": "I011",
+   "title": "MaxEnt Dreamer: Maximum Entropy Reinforcement Learning with World Model",
+   "decision": "exclude",
+   "codes": [
+    "E6"
+   ],
+   "reason": "MaxEnt Dreamer is evaluated only on MuJoCo and DMC continuous-control tasks, with no in-scope game evaluation.",
+   "ts": "2026-10-28T15:05:31.755Z"
+  },
+  {
+   "corpus_id": "S416",
+   "title": "Subjective Quality Assessment for Images Generated by Computer Graphics",
+   "decision": "exclude",
+   "codes": [
+    "E6"
+   ],
+   "reason": "The research assesses perceived quality of computer-generated images, not an interactive world model.",
+   "ts": "2026-10-28T15:22:58.173Z"
+  },
+  {
+   "corpus_id": "I123",
+   "title": "Human--Machine Co-Adaptation for Robot-Assisted Rehabilitation via Dual-Agent Multiple Model Reinforcement Learning (DAMMRL)",
+   "decision": "exclude",
+   "codes": [
+    "E6"
+   ],
+   "reason": "The application is robot-assisted rehabilitation, outside the scope of games and virtual worlds.",
+   "ts": "2026-10-28T15:30:42.823Z"
+  },
+  {
+   "corpus_id": "I102",
+   "title": "Model-Based Soft Actor-Critic",
+   "decision": "exclude",
+   "codes": [
+    "E6"
+   ],
+   "reason": "The model-based soft actor-critic method is tested on continuous-action tasks, with no game or virtual-world setting identified.",
+   "ts": "2026-10-28T15:40:04.914Z"
+  },
+  {
+   "corpus_id": "I096",
+   "title": "DynaPredict: Alternating Predictive and Real Iteration for Efficient Deep Reinforcement Learning Training",
+   "decision": "exclude",
+   "codes": [
+    "E4"
+   ],
+   "reason": "The model predicts updates to policy parameters rather than future observations or environment states, so it is not an environment model.",
+   "ts": "2026-10-28T15:47:34.379Z"
+  },
+  {
+   "corpus_id": "S323",
+   "title": "Exploring Islamic Architecture Through Virtual Realms: A 3D Open World Simulator Game Approach for Engaging and Educating",
+   "decision": "exclude",
+   "codes": [
+    "E3"
+   ],
+   "reason": "This educational game explores Islamic architecture in a hand-built open world; the accompanying study is a survey, not learned world modelling.",
+   "ts": "2026-10-28T15:52:42.718Z"
+  },
+  {
+   "corpus_id": "S203",
+   "title": "Sensor-algorithmic Virtuality: Machinic World-making on Mars",
+   "decision": "exclude",
+   "codes": [
+    "E1",
+    "E6"
+   ],
+   "reason": "The article is a humanities discussion of virtuality around Mars rovers, not an empirical computational world-model study.",
+   "ts": "2026-10-28T15:59:18.551Z"
+  },
+  {
+   "corpus_id": "I137",
+   "title": "A Two-Stage Cooperative Decision-Making Algorithm for Underwater Swarm Target Search and Encirclement Under Dynamic Games",
+   "decision": "exclude",
+   "codes": [
+    "E6"
+   ],
+   "reason": "The approach coordinates underwater drones in a pursuit task, which falls under robotics rather than virtual-world modelling.",
+   "ts": "2026-10-28T16:06:16.791Z"
+  },
+  {
+   "corpus_id": "S252",
+   "title": "World Model Anomaly Detection with a Latent Linear Prior",
+   "decision": "include",
+   "codes": [
+    "I1",
+    "I2",
+    "I3",
+    "I4",
+    "I5",
+    "I6"
+   ],
+   "reason": "The method detects implausible imagined states in world models such as DreamerV3, with tests on Atari 100k.",
+   "ts": "2026-10-28T16:18:47.095Z"
+  },
+  {
+   "corpus_id": "S212",
+   "title": "Leveraging Phylogenetics in Software Product Families: The Case of Latent Content Generation in Video Games",
+   "decision": "exclude",
+   "codes": [
+    "E3"
+   ],
+   "reason": "The paper uses phylogenetic techniques to generate game NPC content but does not learn an environment dynamics model.",
+   "ts": "2026-10-28T16:34:03.384Z"
+  },
+  {
+   "corpus_id": "S381",
+   "title": "UniZero: Generalized and Efficient Planning with Scalable Latent World Models",
+   "decision": "include",
+   "codes": [
+    "I1",
+    "I2",
+    "I3",
+    "I4",
+    "I5",
+    "I6"
+   ],
+   "reason": "UniZero uses a transformer to learn latent world dynamics for MuZero-style planning, with Atari and long-term memory benchmarks.",
+   "ts": "2026-10-28T16:40:20.327Z"
+  },
+  {
+   "corpus_id": "S361",
+   "title": "Hybrid MCTS++: An Adaptive Optimizer for Enhanced Game-Playing Performance",
+   "decision": "exclude",
+   "codes": [
+    "I2",
+    "I5",
+    "I6",
+    "E4"
+   ],
+   "reason": "The proposed improvement is mainly to MuZero tree search in Tic-Tac-Toe. The latent model may meet I4, but the evaluation is limited and the full text should clarify its role.",
+   "ts": "2026-10-29T02:28:52.064Z"
+  },
+  {
+   "corpus_id": "S002",
+   "title": "Latent Imagination Facilitates Zero-Shot Transfer in Autonomous Racing",
+   "decision": "exclude",
+   "codes": [
+    "E6"
+   ],
+   "reason": "Despite using Dreamer, the experiments involve a physical F1TENTH racing robot rather than a virtual game world.",
+   "ts": "2026-10-28T17:00:16.457Z"
+  },
+  {
+   "corpus_id": "S024",
+   "title": "LANGUAGE-DRIVEN OPEN-VOCABULARY 3D SEMANTIC SEGMENTATION WITH KNOWLEDGE DISTILLATION",
+   "decision": "exclude",
+   "codes": [
+    "E6"
+   ],
+   "reason": "This is a 3D semantic segmentation method for open-vocabulary labels, not a learned interactive environment.",
+   "ts": "2026-10-28T17:09:18.484Z"
+  },
+  {
+   "corpus_id": "S421",
+   "title": "Dual Process Dreamer: Fast and Slow Decision-Making with World Models",
+   "decision": "include",
+   "codes": [
+    "I1",
+    "I2",
+    "I3",
+    "I4",
+    "I5",
+    "I6"
+   ],
+   "reason": "Dual Process Dreamer combines a learned world model with fast policy decisions and slower planning, tested on Sokoban.",
+   "ts": "2026-10-28T23:33:17.446Z"
+  },
+  {
+   "corpus_id": "S064",
+   "title": "Learning Counterfactually Decoupled Attention for Open-World Model Attribution",
+   "decision": "exclude",
+   "codes": [
+    "E6"
+   ],
+   "reason": "The paper attributes generated images to their source models; it does not model interactive worlds.",
+   "ts": "2026-10-28T23:43:40.924Z"
+  },
+  {
+   "corpus_id": "S221",
+   "title": "Model-Free versus Model-Based Reinforcement Learning for Fixed-Wing UAV Attitude Control Under Varying Wind Conditions",
+   "decision": "exclude",
+   "codes": [
+    "E6"
+   ],
+   "reason": "The method applies TD-MPC to fixed-wing UAV attitude control, an out-of-scope robotics problem.",
+   "ts": "2026-10-28T23:52:45.601Z"
+  },
+  {
+   "corpus_id": "I093",
+   "title": "Survey on Large Language Model-Enhanced Reinforcement Learning: Concept, Taxonomy, and Methods",
+   "decision": "exclude",
+   "codes": [
+    "E1"
+   ],
+   "reason": "This is a survey of reinforcement learning methods enhanced by large language models, not primary world-model research.",
+   "ts": "2026-10-28T23:59:42.886Z"
+  },
+  {
+   "corpus_id": "S248",
+   "title": "Abstract Meaning Representation for Grounded Human-Robot Communication",
+   "decision": "exclude",
+   "codes": [
+    "E6"
+   ],
+   "reason": "The system interprets natural-language commands for a simulated ground robot, without learning the environment dynamics.",
+   "ts": "2026-10-29T00:05:06.272Z"
+  },
+  {
+   "corpus_id": "I131",
+   "title": "Meta SAC-Lag: Towards Deployable Safe Reinforcement Learning via MetaGradient-based Hyperparameter Tuning",
+   "decision": "exclude",
+   "codes": [
+    "E6"
+   ],
+   "reason": "This is model-free safe reinforcement learning for robotic arms, not an eligible world-model study.",
+   "ts": "2026-10-29T00:12:51.958Z"
+  },
+  {
+   "corpus_id": "S236",
+   "title": "Algorithm-Hardware Co-Design for Efficient Vector Symbolic Autonomous World Modeling",
+   "decision": "exclude",
+   "codes": [
+    "E6"
+   ],
+   "reason": "The paper designs hardware acceleration for vector-symbolic models in autonomous systems, rather than evaluating a learned game simulator.",
+   "ts": "2026-10-29T00:17:21.720Z"
+  },
+  {
+   "corpus_id": "S191",
+   "title": "From World Prediction to Interactive Simulation: A State-Managed Framework for Cosmos-like World Models",
+   "decision": "include",
+   "codes": [
+    "I2",
+    "I3",
+    "I4",
+    "I6"
+   ],
+   "reason": "Turning Cosmos-style predictions into interactive simulations is relevant, but the abstract describes a prototype and planned evaluation rather than results. Its five-page length also warrants checking E1 and E5.",
+   "ts": "2026-10-29T02:29:05.554Z"
+  },
+  {
+   "corpus_id": "S447",
+   "title": "Lighted-SAM: Lightening Open-World SAM for Low-Light Segmentation",
+   "decision": "exclude",
+   "codes": [
+    "E6"
+   ],
+   "reason": "The contribution is low-light image segmentation using SAM, which is unrelated to world-model simulation.",
+   "ts": "2026-10-29T00:27:48.521Z"
+  },
+  {
+   "corpus_id": "S312",
+   "title": "SNOW: Spatio-Temporal Scene Understanding with World Knowledge for Open-World Embodied Reasoning",
+   "decision": "exclude",
+   "codes": [
+    "E6"
+   ],
+   "reason": "The study focuses on 4D scene understanding for robotics, not a learned game environment.",
+   "ts": "2026-10-29T00:38:18.303Z"
+  },
+  {
+   "corpus_id": "S207",
+   "title": "TRANSFORMER-BASED WORLD MODELS ARE HAPPY WITH 100K INTERACTIONS",
+   "decision": "include",
+   "codes": [
+    "I1",
+    "I2",
+    "I3",
+    "I4",
+    "I5",
+    "I6"
+   ],
+   "reason": "The transformer world model generates imagined experience that is used to train an agent on Atari 100k.",
+   "ts": "2026-10-29T00:45:29.174Z"
+  },
+  {
+   "corpus_id": "I021",
+   "title": "Unity ML-Agents: Revolutionizing Gaming Through Reinforcement Learning",
+   "decision": "exclude",
+   "codes": [
+    "E1",
+    "E5"
+   ],
+   "reason": "This is an overview of Unity ML-Agents in games and does not report a distinct study or evaluation.",
+   "ts": "2026-10-29T00:58:33.011Z"
+  },
+  {
+   "corpus_id": "S085",
+   "title": "AUDETER: A Large-scale Dataset for Deepfake Audio Detection in Open Worlds",
+   "decision": "exclude",
+   "codes": [
+    "E6"
+   ],
+   "reason": "The paper introduces a deepfake audio detection dataset, unrelated to virtual-world dynamics.",
+   "ts": "2026-10-29T01:02:09.698Z"
+  },
+  {
+   "corpus_id": "I116",
+   "title": "Train in Austria, Race in Montecarlo: Generalized RL for Cross-Track F1<sup>tenth</sup> LIDAR-Based Races",
+   "decision": "exclude",
+   "codes": [
+    "E6"
+   ],
+   "reason": "The DQN controller is trained for a physical one-tenth-scale racing car, outside the virtual-game setting.",
+   "ts": "2026-10-29T01:13:01.442Z"
+  },
+  {
+   "corpus_id": "S108",
+   "title": "A Data-driven Pricing Scheme for Optimal Routing through Artificial Currencies",
+   "decision": "exclude",
+   "codes": [
+    "E6"
+   ],
+   "reason": "The reinforcement learning method adjusts prices for traffic routing rather than simulating a game world.",
+   "ts": "2026-10-29T01:18:30.228Z"
+  },
+  {
+   "corpus_id": "S016",
+   "title": "Sample-Efficient Learning to Solve a Real-World Labyrinth Game Using Data-Augmented Model-Based Reinforcement Learning",
+   "decision": "exclude",
+   "codes": [
+    "E6"
+   ],
+   "reason": "The agent learns to solve a physical labyrinth using a real robot, not a video game or virtual environment.",
+   "ts": "2026-10-29T01:23:51.871Z"
+  },
+  {
+   "corpus_id": "S266",
+   "title": "The acceptance and use of virtual reality on learning attitude among junior boy scouts in Kuala Lumpur, Malaysia",
+   "decision": "exclude",
+   "codes": [
+    "E6"
+   ],
+   "reason": "This survey measures scouts' acceptance of virtual reality and does not study learned world models.",
+   "ts": "2026-10-29T01:29:58.623Z"
+  },
+  {
+   "corpus_id": "S190",
+   "title": "A Causal World Model Underlying Next Token Prediction: Exploring GPT in a Controlled Environment",
+   "decision": "exclude",
+   "codes": [
+    "E4"
+   ],
+   "reason": "The authors examine whether GPT implicitly represents causal aspects of Othello and Chess, but do not use it to simulate action-driven environment transitions.",
+   "ts": "2026-10-29T01:39:49.941Z"
+  },
+  {
+   "corpus_id": "S456",
+   "title": "Embodying the Police: The Effects of Enclothed Cognition on Shooting Decisions",
+   "decision": "exclude",
+   "codes": [
+    "E6"
+   ],
+   "reason": "This psychology experiment uses a shooter-style video game to study decision-making, not learned world modelling.",
+   "ts": "2026-10-29T01:44:03.882Z"
+  },
+  {
+   "corpus_id": "I182",
+   "title": "Railway Video Inspection System based on ACP Theory",
+   "decision": "exclude",
+   "codes": [
+    "E6"
+   ],
+   "reason": "The system inspects railway video using virtual training data, without a learned game or virtual-world model.",
+   "ts": "2026-10-29T01:56:26.349Z"
+  }
+ ]
+}

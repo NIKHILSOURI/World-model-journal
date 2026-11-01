@@ -1,0 +1,663 @@
+{
+ "tool": "screening-desk-3",
+ "schema": 2,
+ "kind": "resolution",
+ "reviewers": [
+  "R1 Nikhil",
+  "R2 Tarun",
+  "R3 Sameen"
+ ],
+ "set": "agreement",
+ "resolved_at": "2026-11-01T11:14:34.235Z",
+ "agreement": {
+  "n": 133,
+  "statistic": "Fleiss' κ (binary, maybe = keep)",
+  "value": 0.8095647193585332,
+  "ci95": "0.715 to 0.893",
+  "all_agree": 0.8872180451127819,
+  "keep_rate": 0.2706766917293233,
+  "krippendorff_alpha_binary": 0.8100420007636502,
+  "pass": true
+ },
+ "records": [
+  {
+   "corpus_id": "I097",
+   "title": "Deductive Reinforcement Learning for Visual Autonomous Urban Driving Navigation",
+   "votes": {
+    "R1 Nikhil": "exclude",
+    "R2 Tarun": "include",
+    "R3 Sameen": "include"
+   },
+   "final": "include",
+   "reason": ""
+  },
+  {
+   "corpus_id": "S486",
+   "title": "Efficient Reinforcement Learning for StarCraft by Abstract Forward Models and Transfer Learning",
+   "votes": {
+    "R1 Nikhil": "exclude",
+    "R2 Tarun": "exclude",
+    "R3 Sameen": "include"
+   },
+   "final": "exclude",
+   "reason": ""
+  },
+  {
+   "corpus_id": "S444",
+   "title": "Vehicle Dynamics Embedded World Models for Autonomous Driving",
+   "votes": {
+    "R1 Nikhil": "exclude",
+    "R2 Tarun": "exclude",
+    "R3 Sameen": "include"
+   },
+   "final": "exclude",
+   "reason": ""
+  },
+  {
+   "corpus_id": "S460",
+   "title": "Variational Causal Dynamics: Discovering Modular World Models from Interventions",
+   "votes": {
+    "R1 Nikhil": "include",
+    "R2 Tarun": "include",
+    "R3 Sameen": "exclude"
+   },
+   "final": "include",
+   "reason": ""
+  },
+  {
+   "corpus_id": "S489",
+   "title": "Multiagent Model-based Credit Assignment for Continuous Control",
+   "votes": {
+    "R1 Nikhil": "exclude",
+    "R2 Tarun": "exclude",
+    "R3 Sameen": "include"
+   },
+   "final": "exclude",
+   "reason": ""
+  },
+  {
+   "corpus_id": "S356",
+   "title": "Inferring Time-delayed Causal Relations in POMDPs from the Principle of Independence of Cause and Mechanism",
+   "votes": {
+    "R1 Nikhil": "include",
+    "R2 Tarun": "exclude",
+    "R3 Sameen": "include"
+   },
+   "final": "include",
+   "reason": ""
+  },
+  {
+   "corpus_id": "S360",
+   "title": "Regularizing Model Predictive Control for pixel-based long-horizon tasks",
+   "votes": {
+    "R1 Nikhil": "exclude",
+    "R2 Tarun": "exclude",
+    "R3 Sameen": "include"
+   },
+   "final": "exclude",
+   "reason": ""
+  },
+  {
+   "corpus_id": "S420",
+   "title": "PHYSICAL WORLD GENERATION MODELS EMBEDDED IN DIGITAL TWIN FRAMEWORK: A NOVEL PARADIGM",
+   "votes": {
+    "R1 Nikhil": "exclude",
+    "R2 Tarun": "include",
+    "R3 Sameen": "include"
+   },
+   "final": "include",
+   "reason": ""
+  },
+  {
+   "corpus_id": "S320",
+   "title": "Addressing Optimism Bias in Sequence Modeling for Reinforcement Learning",
+   "votes": {
+    "R1 Nikhil": "exclude",
+    "R2 Tarun": "exclude",
+    "R3 Sameen": "include"
+   },
+   "final": "exclude",
+   "reason": ""
+  },
+  {
+   "corpus_id": "S453",
+   "title": "Causal Dynamics Learning for Task-Independent State Abstraction",
+   "votes": {
+    "R1 Nikhil": "include",
+    "R2 Tarun": "exclude",
+    "R3 Sameen": "include"
+   },
+   "final": "exclude",
+   "reason": ""
+  },
+  {
+   "corpus_id": "S488",
+   "title": "Bootstrap estimated uncertainty of the environment model for model-based reinforcement learning",
+   "votes": {
+    "R1 Nikhil": "include",
+    "R2 Tarun": "exclude",
+    "R3 Sameen": "include"
+   },
+   "final": "include",
+   "reason": ""
+  },
+  {
+   "corpus_id": "S027",
+   "title": "Modular Networks Prevent Catastrophic Interference in Model-Based Multi-task Reinforcement Learning",
+   "votes": {
+    "R1 Nikhil": "include",
+    "R2 Tarun": "exclude",
+    "R3 Sameen": "include"
+   },
+   "final": "include",
+   "reason": ""
+  },
+  {
+   "corpus_id": "I011",
+   "title": "MaxEnt Dreamer: Maximum Entropy Reinforcement Learning with World Model",
+   "votes": {
+    "R1 Nikhil": "exclude",
+    "R2 Tarun": "include",
+    "R3 Sameen": "include"
+   },
+   "final": "include",
+   "reason": ""
+  },
+  {
+   "corpus_id": "S361",
+   "title": "Hybrid MCTS++: An Adaptive Optimizer for Enhanced Game-Playing Performance",
+   "votes": {
+    "R1 Nikhil": "exclude",
+    "R2 Tarun": "exclude",
+    "R3 Sameen": "include"
+   },
+   "final": "exclude",
+   "reason": ""
+  },
+  {
+   "corpus_id": "S191",
+   "title": "From World Prediction to Interactive Simulation: A State-Managed Framework for Cosmos-like World Models",
+   "votes": {
+    "R1 Nikhil": "include",
+    "R2 Tarun": "exclude",
+    "R3 Sameen": "include"
+   },
+   "final": "include",
+   "reason": ""
+  }
+ ],
+ "agreed": [
+  {
+   "corpus_id": "S138",
+   "final": "include"
+  },
+  {
+   "corpus_id": "I139",
+   "final": "exclude"
+  },
+  {
+   "corpus_id": "I080",
+   "final": "exclude"
+  },
+  {
+   "corpus_id": "S423",
+   "final": "exclude"
+  },
+  {
+   "corpus_id": "I122",
+   "final": "exclude"
+  },
+  {
+   "corpus_id": "S306",
+   "final": "include"
+  },
+  {
+   "corpus_id": "S457",
+   "final": "exclude"
+  },
+  {
+   "corpus_id": "S181",
+   "final": "exclude"
+  },
+  {
+   "corpus_id": "S102",
+   "final": "exclude"
+  },
+  {
+   "corpus_id": "I195",
+   "final": "include"
+  },
+  {
+   "corpus_id": "I092",
+   "final": "exclude"
+  },
+  {
+   "corpus_id": "S239",
+   "final": "include"
+  },
+  {
+   "corpus_id": "S278",
+   "final": "exclude"
+  },
+  {
+   "corpus_id": "S055",
+   "final": "include"
+  },
+  {
+   "corpus_id": "S173",
+   "final": "exclude"
+  },
+  {
+   "corpus_id": "I263",
+   "final": "exclude"
+  },
+  {
+   "corpus_id": "S063",
+   "final": "exclude"
+  },
+  {
+   "corpus_id": "S004",
+   "final": "include"
+  },
+  {
+   "corpus_id": "I225",
+   "final": "exclude"
+  },
+  {
+   "corpus_id": "S369",
+   "final": "exclude"
+  },
+  {
+   "corpus_id": "I146",
+   "final": "exclude"
+  },
+  {
+   "corpus_id": "S422",
+   "final": "exclude"
+  },
+  {
+   "corpus_id": "S371",
+   "final": "include"
+  },
+  {
+   "corpus_id": "I205",
+   "final": "exclude"
+  },
+  {
+   "corpus_id": "S406",
+   "final": "exclude"
+  },
+  {
+   "corpus_id": "S480",
+   "final": "exclude"
+  },
+  {
+   "corpus_id": "S125",
+   "final": "exclude"
+  },
+  {
+   "corpus_id": "S433",
+   "final": "include"
+  },
+  {
+   "corpus_id": "S358",
+   "final": "include"
+  },
+  {
+   "corpus_id": "S062",
+   "final": "exclude"
+  },
+  {
+   "corpus_id": "I058",
+   "final": "exclude"
+  },
+  {
+   "corpus_id": "I228",
+   "final": "exclude"
+  },
+  {
+   "corpus_id": "S240",
+   "final": "include"
+  },
+  {
+   "corpus_id": "S029",
+   "final": "include"
+  },
+  {
+   "corpus_id": "S490",
+   "final": "include"
+  },
+  {
+   "corpus_id": "S231",
+   "final": "exclude"
+  },
+  {
+   "corpus_id": "I134",
+   "final": "exclude"
+  },
+  {
+   "corpus_id": "I071",
+   "final": "exclude"
+  },
+  {
+   "corpus_id": "S324",
+   "final": "exclude"
+  },
+  {
+   "corpus_id": "S153",
+   "final": "exclude"
+  },
+  {
+   "corpus_id": "S142",
+   "final": "exclude"
+  },
+  {
+   "corpus_id": "S261",
+   "final": "include"
+  },
+  {
+   "corpus_id": "I086",
+   "final": "include"
+  },
+  {
+   "corpus_id": "I111",
+   "final": "exclude"
+  },
+  {
+   "corpus_id": "S154",
+   "final": "exclude"
+  },
+  {
+   "corpus_id": "S097",
+   "final": "exclude"
+  },
+  {
+   "corpus_id": "S415",
+   "final": "exclude"
+  },
+  {
+   "corpus_id": "S081",
+   "final": "exclude"
+  },
+  {
+   "corpus_id": "S294",
+   "final": "include"
+  },
+  {
+   "corpus_id": "I238",
+   "final": "exclude"
+  },
+  {
+   "corpus_id": "S126",
+   "final": "exclude"
+  },
+  {
+   "corpus_id": "S165",
+   "final": "exclude"
+  },
+  {
+   "corpus_id": "S315",
+   "final": "exclude"
+  },
+  {
+   "corpus_id": "S353",
+   "final": "include"
+  },
+  {
+   "corpus_id": "S115",
+   "final": "exclude"
+  },
+  {
+   "corpus_id": "S479",
+   "final": "include"
+  },
+  {
+   "corpus_id": "S056",
+   "final": "exclude"
+  },
+  {
+   "corpus_id": "S068",
+   "final": "exclude"
+  },
+  {
+   "corpus_id": "S334",
+   "final": "exclude"
+  },
+  {
+   "corpus_id": "S095",
+   "final": "include"
+  },
+  {
+   "corpus_id": "S065",
+   "final": "exclude"
+  },
+  {
+   "corpus_id": "I124",
+   "final": "exclude"
+  },
+  {
+   "corpus_id": "I191",
+   "final": "exclude"
+  },
+  {
+   "corpus_id": "S398",
+   "final": "exclude"
+  },
+  {
+   "corpus_id": "S067",
+   "final": "exclude"
+  },
+  {
+   "corpus_id": "S132",
+   "final": "exclude"
+  },
+  {
+   "corpus_id": "I068",
+   "final": "exclude"
+  },
+  {
+   "corpus_id": "S120",
+   "final": "exclude"
+  },
+  {
+   "corpus_id": "S192",
+   "final": "exclude"
+  },
+  {
+   "corpus_id": "S257",
+   "final": "exclude"
+  },
+  {
+   "corpus_id": "S327",
+   "final": "include"
+  },
+  {
+   "corpus_id": "I190",
+   "final": "exclude"
+  },
+  {
+   "corpus_id": "I185",
+   "final": "exclude"
+  },
+  {
+   "corpus_id": "S130",
+   "final": "exclude"
+  },
+  {
+   "corpus_id": "I073",
+   "final": "exclude"
+  },
+  {
+   "corpus_id": "S454",
+   "final": "include"
+  },
+  {
+   "corpus_id": "S339",
+   "final": "exclude"
+  },
+  {
+   "corpus_id": "S215",
+   "final": "include"
+  },
+  {
+   "corpus_id": "S464",
+   "final": "include"
+  },
+  {
+   "corpus_id": "I035",
+   "final": "exclude"
+  },
+  {
+   "corpus_id": "S066",
+   "final": "include"
+  },
+  {
+   "corpus_id": "I251",
+   "final": "exclude"
+  },
+  {
+   "corpus_id": "S445",
+   "final": "exclude"
+  },
+  {
+   "corpus_id": "S042",
+   "final": "exclude"
+  },
+  {
+   "corpus_id": "I166",
+   "final": "exclude"
+  },
+  {
+   "corpus_id": "S431",
+   "final": "include"
+  },
+  {
+   "corpus_id": "S088",
+   "final": "exclude"
+  },
+  {
+   "corpus_id": "S416",
+   "final": "exclude"
+  },
+  {
+   "corpus_id": "I123",
+   "final": "exclude"
+  },
+  {
+   "corpus_id": "I102",
+   "final": "exclude"
+  },
+  {
+   "corpus_id": "I096",
+   "final": "exclude"
+  },
+  {
+   "corpus_id": "S323",
+   "final": "exclude"
+  },
+  {
+   "corpus_id": "S203",
+   "final": "exclude"
+  },
+  {
+   "corpus_id": "I137",
+   "final": "exclude"
+  },
+  {
+   "corpus_id": "S252",
+   "final": "include"
+  },
+  {
+   "corpus_id": "S212",
+   "final": "exclude"
+  },
+  {
+   "corpus_id": "S381",
+   "final": "include"
+  },
+  {
+   "corpus_id": "S002",
+   "final": "exclude"
+  },
+  {
+   "corpus_id": "S024",
+   "final": "exclude"
+  },
+  {
+   "corpus_id": "S421",
+   "final": "include"
+  },
+  {
+   "corpus_id": "S064",
+   "final": "exclude"
+  },
+  {
+   "corpus_id": "S221",
+   "final": "exclude"
+  },
+  {
+   "corpus_id": "I093",
+   "final": "exclude"
+  },
+  {
+   "corpus_id": "S248",
+   "final": "exclude"
+  },
+  {
+   "corpus_id": "I131",
+   "final": "exclude"
+  },
+  {
+   "corpus_id": "S236",
+   "final": "exclude"
+  },
+  {
+   "corpus_id": "S447",
+   "final": "exclude"
+  },
+  {
+   "corpus_id": "S312",
+   "final": "exclude"
+  },
+  {
+   "corpus_id": "S207",
+   "final": "include"
+  },
+  {
+   "corpus_id": "I021",
+   "final": "exclude"
+  },
+  {
+   "corpus_id": "S085",
+   "final": "exclude"
+  },
+  {
+   "corpus_id": "I116",
+   "final": "exclude"
+  },
+  {
+   "corpus_id": "S108",
+   "final": "exclude"
+  },
+  {
+   "corpus_id": "S016",
+   "final": "exclude"
+  },
+  {
+   "corpus_id": "S266",
+   "final": "exclude"
+  },
+  {
+   "corpus_id": "S190",
+   "final": "exclude"
+  },
+  {
+   "corpus_id": "S456",
+   "final": "exclude"
+  },
+  {
+   "corpus_id": "I182",
+   "final": "exclude"
+  }
+ ]
+}
