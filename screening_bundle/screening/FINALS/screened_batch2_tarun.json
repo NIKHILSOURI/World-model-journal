@@ -1,0 +1,2210 @@
+{
+ "tool": "screening-desk-3",
+ "schema": 2,
+ "kind": "decisions",
+ "phase": "agreement",
+ "reviewer_id": "Tarun",
+ "reviewer_slot": 2,
+ "set": "screener_2",
+ "corpus_name": "screener_2.ris",
+ "corpus_size": 176,
+ "criteria_source": "built-in",
+ "criteria_version": "2026-10-29",
+ "exported_at": "2026-11-04T02:31:24.521Z",
+ "decisions": [
+  {
+   "corpus_id": "S005",
+   "title": "Video World Models with Long-term Spatial Memory",
+   "decision": "include",
+   "codes": [
+    "I1",
+    "I2",
+    "I3",
+    "I5",
+    "I4",
+    "I6"
+   ],
+   "reason": "",
+   "ts": "2026-11-02T14:08:05.628Z"
+  },
+  {
+   "corpus_id": "I213",
+   "title": "Tension Space Analysis for Emergent Narrative",
+   "decision": "exclude",
+   "codes": [
+    "I1",
+    "I2",
+    "E3",
+    "E4",
+    "E5",
+    "E6"
+   ],
+   "reason": "",
+   "ts": "2026-11-02T14:21:27.836Z"
+  },
+  {
+   "corpus_id": "I293",
+   "title": "Machine Learning for Embodied Agents: From Signals to Symbols and Actions",
+   "decision": "exclude",
+   "codes": [
+    "I2",
+    "E1",
+    "I3",
+    "E4",
+    "E6"
+   ],
+   "reason": "",
+   "ts": "2026-11-02T14:23:58.672Z"
+  },
+  {
+   "corpus_id": "S112",
+   "title": "Open-world probabilistic databases: Semantics, algorithms, complexity",
+   "decision": "exclude",
+   "codes": [
+    "I1",
+    "I5",
+    "E6",
+    "E4",
+    "E3",
+    "I2"
+   ],
+   "reason": "",
+   "ts": "2026-11-02T14:27:15.794Z"
+  },
+  {
+   "corpus_id": "S375",
+   "title": "Revisiting Tree Search for LLMs: Gumbel and Sequential Halving for Budget-Scalable Reasoning",
+   "decision": "exclude",
+   "codes": [
+    "I1",
+    "I2",
+    "E3",
+    "E4",
+    "E6"
+   ],
+   "reason": "",
+   "ts": "2026-11-02T14:58:11.401Z"
+  },
+  {
+   "corpus_id": "S247",
+   "title": "Enterprise composition architecture for micro-granular digital services and products",
+   "decision": "exclude",
+   "codes": [
+    "I1",
+    "E6",
+    "E4",
+    "E3",
+    "I2"
+   ],
+   "reason": "",
+   "ts": "2026-11-02T15:00:04.785Z"
+  },
+  {
+   "corpus_id": "S347",
+   "title": "Video games as spaces for providing information and awareness of algorithmic control in the gig economy",
+   "decision": "exclude",
+   "codes": [
+    "I1",
+    "I2",
+    "E6",
+    "I5",
+    "E4",
+    "E3"
+   ],
+   "reason": "",
+   "ts": "2026-11-02T15:05:05.813Z"
+  },
+  {
+   "corpus_id": "I104",
+   "title": "Trade-off on Sim2Real Learning: Real-world Learning Faster than Simulations",
+   "decision": "exclude",
+   "codes": [
+    "I1",
+    "I2",
+    "E4",
+    "E6"
+   ],
+   "reason": "",
+   "ts": "2026-11-02T15:35:28.332Z"
+  },
+  {
+   "corpus_id": "S314",
+   "title": "Towards Automatic Evaluation of Dialog Systems: A Model-Free Off-Policy Evaluation Approach",
+   "decision": "exclude",
+   "codes": [
+    "I1",
+    "I2",
+    "E3",
+    "E4",
+    "I5",
+    "E6"
+   ],
+   "reason": "",
+   "ts": "2026-11-02T15:42:46.417Z"
+  },
+  {
+   "corpus_id": "S069",
+   "title": "A game based virtual campus tour",
+   "decision": "exclude",
+   "codes": [
+    "I1",
+    "I2",
+    "E3",
+    "E4",
+    "E5",
+    "I6"
+   ],
+   "reason": "",
+   "ts": "2026-11-02T15:43:00.036Z"
+  },
+  {
+   "corpus_id": "I106",
+   "title": "Hypothesis-Driven Skill Discovery for Hierarchical Deep Reinforcement Learning",
+   "decision": "exclude",
+   "codes": [
+    "I1",
+    "I2",
+    "E3",
+    "E4"
+   ],
+   "reason": "",
+   "ts": "2026-11-02T15:43:20.233Z"
+  },
+  {
+   "corpus_id": "I020",
+   "title": "A Model-Based Exploration Policy in Deep Q-Network",
+   "decision": "exclude",
+   "codes": [
+    "I2",
+    "I1",
+    "E3",
+    "E4",
+    "I6",
+    "E5"
+   ],
+   "reason": "",
+   "ts": "2026-11-02T15:46:37.261Z"
+  },
+  {
+   "corpus_id": "S279",
+   "title": "Counterfactual experience augmented off-policy reinforcement learning",
+   "decision": "include",
+   "codes": [
+    "I1",
+    "I2",
+    "I3",
+    "I4",
+    "I5",
+    "I6"
+   ],
+   "reason": "",
+   "ts": "2026-11-02T16:33:39.494Z"
+  },
+  {
+   "corpus_id": "I214",
+   "title": "DynamicAttention: Dynamic KV Cache for Disaggregate LLM Inference",
+   "decision": "exclude",
+   "codes": [
+    "I1",
+    "I2",
+    "E3",
+    "E4",
+    "E5",
+    "E6"
+   ],
+   "reason": "",
+   "ts": "2026-11-02T16:34:55.065Z"
+  },
+  {
+   "corpus_id": "I132",
+   "title": "Work-in-progress—Developing an Evidence-Centered Model for Computational Thinking in Virtual Worlds with Children with Autism",
+   "decision": "exclude",
+   "codes": [
+    "I1",
+    "I2",
+    "E3",
+    "E4",
+    "E6"
+   ],
+   "reason": "",
+   "ts": "2026-11-02T16:35:30.929Z"
+  },
+  {
+   "corpus_id": "S030",
+   "title": "Model-based reinforcement learning: A survey",
+   "decision": "exclude",
+   "codes": [
+    "E1"
+   ],
+   "reason": "",
+   "ts": "2026-11-02T16:35:45.012Z"
+  },
+  {
+   "corpus_id": "I039",
+   "title": "Multiagent Graphical Games With Inverse Reinforcement Learning",
+   "decision": "exclude",
+   "codes": [
+    "E3",
+    "E4"
+   ],
+   "reason": "",
+   "ts": "2026-11-02T16:35:57.938Z"
+  },
+  {
+   "corpus_id": "S152",
+   "title": "Nash Equilibrium Solution Based on Safety-Guarding Reinforcement Learning in Nonzero-Sum Game",
+   "decision": "exclude",
+   "codes": [
+    "I1",
+    "E3",
+    "E4"
+   ],
+   "reason": "",
+   "ts": "2026-11-02T16:38:25.395Z"
+  },
+  {
+   "corpus_id": "S428",
+   "title": "Architecting Service-Dominant Digital Products",
+   "decision": "exclude",
+   "codes": [
+    "I1",
+    "E3",
+    "E4"
+   ],
+   "reason": "",
+   "ts": "2026-11-02T16:38:39.321Z"
+  },
+  {
+   "corpus_id": "S288",
+   "title": "Personalized Emotion-Adaptive Robot Control Strategy for Human-Robot Collaboration in Construction",
+   "decision": "exclude",
+   "codes": [
+    "I1",
+    "I2",
+    "E3",
+    "E4",
+    "E5"
+   ],
+   "reason": "",
+   "ts": "2026-11-02T16:46:13.161Z"
+  },
+  {
+   "corpus_id": "S213",
+   "title": "Applying opponent and environment modelling in decentralised multi-agent reinforcement learning",
+   "decision": "include",
+   "codes": [
+    "I1",
+    "I2",
+    "I3",
+    "I4",
+    "I5",
+    "I6"
+   ],
+   "reason": "",
+   "ts": "2026-11-02T17:47:00.009Z"
+  },
+  {
+   "corpus_id": "S296",
+   "title": "Spatial-Temporal Aware Visuomotor Diffusion Policy Learning",
+   "decision": "exclude",
+   "codes": [
+    "I1",
+    "I2",
+    "E6"
+   ],
+   "reason": "",
+   "ts": "2026-11-02T18:07:58.380Z"
+  },
+  {
+   "corpus_id": "S107",
+   "title": "ON THE ROLE OF PLANNING IN MODEL-BASED DEEP REINFORCEMENT LEARNING",
+   "decision": "include",
+   "codes": [
+    "I1",
+    "I2",
+    "I3",
+    "I4",
+    "I6",
+    "I5"
+   ],
+   "reason": "",
+   "ts": "2026-11-02T18:19:18.323Z"
+  },
+  {
+   "corpus_id": "I101",
+   "title": "An Adversarial Objective for Scalable Exploration",
+   "decision": "exclude",
+   "codes": [
+    "I2",
+    "I3",
+    "I4",
+    "E6"
+   ],
+   "reason": "",
+   "ts": "2026-11-02T19:16:46.073Z"
+  },
+  {
+   "corpus_id": "S370",
+   "title": "Handling Concurrency in Behavior Trees",
+   "decision": "exclude",
+   "codes": [
+    "I1",
+    "I2",
+    "E3",
+    "E4"
+   ],
+   "reason": "",
+   "ts": "2026-11-02T19:17:23.576Z"
+  },
+  {
+   "corpus_id": "I036",
+   "title": "Disentangling Controllable Object Through Video Prediction Improves Visual Reinforcement Learning",
+   "decision": "include",
+   "codes": [
+    "I1",
+    "I2",
+    "I3",
+    "I4",
+    "I6",
+    "I5"
+   ],
+   "reason": "",
+   "ts": "2026-11-02T19:19:00.234Z"
+  },
+  {
+   "corpus_id": "S109",
+   "title": "Do Embodied Agents Dream of Pixelated Sheep?: Embodied Decision Making using Language Guided World Modelling",
+   "decision": "include",
+   "codes": [
+    "I1",
+    "I2",
+    "I4",
+    "I3",
+    "I5",
+    "I6"
+   ],
+   "reason": "",
+   "ts": "2026-11-02T19:36:48.162Z"
+  },
+  {
+   "corpus_id": "I253",
+   "title": "Digital Twin-Based Collision Avoidance Planning and Control for Unmanned Aerial Vehicles with Dynamic Obstacles",
+   "decision": "exclude",
+   "codes": [
+    "I1",
+    "I2",
+    "E3",
+    "E4"
+   ],
+   "reason": "",
+   "ts": "2026-11-02T19:37:07.617Z"
+  },
+  {
+   "corpus_id": "I237",
+   "title": "An approach to modeling of smart agricultural services and scenarious",
+   "decision": "exclude",
+   "codes": [
+    "I1",
+    "I2",
+    "E3",
+    "E4",
+    "E5"
+   ],
+   "reason": "",
+   "ts": "2026-11-02T19:41:42.266Z"
+  },
+  {
+   "corpus_id": "I261",
+   "title": "Research on Application of Computer Big Data Technology in Robot Soccer Simulation Platform Based on OpenGL",
+   "decision": "exclude",
+   "codes": [
+    "I2",
+    "E3",
+    "E1",
+    "I6"
+   ],
+   "reason": "",
+   "ts": "2026-11-02T19:42:18.289Z"
+  },
+  {
+   "corpus_id": "S435",
+   "title": "Designing Plots for Multiplayer Games with the Use of Graph Transformation Rules",
+   "decision": "exclude",
+   "codes": [
+    "E3",
+    "E4"
+   ],
+   "reason": "",
+   "ts": "2026-11-02T21:42:36.545Z"
+  },
+  {
+   "corpus_id": "S044",
+   "title": "Frontiers and prospects of embodied AI: evolution of data, models, and systems",
+   "decision": "exclude",
+   "codes": [
+    "I1",
+    "I2",
+    "E6"
+   ],
+   "reason": "",
+   "ts": "2026-11-02T21:49:04.256Z"
+  },
+  {
+   "corpus_id": "S155",
+   "title": "CheckersGPT: Learning World Models through Language Modeling",
+   "decision": "exclude",
+   "codes": [
+    "I1",
+    "I2",
+    "E4"
+   ],
+   "reason": "",
+   "ts": "2026-11-03T15:41:41.025Z"
+  },
+  {
+   "corpus_id": "I175",
+   "title": "Advanced Optimization of Data Analysis for Walking-in-Place Locomotion Using Inertial Sensors in VR",
+   "decision": "exclude",
+   "codes": [
+    "E3",
+    "E4"
+   ],
+   "reason": "",
+   "ts": "2026-11-03T15:41:52.657Z"
+  },
+  {
+   "corpus_id": "S385",
+   "title": "Divergent Design: Disrupting Systems Through Game Experiences",
+   "decision": "exclude",
+   "codes": [
+    "E4"
+   ],
+   "reason": "",
+   "ts": "2026-11-03T15:42:14.569Z"
+  },
+  {
+   "corpus_id": "S463",
+   "title": "Crosston Tavern: Modulating Autonomous Characters Behaviour through Player-NPC Conversation",
+   "decision": "exclude",
+   "codes": [
+    "I1",
+    "I2",
+    "E3"
+   ],
+   "reason": "",
+   "ts": "2026-11-03T15:43:51.945Z"
+  },
+  {
+   "corpus_id": "S128",
+   "title": "Reinforcement learning-based intelligent energy management architecture for hybrid construction machinery",
+   "decision": "exclude",
+   "codes": [
+    "I1",
+    "E6"
+   ],
+   "reason": "",
+   "ts": "2026-11-03T15:50:34.476Z"
+  },
+  {
+   "corpus_id": "S284",
+   "title": "A Digital Twin Approach for Crowd Flow Modeling on Railway Station Platforms",
+   "decision": "exclude",
+   "codes": [
+    "I1",
+    "E6"
+   ],
+   "reason": "",
+   "ts": "2026-11-03T15:50:53.263Z"
+  },
+  {
+   "corpus_id": "S183",
+   "title": "Model-based multi-agent RL in zero-sum Markov games with near-optimal sample complexity",
+   "decision": "include",
+   "codes": [
+    "I1",
+    "I2",
+    "I3",
+    "I4",
+    "I6"
+   ],
+   "reason": "",
+   "ts": "2026-11-03T17:40:53.933Z"
+  },
+  {
+   "corpus_id": "S118",
+   "title": "A novel “video-game” simulator for training fetoscopic laser coagulation of anastomoses in twin-to-twin transfusion syndrome",
+   "decision": "exclude",
+   "codes": [
+    "I1",
+    "I2",
+    "E4",
+    "E3"
+   ],
+   "reason": "",
+   "ts": "2026-11-03T17:41:14.999Z"
+  },
+  {
+   "corpus_id": "I156",
+   "title": "Why? Why not? When? Visual Explanations of Agent Behaviour in Reinforcement Learning",
+   "decision": "exclude",
+   "codes": [
+    "I1",
+    "E4",
+    "E3"
+   ],
+   "reason": "",
+   "ts": "2026-11-03T17:41:47.437Z"
+  },
+  {
+   "corpus_id": "S291",
+   "title": "Improving Token-Based World Models with Parallel Observation Prediction",
+   "decision": "include",
+   "codes": [
+    "I1",
+    "I5",
+    "I6",
+    "I4",
+    "I3",
+    "I2"
+   ],
+   "reason": "",
+   "ts": "2026-11-03T17:42:09.418Z"
+  },
+  {
+   "corpus_id": "I067",
+   "title": "Research on Portfolio Optimization Based on Deep Reinforcement Learning",
+   "decision": "exclude",
+   "codes": [
+    "I1",
+    "I2",
+    "E3",
+    "E4",
+    "I5",
+    "E6"
+   ],
+   "reason": "",
+   "ts": "2026-11-03T17:43:06.190Z"
+  },
+  {
+   "corpus_id": "S404",
+   "title": "SGOOD: Substructure-enhanced Graph-Level Out-of-Distribution Detection",
+   "decision": "exclude",
+   "codes": [
+    "E3",
+    "E4",
+    "E6"
+   ],
+   "reason": "",
+   "ts": "2026-11-03T17:43:28.904Z"
+  },
+  {
+   "corpus_id": "I196",
+   "title": "NavMorph: A Self-Evolving World Model for Vision-and-Language Navigation in Continuous Environments",
+   "decision": "include",
+   "codes": [
+    "I5",
+    "I4",
+    "I1",
+    "I3",
+    "I2"
+   ],
+   "reason": "",
+   "ts": "2026-11-03T17:45:06.665Z"
+  },
+  {
+   "corpus_id": "S121",
+   "title": "Model-based reinforcement learning control of reaction-diffusion problems",
+   "decision": "exclude",
+   "codes": [
+    "E6"
+   ],
+   "reason": "",
+   "ts": "2026-11-03T17:44:30.998Z"
+  },
+  {
+   "corpus_id": "I142",
+   "title": "Real-World Simulation Through Obstacle Avoiding Robot",
+   "decision": "exclude",
+   "codes": [
+    "E4",
+    "E3",
+    "E1"
+   ],
+   "reason": "",
+   "ts": "2026-11-03T17:46:04.740Z"
+  },
+  {
+   "corpus_id": "S007",
+   "title": "Efficient World Models with Context-Aware Tokenization",
+   "decision": "include",
+   "codes": [
+    "I1",
+    "I2",
+    "I4",
+    "I3",
+    "I5",
+    "I6"
+   ],
+   "reason": "",
+   "ts": "2026-11-03T17:52:11.113Z"
+  },
+  {
+   "corpus_id": "S139",
+   "title": "Exploring the Impact of User Experience Elements on Virtual Reality for Emotion Regulation Through mVR-Real App",
+   "decision": "exclude",
+   "codes": [
+    "I1",
+    "I2",
+    "E4",
+    "E3"
+   ],
+   "reason": "",
+   "ts": "2026-11-03T18:05:34.201Z"
+  },
+  {
+   "corpus_id": "I017",
+   "title": "Bootstrapped model learning and error correction for planning with uncertainty in model-based RL",
+   "decision": "include",
+   "codes": [
+    "I6",
+    "I5",
+    "I4",
+    "I2",
+    "I1",
+    "I3"
+   ],
+   "reason": "",
+   "ts": "2026-11-03T18:06:37.856Z"
+  },
+  {
+   "corpus_id": "S047",
+   "title": "UAV-assisted task offloading system using dung beetle optimization algorithm & deep reinforcement learning",
+   "decision": "exclude",
+   "codes": [
+    "I1",
+    "E6"
+   ],
+   "reason": "",
+   "ts": "2026-11-03T18:07:27.427Z"
+  },
+  {
+   "corpus_id": "S146",
+   "title": "Toward Using ChatGPT to Generate Theme-Relevant Simulated Storyworlds",
+   "decision": "exclude",
+   "codes": [
+    "E1"
+   ],
+   "reason": "",
+   "ts": "2026-11-03T18:08:21.150Z"
+  },
+  {
+   "corpus_id": "S219",
+   "title": "Hierarchical online energy management for off-road hybrid electric vehicles: integrating real-time planning with multi-agent expert knowledge",
+   "decision": "exclude",
+   "codes": [
+    "E6"
+   ],
+   "reason": "",
+   "ts": "2026-11-03T18:09:47.227Z"
+  },
+  {
+   "corpus_id": "S073",
+   "title": "Q-CP: Learning Action Values for Cooperative Planning",
+   "decision": "exclude",
+   "codes": [
+    "E6"
+   ],
+   "reason": "",
+   "ts": "2026-11-03T18:12:03.287Z"
+  },
+  {
+   "corpus_id": "S036",
+   "title": "Unified waste metrics: A gamified tool in next-generation strategic planning",
+   "decision": "exclude",
+   "codes": [
+    "I1",
+    "I2",
+    "E3",
+    "E4",
+    "E6"
+   ],
+   "reason": "",
+   "ts": "2026-11-03T18:12:50.109Z"
+  },
+  {
+   "corpus_id": "I037",
+   "title": "Single and Multi-Agent Deep Reinforcement Learning for AI-Enabled Wireless Networks: A Tutorial",
+   "decision": "exclude",
+   "codes": [
+    "E1"
+   ],
+   "reason": "",
+   "ts": "2026-11-03T18:17:08.023Z"
+  },
+  {
+   "corpus_id": "I075",
+   "title": "Terrain Generation Based on Real World Locations for Military Training and Simulation",
+   "decision": "exclude",
+   "codes": [
+    "E1"
+   ],
+   "reason": "",
+   "ts": "2026-11-03T18:17:20.134Z"
+  },
+  {
+   "corpus_id": "S469",
+   "title": "Multi-step Greedy Reinforcement Learning Algorithms",
+   "decision": "exclude",
+   "codes": [
+    "E4"
+   ],
+   "reason": "",
+   "ts": "2026-11-03T18:17:40.171Z"
+  },
+  {
+   "corpus_id": "S362",
+   "title": "Question Answering for Visual Navigation in Human-Centered Environments",
+   "decision": "exclude",
+   "codes": [
+    "E1",
+    "E3"
+   ],
+   "reason": "",
+   "ts": "2026-11-03T18:17:50.201Z"
+  },
+  {
+   "corpus_id": "S349",
+   "title": "SIMPLE, GOOD, FAST: SELF-SUPERVISED WORLD MODELS FREE OF BAGGAGE",
+   "decision": "include",
+   "codes": [
+    "I1",
+    "I2",
+    "I3",
+    "I4",
+    "I5",
+    "I6"
+   ],
+   "reason": "",
+   "ts": "2026-11-03T18:18:31.533Z"
+  },
+  {
+   "corpus_id": "S113",
+   "title": "Video game simulation on car driving: Analysis of participants' gaze behavior and perception of usability, risk, and visual attention",
+   "decision": "exclude",
+   "codes": [
+    "E3",
+    "E4"
+   ],
+   "reason": "",
+   "ts": "2026-11-03T18:18:47.837Z"
+  },
+  {
+   "corpus_id": "S409",
+   "title": "Experimental Verification of the Field Robotic System for Pipeline Maintenance",
+   "decision": "exclude",
+   "codes": [
+    "E6"
+   ],
+   "reason": "",
+   "ts": "2026-11-03T18:19:17.661Z"
+  },
+  {
+   "corpus_id": "S301",
+   "title": "ReSpAct: Harmonizing Reasoning, Speaking, and Acting Towards Building Large Language Model-Based Conversational AI Agents",
+   "decision": "exclude",
+   "codes": [
+    "E4",
+    "E3"
+   ],
+   "reason": "",
+   "ts": "2026-11-03T18:20:11.574Z"
+  },
+  {
+   "corpus_id": "S442",
+   "title": "Filter Before Mixing: Per-Modality Denoising for Multimodal RL with Application to Health Management †",
+   "decision": "include",
+   "codes": [
+    "I1",
+    "I2",
+    "I3",
+    "I6",
+    "I5"
+   ],
+   "reason": "",
+   "ts": "2026-11-03T18:21:02.692Z"
+  },
+  {
+   "corpus_id": "S041",
+   "title": "Large Model Empowered Metaverse: State-of-the-Art, Challenges, and Opportunities",
+   "decision": "exclude",
+   "codes": [
+    "I1",
+    "I2",
+    "E3",
+    "E4"
+   ],
+   "reason": "",
+   "ts": "2026-11-03T18:22:56.882Z"
+  },
+  {
+   "corpus_id": "I239",
+   "title": "Digital Twin in Industry 4.0: Technologies, Applications and Challenges",
+   "decision": "exclude",
+   "codes": [
+    "E4",
+    "E3"
+   ],
+   "reason": "",
+   "ts": "2026-11-03T18:23:23.769Z"
+  },
+  {
+   "corpus_id": "S491",
+   "title": "A game theoretic model for the formation of navigable small-world networks-the tradeoff between distance and reciprocity",
+   "decision": "exclude",
+   "codes": [
+    "E3",
+    "E4",
+    "E6"
+   ],
+   "reason": "",
+   "ts": "2026-11-03T18:24:11.555Z"
+  },
+  {
+   "corpus_id": "I083",
+   "title": "Forward Model Learning for Motion Control Tasks",
+   "decision": "include",
+   "codes": [
+    "I1",
+    "I6",
+    "I5",
+    "I2",
+    "I3",
+    "I4"
+   ],
+   "reason": "",
+   "ts": "2026-11-03T18:25:21.940Z"
+  },
+  {
+   "corpus_id": "S300",
+   "title": "Decision-oriented composition architecture for digital transformation",
+   "decision": "exclude",
+   "codes": [
+    "E6"
+   ],
+   "reason": "",
+   "ts": "2026-11-03T18:25:36.559Z"
+  },
+  {
+   "corpus_id": "I013",
+   "title": "Model-Based Reinforcement Learning for Robotic Arm Control with Limited Environment Interaction",
+   "decision": "exclude",
+   "codes": [
+    "E6"
+   ],
+   "reason": "",
+   "ts": "2026-11-03T18:25:46.041Z"
+  },
+  {
+   "corpus_id": "S074",
+   "title": "Geometrycrafter: Consistent Geometry Estimation for Open-World Videos With Diffusion Priors",
+   "decision": "exclude",
+   "codes": [
+    "E4",
+    "E6"
+   ],
+   "reason": "",
+   "ts": "2026-11-03T18:28:01.557Z"
+  },
+  {
+   "corpus_id": "S028",
+   "title": "Sustainable, inclusive city-making through smart, playable environments: developing and testing the CO2rdinates pervasive mobile game",
+   "decision": "exclude",
+   "codes": [
+    "E3"
+   ],
+   "reason": "",
+   "ts": "2026-11-03T18:28:17.849Z"
+  },
+  {
+   "corpus_id": "S287",
+   "title": "Abstract state transition graphs for model-based reinforcement learning",
+   "decision": "exclude",
+   "codes": [
+    "E6"
+   ],
+   "reason": "",
+   "ts": "2026-11-03T18:28:32.994Z"
+  },
+  {
+   "corpus_id": "S481",
+   "title": "Open-World Learning under Dataset Shift",
+   "decision": "exclude",
+   "codes": [
+    "E3",
+    "E4"
+   ],
+   "reason": "",
+   "ts": "2026-11-03T18:30:06.381Z"
+  },
+  {
+   "corpus_id": "S403",
+   "title": "WorldGrow: Generating Infinite 3D World",
+   "decision": "include",
+   "codes": [
+    "I1",
+    "I2",
+    "I3",
+    "I5",
+    "I6"
+   ],
+   "reason": "",
+   "ts": "2026-11-03T18:31:13.684Z"
+  },
+  {
+   "corpus_id": "S050",
+   "title": "Instructors’ Perceptions of the Development of Work-readiness through Simulations",
+   "decision": "exclude",
+   "codes": [
+    "E3",
+    "E4"
+   ],
+   "reason": "",
+   "ts": "2026-11-03T18:31:38.556Z"
+  },
+  {
+   "corpus_id": "S202",
+   "title": "Multiple perspectives of digital enterprise architecture",
+   "decision": "exclude",
+   "codes": [
+    "E6"
+   ],
+   "reason": "",
+   "ts": "2026-11-03T18:32:58.344Z"
+  },
+  {
+   "corpus_id": "S419",
+   "title": "The concept of safety and security education in the context of sustainability",
+   "decision": "exclude",
+   "codes": [
+    "E3",
+    "E4"
+   ],
+   "reason": "",
+   "ts": "2026-11-03T18:33:11.995Z"
+  },
+  {
+   "corpus_id": "S189",
+   "title": "Research on the game of fishermen's cooperative behavior in developing marine carbon sink fisheries from a complex network perspective",
+   "decision": "exclude",
+   "codes": [
+    "E4",
+    "E6"
+   ],
+   "reason": "",
+   "ts": "2026-11-03T18:33:26.949Z"
+  },
+  {
+   "corpus_id": "S378",
+   "title": "ReSim: Reliable World Simulation for Autonomous Driving",
+   "decision": "include",
+   "codes": [
+    "I1",
+    "I2",
+    "I3",
+    "I4",
+    "I5",
+    "I6"
+   ],
+   "reason": "",
+   "ts": "2026-11-03T18:35:22.386Z"
+  },
+  {
+   "corpus_id": "I059",
+   "title": "A Parameter Sharing Method for Reinforcement Learning Model between AirSim and UAVs",
+   "decision": "exclude",
+   "codes": [
+    "I1",
+    "I2",
+    "E3",
+    "E4",
+    "E6"
+   ],
+   "reason": "",
+   "ts": "2026-11-03T18:41:41.426Z"
+  },
+  {
+   "corpus_id": "S482",
+   "title": "Synthesizing Realistic Cracked Terrain for Virtual Arid Environment Generation",
+   "decision": "exclude",
+   "codes": [
+    "E3",
+    "E4"
+   ],
+   "reason": "",
+   "ts": "2026-11-03T18:41:54.406Z"
+  },
+  {
+   "corpus_id": "S286",
+   "title": "Real-Time Handgun Detection Using YOLO and a Custom Videogame Dataset",
+   "decision": "exclude",
+   "codes": [
+    "E4",
+    "E3"
+   ],
+   "reason": "",
+   "ts": "2026-11-03T18:45:27.317Z"
+  },
+  {
+   "corpus_id": "S413",
+   "title": "Safe Stabilization Control for Interconnected Virtual-Real Systems via Model-based Reinforcement Learning",
+   "decision": "exclude",
+   "codes": [
+    "E6"
+   ],
+   "reason": "",
+   "ts": "2026-11-03T14:21:00.000Z"
+  },
+  {
+   "corpus_id": "S396",
+   "title": "Online and Offline Reinforcement Learning by Planning with a Learned Model",
+   "decision": "include",
+   "codes": [
+    "I2",
+    "I1",
+    "I3",
+    "I5",
+    "I6",
+    "I4"
+   ],
+   "reason": "",
+   "ts": "2026-11-03T14:24:00.000Z"
+  },
+  {
+   "corpus_id": "S070",
+   "title": "WorldWander: Bridging Egocentric and Exocentric Worlds in Video Generation",
+   "decision": "exclude",
+   "codes": [
+    "I1",
+    "I2",
+    "E4",
+    "E6"
+   ],
+   "reason": "",
+   "ts": "2026-11-03T14:27:00.000Z"
+  },
+  {
+   "corpus_id": "I223",
+   "title": "Modeling and Study of Information Transfer in Complex Network",
+   "decision": "exclude",
+   "codes": [
+    "E3",
+    "E4",
+    "E6"
+   ],
+   "reason": "",
+   "ts": "2026-11-03T14:30:00.000Z"
+  },
+  {
+   "corpus_id": "S168",
+   "title": "Med-MuZero: A Model-Based Reinforcement Learning Approach for High-Accuracy Medical Image Diagnosis",
+   "decision": "exclude",
+   "codes": [
+    "E6",
+    "E4"
+   ],
+   "reason": "",
+   "ts": "2026-11-03T14:33:00.000Z"
+  },
+  {
+   "corpus_id": "S364",
+   "title": "ManiGaussian: Dynamic Gaussian Splatting for Multi-task Robotic Manipulation",
+   "decision": "include",
+   "codes": [
+    "I6",
+    "I1",
+    "I2",
+    "I3",
+    "I4",
+    "I5"
+   ],
+   "reason": "",
+   "ts": "2026-11-03T14:36:00.000Z"
+  },
+  {
+   "corpus_id": "S472",
+   "title": "Autonomous Vehicle Navigation Using Deep Learning",
+   "decision": "exclude",
+   "codes": [
+    "I1",
+    "I2",
+    "E3",
+    "E4"
+   ],
+   "reason": "",
+   "ts": "2026-11-03T14:39:00.000Z"
+  },
+  {
+   "corpus_id": "S426",
+   "title": "Learning Finite State Machines from Gameplay Video",
+   "decision": "include",
+   "codes": [
+    "I2",
+    "I3",
+    "I1",
+    "I5",
+    "I4",
+    "I6"
+   ],
+   "reason": "",
+   "ts": "2026-11-03T14:42:00.000Z"
+  },
+  {
+   "corpus_id": "I114",
+   "title": "Benchmark Generation Framework with Customizable Distortions for Image Classifier Robustness",
+   "decision": "exclude",
+   "codes": [
+    "E3",
+    "E4"
+   ],
+   "reason": "",
+   "ts": "2026-11-03T14:45:00.000Z"
+  },
+  {
+   "corpus_id": "S271",
+   "title": "Using virtual worlds to investigate perceived affordances on learned navigation and objective location performance",
+   "decision": "exclude",
+   "codes": [
+    "I1",
+    "I2",
+    "E3",
+    "E4"
+   ],
+   "reason": "",
+   "ts": "2026-11-03T14:48:00.000Z"
+  },
+  {
+   "corpus_id": "S366",
+   "title": "PLANNING IN STOCHASTIC ENVIRONMENTS WITH A LEARNED MODEL",
+   "decision": "include",
+   "codes": [
+    "I1",
+    "I2",
+    "I3",
+    "I4",
+    "I5",
+    "I6"
+   ],
+   "reason": "",
+   "ts": "2026-11-03T14:51:00.000Z"
+  },
+  {
+   "corpus_id": "I233",
+   "title": "Empowering the Metaverse with Generative AI: Survey and Future Directions",
+   "decision": "exclude",
+   "codes": [
+    "E1"
+   ],
+   "reason": "",
+   "ts": "2026-11-03T14:54:00.000Z"
+  },
+  {
+   "corpus_id": "I136",
+   "title": "Stochastic Observation Prediction for Efficient Reinforcement Learning in Robotics",
+   "decision": "exclude",
+   "codes": [
+    "E6"
+   ],
+   "reason": "",
+   "ts": "2026-11-03T14:57:00.000Z"
+  },
+  {
+   "corpus_id": "S438",
+   "title": "A Sharp Analysis of Model-based Reinforcement Learning with Self-Play",
+   "decision": "include",
+   "codes": [
+    "I1",
+    "I4",
+    "I3",
+    "I2"
+   ],
+   "reason": "",
+   "ts": "2026-11-03T15:00:00.000Z"
+  },
+  {
+   "corpus_id": "I118",
+   "title": "Learning to Simulate Dynamic Environments With GameGAN",
+   "decision": "include",
+   "codes": [
+    "I1",
+    "I2",
+    "I3",
+    "I4",
+    "I5",
+    "I6"
+   ],
+   "reason": "",
+   "ts": "2026-11-03T15:03:00.000Z"
+  },
+  {
+   "corpus_id": "S194",
+   "title": "Automating the Deployment of Cyber Range with OpenStack",
+   "decision": "exclude",
+   "codes": [
+    "I1",
+    "E4",
+    "E3"
+   ],
+   "reason": "",
+   "ts": "2026-11-03T15:06:00.000Z"
+  },
+  {
+   "corpus_id": "A008",
+   "title": "Will GenAI and World Models Give the Metaverse a Second Life-",
+   "decision": "exclude",
+   "codes": [
+    "E1",
+    "E3"
+   ],
+   "reason": "",
+   "ts": "2026-11-03T15:09:00.000Z"
+  },
+  {
+   "corpus_id": "S087",
+   "title": "People Can Adaptively Exploit Model-free and Model-based Reinforcement Learning in Competitive Games",
+   "decision": "exclude",
+   "codes": [
+    "E4",
+    "E3"
+   ],
+   "reason": "",
+   "ts": "2026-11-03T15:12:00.000Z"
+  },
+  {
+   "corpus_id": "I085",
+   "title": "Rollout-based Shapley Values for Explainable Cooperative Multi-Agent Reinforcement Learning",
+   "decision": "exclude",
+   "codes": [
+    "E4",
+    "E3"
+   ],
+   "reason": "",
+   "ts": "2026-11-03T15:15:00.000Z"
+  },
+  {
+   "corpus_id": "S158",
+   "title": "MASTERING MEMORY TASKS WITH WORLD MODELS",
+   "decision": "include",
+   "codes": [
+    "I1",
+    "I2",
+    "I3",
+    "I4",
+    "I6",
+    "I5"
+   ],
+   "reason": "",
+   "ts": "2026-11-03T15:18:00.000Z"
+  },
+  {
+   "corpus_id": "S436",
+   "title": "Gender Effects in Directed versus Incidental Learning in a 3D Virtual World Simulation",
+   "decision": "exclude",
+   "codes": [
+    "E3",
+    "E4"
+   ],
+   "reason": "",
+   "ts": "2026-11-03T15:21:00.000Z"
+  },
+  {
+   "corpus_id": "S468",
+   "title": "OPEN-WORLD REINFORCEMENT LEARNING OVER LONG SHORT-TERM IMAGINATION",
+   "decision": "include",
+   "codes": [
+    "I1",
+    "I2",
+    "I3",
+    "I4",
+    "I5",
+    "I6"
+   ],
+   "reason": "",
+   "ts": "2026-11-03T15:24:00.000Z"
+  },
+  {
+   "corpus_id": "S196",
+   "title": "Knot So Simple: A Minimalistic Environment for Spatial Reasoning",
+   "decision": "include",
+   "codes": [
+    "I1",
+    "I5",
+    "I2",
+    "I6"
+   ],
+   "reason": "VERY UNSURE< MUST CHECK WITH NIKHIL",
+   "ts": "2026-11-03T15:27:00.000Z"
+  },
+  {
+   "corpus_id": "I240",
+   "title": "How Simulation Helps Autonomous Driving: A Survey of Sim2real, Digital Twins, and Parallel Intelligence",
+   "decision": "exclude",
+   "codes": [
+    "I2",
+    "E1"
+   ],
+   "reason": "",
+   "ts": "2026-11-03T15:30:00.000Z"
+  },
+  {
+   "corpus_id": "S079",
+   "title": "The open-world object counting algorithm based on YOLO-WOLD",
+   "decision": "exclude",
+   "codes": [
+    "I1",
+    "I2",
+    "E3",
+    "E4"
+   ],
+   "reason": "",
+   "ts": "2026-11-03T15:33:00.000Z"
+  },
+  {
+   "corpus_id": "I177",
+   "title": "Repeatable Simulation for Highly Automated Driving Development and Testing",
+   "decision": "exclude",
+   "codes": [
+    "I1",
+    "I2",
+    "E4",
+    "E3"
+   ],
+   "reason": "",
+   "ts": "2026-11-03T15:36:00.000Z"
+  },
+  {
+   "corpus_id": "I128",
+   "title": "Natural Selection Simulator using Machine Learning",
+   "decision": "exclude",
+   "codes": [
+    "I2",
+    "E4",
+    "E3"
+   ],
+   "reason": "",
+   "ts": "2026-11-03T15:39:00.000Z"
+  },
+  {
+   "corpus_id": "S122",
+   "title": "A Generative Neuro-Cognitive Architecture Using Quantum Algorithms for the Autonomous Behavior of a Smart Agent in a Simulation Environment",
+   "decision": "include",
+   "codes": [
+    "I1",
+    "I2",
+    "I5",
+    "I6"
+   ],
+   "reason": "",
+   "ts": "2026-11-03T15:42:00.000Z"
+  },
+  {
+   "corpus_id": "S035",
+   "title": "Combining Off and On-Policy Training in Model-Based Reinforcement Learning",
+   "decision": "include",
+   "codes": [
+    "I1",
+    "I2",
+    "I6",
+    "I4",
+    "I5",
+    "I3"
+   ],
+   "reason": "",
+   "ts": "2026-11-03T15:45:00.000Z"
+  },
+  {
+   "corpus_id": "I033",
+   "title": "Optimal Control for Positive Systems Using Linear Programming",
+   "decision": "exclude",
+   "codes": [
+    "E3",
+    "E6"
+   ],
+   "reason": "",
+   "ts": "2026-11-03T15:48:00.000Z"
+  },
+  {
+   "corpus_id": "I288",
+   "title": "Non-Real-Time Digital Twin for Energy-Efficient Task Offloading in Mobile Edge Computing",
+   "decision": "exclude",
+   "codes": [
+    "E3",
+    "E6"
+   ],
+   "reason": "",
+   "ts": "2026-11-03T15:51:00.000Z"
+  },
+  {
+   "corpus_id": "I153",
+   "title": "The Matter of Deep Reinforcement Learning Towards Practical AI Applications",
+   "decision": "exclude",
+   "codes": [
+    "E3",
+    "E4"
+   ],
+   "reason": "",
+   "ts": "2026-11-03T15:54:00.000Z"
+  },
+  {
+   "corpus_id": "S089",
+   "title": "5G Link Emulation Based on Channel Properties in a 3D Virtual World Model",
+   "decision": "exclude",
+   "codes": [
+    "E3",
+    "E4"
+   ],
+   "reason": "",
+   "ts": "2026-11-03T15:57:00.000Z"
+  },
+  {
+   "corpus_id": "S484",
+   "title": "Pursuit-Evasion Game for AAV Anti-Jamming Communications: An Opponent Modeling Based Reinforcement Learning Approach",
+   "decision": "exclude",
+   "codes": [
+    "E3",
+    "E4"
+   ],
+   "reason": "",
+   "ts": "2026-11-03T16:00:00.000Z"
+  },
+  {
+   "corpus_id": "S350",
+   "title": "Digital Twin-Driven VCTS Control: An Iterative Apporach Using Model-Based Reinforcement Learning",
+   "decision": "exclude",
+   "codes": [
+    "I1",
+    "I2",
+    "I3",
+    "I4",
+    "I5",
+    "E6"
+   ],
+   "reason": "",
+   "ts": "2026-11-03T16:03:00.000Z"
+  },
+  {
+   "corpus_id": "S104",
+   "title": "Lessons Learned from Utilizing Guided Policy Search for Human-Robot Handovers with a Collaborative Robot",
+   "decision": "exclude",
+   "codes": [
+    "E3",
+    "E4"
+   ],
+   "reason": "",
+   "ts": "2026-11-03T16:06:00.000Z"
+  },
+  {
+   "corpus_id": "S246",
+   "title": "Synthesized trust learning from limited human feedback for human-load-reduced multi-robot deployments",
+   "decision": "exclude",
+   "codes": [
+    "E6"
+   ],
+   "reason": "",
+   "ts": "2026-11-03T16:09:00.000Z"
+  },
+  {
+   "corpus_id": "S478",
+   "title": "MASTERING ATARI WITH DISCRETE WORLD MODELS",
+   "decision": "include",
+   "codes": [
+    "I6",
+    "I5",
+    "I4",
+    "I3",
+    "I2",
+    "I1"
+   ],
+   "reason": "",
+   "ts": "2026-11-03T16:12:00.000Z"
+  },
+  {
+   "corpus_id": "S160",
+   "title": "Efficient Integration of External Knowledge to LLM-based World Models via Retrieval-Augmented Generation and Reinforcement Learning",
+   "decision": "include",
+   "codes": [
+    "I1",
+    "I2",
+    "I3",
+    "I4",
+    "I6",
+    "I5"
+   ],
+   "reason": "",
+   "ts": "2026-11-03T16:15:00.000Z"
+  },
+  {
+   "corpus_id": "S380",
+   "title": "Evolutionary F1 Race Strategy",
+   "decision": "exclude",
+   "codes": [
+    "E3",
+    "E4"
+   ],
+   "reason": "",
+   "ts": "2026-11-03T16:18:00.000Z"
+  },
+  {
+   "corpus_id": "S330",
+   "title": "Autonomous Underwater Environment Perceiving and Modeling: An Experimental Campaign With FeelHippo AUV for Forward Looking Sonar-Based Automatic Target Recognition and Data Association",
+   "decision": "exclude",
+   "codes": [
+    "E3",
+    "E4",
+    "E6"
+   ],
+   "reason": "",
+   "ts": "2026-11-03T16:21:00.000Z"
+  },
+  {
+   "corpus_id": "S328",
+   "title": "DyMoDreamer: World Modeling with Dynamic Modulation",
+   "decision": "include",
+   "codes": [
+    "I6",
+    "I5",
+    "I3",
+    "I2",
+    "I1",
+    "I4"
+   ],
+   "reason": "",
+   "ts": "2026-11-03T16:24:00.000Z"
+  },
+  {
+   "corpus_id": "S119",
+   "title": "Predicting Large-scaled, Cloud-hosted Virtual World Resource Demands for Automated Load Balancing",
+   "decision": "exclude",
+   "codes": [
+    "E5",
+    "E6"
+   ],
+   "reason": "",
+   "ts": "2026-11-03T16:27:00.000Z"
+  },
+  {
+   "corpus_id": "S272",
+   "title": "Probing for consciousness in machines",
+   "decision": "exclude",
+   "codes": [
+    "I1",
+    "I2",
+    "E4"
+   ],
+   "reason": "",
+   "ts": "2026-11-03T16:30:00.000Z"
+  },
+  {
+   "corpus_id": "S452",
+   "title": "A novel model-based reinforcement learning algorithm for solving the problem of unbalanced reward",
+   "decision": "include",
+   "codes": [
+    "I5",
+    "I6"
+   ],
+   "reason": "",
+   "ts": "2026-11-03T16:36:00.000Z"
+  },
+  {
+   "corpus_id": "S180",
+   "title": "Remote hands-on training with a novel “video-game” simulator for teaching fetoscopic laser techniques for ablation of placental anastomoses in twin-to-twin syndrome",
+   "decision": "exclude",
+   "codes": [
+    "E1"
+   ],
+   "reason": "",
+   "ts": "2026-11-03T16:33:00.000Z"
+  },
+  {
+   "corpus_id": "S201",
+   "title": "RPRP-SAP: A Robust and Precise ResNet Predictor for Steering Angle Prediction of Autonomous Vehicles",
+   "decision": "exclude",
+   "codes": [
+    "E3",
+    "E4"
+   ],
+   "reason": "",
+   "ts": "2026-11-03T16:39:00.000Z"
+  },
+  {
+   "corpus_id": "S303",
+   "title": "RDF∗ graph database as interlingua for the textworld challenge",
+   "decision": "exclude",
+   "codes": [
+    "E3",
+    "E4"
+   ],
+   "reason": "",
+   "ts": "2026-11-03T16:42:00.000Z"
+  },
+  {
+   "corpus_id": "S270",
+   "title": "Meraki: Encouraging Language Learning in Real-World Simulations Through AI Para-Social Relationship Building",
+   "decision": "exclude",
+   "codes": [
+    "E4",
+    "E3"
+   ],
+   "reason": "",
+   "ts": "2026-11-03T16:45:00.000Z"
+  },
+  {
+   "corpus_id": "I024",
+   "title": "Immersive Adventure Games Development using 360-degree video",
+   "decision": "exclude",
+   "codes": [
+    "E4",
+    "E3"
+   ],
+   "reason": "",
+   "ts": "2026-11-03T16:48:00.000Z"
+  },
+  {
+   "corpus_id": "S276",
+   "title": "Toward stable world models: Measuring and addressing world instability in generative environments",
+   "decision": "include",
+   "codes": [
+    "I1",
+    "I2",
+    "I3",
+    "I4",
+    "I5",
+    "I6"
+   ],
+   "reason": "",
+   "ts": "2026-11-03T16:51:00.000Z"
+  },
+  {
+   "corpus_id": "S033",
+   "title": "Learning Regularized Graphon Mean-Field Games with Unknown Graphons",
+   "decision": "include",
+   "codes": [
+    "I2",
+    "I1",
+    "I3",
+    "I5"
+   ],
+   "reason": "",
+   "ts": "2026-11-03T16:54:00.000Z"
+  },
+  {
+   "corpus_id": "I249",
+   "title": "A Motion Planning and Tracking Framework for Autonomous Vehicles Based on Artificial Potential Field Elaborated Resistance Network Approach",
+   "decision": "exclude",
+   "codes": [
+    "E3",
+    "E4"
+   ],
+   "reason": "",
+   "ts": "2026-11-03T16:57:00.000Z"
+  },
+  {
+   "corpus_id": "S274",
+   "title": "Incremental Few-Shot Adaptation for Non-Prehensile Object Manipulation Using Parallelizable Physics Simulators",
+   "decision": "exclude",
+   "codes": [
+    "E6",
+    "E3"
+   ],
+   "reason": "",
+   "ts": "2026-11-03T17:00:00.000Z"
+  },
+  {
+   "corpus_id": "I307",
+   "title": "Artificial General Intelligence (AGI–Native Wireless Systems with Common Sense",
+   "decision": "exclude",
+   "codes": [
+    "E3",
+    "E1",
+    "E4",
+    "E6"
+   ],
+   "reason": "",
+   "ts": "2026-11-03T17:03:00.000Z"
+  },
+  {
+   "corpus_id": "S384",
+   "title": "ENHANCING SAFETY TRAINING AND HAZARD IDENTIFICATION IN CONSTRUCTION PROJECTS USING 360-DEGREE PANORAMIC IMAGES",
+   "decision": "exclude",
+   "codes": [
+    "E3",
+    "E4"
+   ],
+   "reason": "",
+   "ts": "2026-11-03T17:06:00.000Z"
+  },
+  {
+   "corpus_id": "S340",
+   "title": "Fmri evidence for default mode network deactivation associated with rapid eye movements in sleep",
+   "decision": "exclude",
+   "codes": [
+    "E6",
+    "E3",
+    "E4"
+   ],
+   "reason": "",
+   "ts": "2026-11-03T17:09:00.000Z"
+  },
+  {
+   "corpus_id": "S177",
+   "title": "Generalized Self-Play Reinforcement Learning for Othello under Dynamic Board Constraints",
+   "decision": "exclude",
+   "codes": [
+    "E3",
+    "E4"
+   ],
+   "reason": "",
+   "ts": "2026-11-03T17:12:00.000Z"
+  },
+  {
+   "corpus_id": "S253",
+   "title": "Damage Optimization in Video Games: A Player-Driven Co-Creative Approach",
+   "decision": "exclude",
+   "codes": [
+    "E3",
+    "E4"
+   ],
+   "reason": "",
+   "ts": "2026-11-03T17:15:00.000Z"
+  },
+  {
+   "corpus_id": "S206",
+   "title": "What Drives Success in Physical Planning with Joint-Embedding Predictive World Models?",
+   "decision": "include",
+   "codes": [
+    "I1",
+    "I2",
+    "I4",
+    "I3",
+    "I6"
+   ],
+   "reason": "",
+   "ts": "2026-11-03T17:18:00.000Z"
+  },
+  {
+   "corpus_id": "S167",
+   "title": "Do Vision-Language Models Have Internal World Models? Towards an Atomic Evaluation",
+   "decision": "exclude",
+   "codes": [
+    "E3",
+    "E4"
+   ],
+   "reason": "",
+   "ts": "2026-11-03T17:21:00.000Z"
+  },
+  {
+   "corpus_id": "I186",
+   "title": "Digital twin technology for virtual testing of power system relay protection",
+   "decision": "exclude",
+   "codes": [
+    "E6"
+   ],
+   "reason": "",
+   "ts": "2026-11-03T17:24:00.000Z"
+  },
+  {
+   "corpus_id": "S082",
+   "title": "Pre-Trained Video Generative Models as World Simulators",
+   "decision": "include",
+   "codes": [
+    "I1",
+    "I2",
+    "I3",
+    "I4",
+    "I5"
+   ],
+   "reason": "",
+   "ts": "2026-11-03T17:27:00.000Z"
+  },
+  {
+   "corpus_id": "S326",
+   "title": "Cesium Tiles for High-Realism Simulation and Comparing SLAM Results in Corresponding Virtual and Real-World Environments",
+   "decision": "exclude",
+   "codes": [
+    "E3",
+    "E4"
+   ],
+   "reason": "",
+   "ts": "2026-11-03T17:30:00.000Z"
+  },
+  {
+   "corpus_id": "S230",
+   "title": "The Matrix: Infinite-Horizon World Generation with Real-Time Moving Control",
+   "decision": "include",
+   "codes": [
+    "I1",
+    "I2",
+    "I3",
+    "I4",
+    "I5",
+    "I6"
+   ],
+   "reason": "",
+   "ts": "2026-11-03T17:33:00.000Z"
+  },
+  {
+   "corpus_id": "S114",
+   "title": "Open-World Learning for Traffic Scenarios Categorisation",
+   "decision": "exclude",
+   "codes": [
+    "I1",
+    "I2",
+    "E3",
+    "E4"
+   ],
+   "reason": "",
+   "ts": "2026-11-03T17:36:00.000Z"
+  },
+  {
+   "corpus_id": "S018",
+   "title": "Individualized episteme for multi-agent situations in virtual world",
+   "decision": "exclude",
+   "codes": [
+    "E3",
+    "E4"
+   ],
+   "reason": "",
+   "ts": "2026-11-03T17:39:00.000Z"
+  },
+  {
+   "corpus_id": "S411",
+   "title": "Security Issues and Attack Prevention Solutions on Docker and Kubernetes",
+   "decision": "exclude",
+   "codes": [
+    "E4",
+    "E3"
+   ],
+   "reason": "",
+   "ts": "2026-11-03T17:42:00.000Z"
+  },
+  {
+   "corpus_id": "S394",
+   "title": "Neural Game Engine: Accurate learning of generalizable forward models from pixels.",
+   "decision": "include",
+   "codes": [
+    "I5",
+    "I4",
+    "I6",
+    "I3",
+    "I2",
+    "I1"
+   ],
+   "reason": "",
+   "ts": "2026-11-03T17:45:00.000Z"
+  },
+  {
+   "corpus_id": "I232",
+   "title": "Experimentable Digital Twins—Streamlining Simulation-Based Systems Engineering for Industry 4.0",
+   "decision": "exclude",
+   "codes": [
+    "E3",
+    "E4"
+   ],
+   "reason": "",
+   "ts": "2026-11-03T17:48:00.000Z"
+  },
+  {
+   "corpus_id": "S023",
+   "title": "MVP-MCTS: Language Modelling a Flexible Multi-Agent Planning Framework",
+   "decision": "include",
+   "codes": [
+    "I2",
+    "I1",
+    "I5",
+    "I6"
+   ],
+   "reason": "",
+   "ts": "2026-11-03T17:51:00.000Z"
+  },
+  {
+   "corpus_id": "S195",
+   "title": "Comparative study of model-based and model-free reinforcement learning control performance in HVAC systems",
+   "decision": "exclude",
+   "codes": [
+    "E3",
+    "E4"
+   ],
+   "reason": "",
+   "ts": "2026-11-03T17:54:00.000Z"
+  },
+  {
+   "corpus_id": "S077",
+   "title": "Hierarchical mental-states reasoning with dynamic fusion world models for imperfect multi-unmanned aerial vehicle cooperative-competitive environments",
+   "decision": "exclude",
+   "codes": [
+    "E3",
+    "E4"
+   ],
+   "reason": "",
+   "ts": "2026-11-03T17:57:00.000Z"
+  },
+  {
+   "corpus_id": "S321",
+   "title": "Learning Adaptable Utility Models for Morphological Diversity",
+   "decision": "exclude",
+   "codes": [
+    "E6"
+   ],
+   "reason": "",
+   "ts": "2026-11-03T18:00:00.000Z"
+  },
+  {
+   "corpus_id": "S440",
+   "title": "Verification of Multi-Model Stochastic Systems",
+   "decision": "exclude",
+   "codes": [
+    "I1",
+    "I2",
+    "E4",
+    "E3"
+   ],
+   "reason": "",
+   "ts": "2026-11-03T18:03:00.000Z"
+  },
+  {
+   "corpus_id": "S311",
+   "title": "Improving Model-Based Reinforcement Learning by Converging to Flatter Minima",
+   "decision": "include",
+   "codes": [
+    "I4",
+    "I5",
+    "I6",
+    "I3",
+    "I2",
+    "I1"
+   ],
+   "reason": "",
+   "ts": "2026-11-03T18:06:00.000Z"
+  },
+  {
+   "corpus_id": "S387",
+   "title": "Video-Enhanced Offline Reinforcement Learning: A Model-Based Approach",
+   "decision": "include",
+   "codes": [
+    "I1",
+    "I2",
+    "I4",
+    "I3",
+    "I5",
+    "I6"
+   ],
+   "reason": "",
+   "ts": "2026-11-03T18:09:00.000Z"
+  },
+  {
+   "corpus_id": "I304",
+   "title": "Learning a Particle Dynamics Model with Real-World Videos",
+   "decision": "exclude",
+   "codes": [
+    "I3",
+    "I1",
+    "I2",
+    "I4",
+    "I5",
+    "E6"
+   ],
+   "reason": "",
+   "ts": "2026-11-03T18:12:00.000Z"
+  },
+  {
+   "corpus_id": "S096",
+   "title": "Can Language Models Serve as Text-Based World Simulators?",
+   "decision": "exclude",
+   "codes": [
+    "E4",
+    "E1"
+   ],
+   "reason": "",
+   "ts": "2026-11-03T18:15:00.000Z"
+  },
+  {
+   "corpus_id": "S086",
+   "title": "DrivingDojo Dataset: Advancing Interactive and Knowledge-Enriched Driving World Model",
+   "decision": "include",
+   "codes": [
+    "I4",
+    "I3",
+    "I2",
+    "I1",
+    "I5"
+   ],
+   "reason": "",
+   "ts": "2026-11-03T18:18:00.000Z"
+  },
+  {
+   "corpus_id": "I252",
+   "title": "An Implementation of User-Level Processes using Address Space Sharing",
+   "decision": "exclude",
+   "codes": [
+    "E6"
+   ],
+   "reason": "",
+   "ts": "2026-11-03T18:21:00.000Z"
+  },
+  {
+   "corpus_id": "S336",
+   "title": "General Pacman AI: Game Agent with Tree Search, Adversarial Search and Model-Based RL Algorithms",
+   "decision": "exclude",
+   "codes": [
+    "E3",
+    "E4"
+   ],
+   "reason": "",
+   "ts": "2026-11-03T18:24:00.000Z"
+  },
+  {
+   "corpus_id": "S298",
+   "title": "RLVR-World: Training World Models with Reinforcement Learning",
+   "decision": "include",
+   "codes": [
+    "I5",
+    "I4",
+    "I3",
+    "I1",
+    "I2",
+    "I6"
+   ],
+   "reason": "",
+   "ts": "2026-11-03T18:27:00.000Z"
+  },
+  {
+   "corpus_id": "S162",
+   "title": "Leveraging World Model Disentanglement in Value-Based Multi-Agent Reinforcement Learning",
+   "decision": "include",
+   "codes": [
+    "I3",
+    "I4",
+    "I2",
+    "I1",
+    "I6",
+    "I5"
+   ],
+   "reason": "",
+   "ts": "2026-11-03T18:30:00.000Z"
+  },
+  {
+   "corpus_id": "S363",
+   "title": "ACTSAFE: ACTIVE EXPLORATION WITH SAFETY CONSTRAINTS FOR REINFORCEMENT LEARNING",
+   "decision": "include",
+   "codes": [
+    "I1",
+    "I2",
+    "I3",
+    "I4",
+    "I5",
+    "I6"
+   ],
+   "reason": "",
+   "ts": "2026-11-03T18:36:00.000Z"
+  },
+  {
+   "corpus_id": "S283",
+   "title": "Improving Requirement Traceability by Leveraging Video Game Simulations in Search-Based Software Engineering",
+   "decision": "exclude",
+   "codes": [
+    "E3",
+    "E4"
+   ],
+   "reason": "",
+   "ts": "2026-11-03T18:33:00.000Z"
+  },
+  {
+   "corpus_id": "S354",
+   "title": "Curious Replay for Model-based Adaptation",
+   "decision": "include",
+   "codes": [
+    "I5",
+    "I4",
+    "I3",
+    "I2",
+    "I1",
+    "I6"
+   ],
+   "reason": "",
+   "ts": "2026-11-03T18:39:00.000Z"
+  },
+  {
+   "corpus_id": "I063",
+   "title": "Inverse Reinforcement Learning Control for Linear Multiplayer Games",
+   "decision": "exclude",
+   "codes": [
+    "E4",
+    "E3"
+   ],
+   "reason": "",
+   "ts": "2026-11-03T18:42:00.000Z"
+  },
+  {
+   "corpus_id": "S227",
+   "title": "Multidimensional virtual reality-MVR method: a new method of visualization of multidimensional worlds",
+   "decision": "exclude",
+   "codes": [
+    "E4",
+    "E3"
+   ],
+   "reason": "",
+   "ts": "2026-11-03T18:45:00.000Z"
+  },
+  {
+   "corpus_id": "S060",
+   "title": "ULTIMATE: A Tool for the Verification and Synthesis of Stochastic World Models",
+   "decision": "exclude",
+   "codes": [
+    "I1",
+    "I2",
+    "I5",
+    "I6",
+    "E4",
+    "E3"
+   ],
+   "reason": "",
+   "ts": "2026-11-03T18:48:00.000Z"
+  },
+  {
+   "corpus_id": "I042",
+   "title": "Distributed Minmax Strategy for Multiplayer Games: Stability, Robustness, and Algorithms",
+   "decision": "exclude",
+   "codes": [
+    "E3",
+    "E4",
+    "E6"
+   ],
+   "reason": "",
+   "ts": "2026-11-03T18:51:00.000Z"
+  },
+  {
+   "corpus_id": "S137",
+   "title": "Reinforcement Learning-Based NOMA Power Allocation in the Presence of Smart Jamming",
+   "decision": "exclude",
+   "codes": [
+    "E6"
+   ],
+   "reason": "",
+   "ts": "2026-11-03T18:54:00.000Z"
+  },
+  {
+   "corpus_id": "S425",
+   "title": "Prefrontal meta-control incorporating mental simulation enhances the adaptivity of reinforcement learning agents in dynamic environments",
+   "decision": "include",
+   "codes": [
+    "I1",
+    "I2",
+    "I3",
+    "I4",
+    "I5",
+    "I6"
+   ],
+   "reason": "",
+   "ts": "2026-11-03T18:57:00.000Z"
+  }
+ ]
+}

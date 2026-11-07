@@ -1,0 +1,204 @@
+{
+  "title": "Interactive World Models for Games and Virtual Environments: inclusion and exclusion criteria",
+  "version": "2026-10-29",
+  "note": "Same criteria as title/abstract screening (version 2026-10-29). fulltext_skim sets the order of the full-text checks; the first check a paper fails is its exclusion reason. Included papers then get a main category (C1 to C5) and a short summary.",
+  "include": [
+    {
+      "code": "I1",
+      "label": "Peer-reviewed full paper in English",
+      "description": "Peer-reviewed full papers in English, including journal and conference articles."
+    },
+    {
+      "code": "I2",
+      "label": "2018 to 2026, or foundational",
+      "description": "Research mainly from 2018 to 2026, with important earlier foundational world-model studies included."
+    },
+    {
+      "code": "I3",
+      "label": "Learned world or environment model",
+      "description": "Studies using machine learning to construct, represent, predict, generate, or simulate virtual environments or their dynamics."
+    },
+    {
+      "code": "I4",
+      "label": "Interactive or action-responsive modeling",
+      "description": "Studies where a learned model predicts environment changes from agent or player actions, or enables users to interact with or modify a generated virtual environment. Predictions may be visual, structural, or latent. Learned action-conditioned transition models (e.g. Dreamer, MuZero, TreeQN-style models) qualify, including studies whose main contribution is training, planning, or exploration built on such a model."
+    },
+    {
+      "code": "I5",
+      "label": "Evaluation",
+      "description": "Studies reporting technical, interaction, benchmark, or human evaluation. At title/abstract screening, studies describing an implemented system are retained even if the abstract reports no results; evaluation is verified at full-text screening."
+    },
+    {
+      "code": "I6",
+      "label": "Domain",
+      "description": "Studies involving games, virtual worlds, or interactive simulated environments, including driving simulators (e.g. CARLA) and simulated control benchmarks (e.g. DMC, MuJoCo)."
+    }
+  ],
+  "exclude": [
+    {
+      "code": "E1",
+      "label": "Non-English, short, survey or opinion",
+      "description": "Non-English studies, short papers, posters, abstracts, surveys, and opinion papers."
+    },
+    {
+      "code": "E2",
+      "label": "Older and not relevant",
+      "description": "Older studies not directly relevant to modern interactive world models."
+    },
+    {
+      "code": "E3",
+      "label": "No learned world model",
+      "description": "Only procedural simulation, conventional game engines or physics simulators, or AI policies without a learned environment model."
+    },
+    {
+      "code": "E4",
+      "label": "No meaningful environment interaction or modeling",
+      "description": "Models producing only isolated or static assets, standalone reward, value, or policy-parameter predictions, or representations without environment dynamics or interactive scene modification."
+    },
+    {
+      "code": "E5",
+      "label": "No meaningful evaluation",
+      "description": "Applied at full-text screening only: studies with no measured evaluation (e.g. purely conceptual frameworks, planned or projected results)."
+    },
+    {
+      "code": "E6",
+      "label": "Out-of-scope domain",
+      "description": "Studies focused on robots (physical hardware, manipulation, locomotion, surgical or aerial robot control, sim-to-real transfer), real-world recorded datasets, unrelated non-interactive domains (e.g. networks, energy, radar, finance), or isolated asset generation without an interactive environment."
+    }
+  ],
+  "categories": [
+    {
+      "code": "C1",
+      "name": "Generation",
+      "contribution": "Taxonomy of world-generation techniques",
+      "what": "What is generated (frames or video, scenes, levels, characters, whole worlds), how (diffusion, transformers, GANs, VAEs, RSSM or Dreamer-style latent models, neural simulators) and when (offline or real time).",
+      "pick_when": "The main contribution is the world model itself: a new or better architecture, or a new kind of thing it generates.",
+      "look_for": "What is generated (frames, latents, levels, scenes, a whole game) and the model family (diffusion, transformer, RSSM, GAN, VAE, neural simulator). Offline or real time?"
+    },
+    {
+      "code": "C2",
+      "name": "Interaction",
+      "contribution": "Interaction taxonomy",
+      "what": "How players or agents act on the world: navigation, manipulation, combat, world modification, natural language; keyboard, mouse, controller, text, gesture or agent actions; the model as the game engine or as a helper.",
+      "pick_when": "The main contribution is about actions and control: how actions drive the model, how controllable it is, or how an agent plans, explores or learns inside it.",
+      "look_for": "Inputs and action space (keyboard, controller, text, camera, agent actions), who acts (player or agent), how actions condition the model, latency."
+    },
+    {
+      "code": "C3",
+      "name": "State and persistence",
+      "contribution": "State and persistence taxonomy",
+      "what": "How world state is stored and updated, whether the world remembers earlier actions, and whether objects, events and changes persist over time.",
+      "pick_when": "The main contribution is memory or consistency over time: longer horizons, remembering places or events, state tracking, less drift.",
+      "look_for": "How the state is kept (latent state, memory, explicit map or scene state), horizon length, revisit or long-horizon consistency, drift."
+    },
+    {
+      "code": "C4",
+      "name": "Evaluation: cost and benefit",
+      "contribution": "Cost-benefit evaluation of interactive world models",
+      "what": "Costs (latency, FPS, GPU memory, compute, model size, training data) against benefits (quality, realism, controllability, persistence, generalisation), and how they are measured (FID, FVD, SSIM, LPIPS, action accuracy, human or playability studies).",
+      "pick_when": "The main contribution is cost or measurement: a faster, smaller or cheaper model, or new metrics, benchmarks, or user and playability studies.",
+      "look_for": "Cost numbers (FPS, latency, GPU, parameters, training data) and benefit numbers (FID, FVD, SSIM, LPIPS, action accuracy, game score, human ratings)."
+    },
+    {
+      "code": "C5",
+      "name": "Synthesis: domain and challenges",
+      "contribution": "Domain analysis and open challenges",
+      "what": "Where interactive world models are used (game genres, driving, VR, simulated control), end-to-end pipelines, and what still goes wrong.",
+      "pick_when": "The main contribution is an application to one domain or genre, an end-to-end pipeline, or a study of a limitation or open problem.",
+      "look_for": "Domain and genre (Atari, Minecraft, driving, DMC, VR), stated limitations and future work."
+    }
+  ],
+  "category_rules": [
+    "Pick the category the paper's title and abstract lead with. Put the others under Also useful for.",
+    "New or better world model (architecture, what it generates) → Generation.",
+    "Better use of the model by an agent or player (planning, exploration, policy learning, action or text control) → Interaction.",
+    "Longer memory, better consistency over time, less drift → State and persistence.",
+    "Faster, smaller or cheaper, or new metrics, benchmarks or user studies → Evaluation.",
+    "Almost every model-based RL paper claims sample efficiency. That alone is not a reason to pick Evaluation.",
+    "Mainly an application to one domain or genre, a full pipeline, or a limitation → Synthesis."
+  ],
+  "summary_prompt": "2 or 3 lines in your own words: what they built, what it generates or predicts, where it was tested, and the main result. Example: Diffusion world model of DOOM that runs at 20 FPS on one TPU and responds to keyboard input. Human raters barely tell short clips from the real game, but it forgets the world after about 3 seconds.",
+  "fulltext_skim": {
+    "note": "One check at a time, in the SPIDER order: format, date, domain, learned model, interaction, evaluation. The first check a paper fails is its exclusion reason. About 2 minutes per paper for the checks. The clock stops once the checks are done; the category and summary of an included paper are not timed. The hints under each check say what to notice for the write-up; they are not extra criteria.",
+    "steps": [
+      {
+        "codes": [
+          "I1",
+          "E1"
+        ],
+        "title": "Format and language",
+        "secs": 10,
+        "where": "First page, page count, venue track",
+        "look": "English? A full peer-reviewed journal or conference paper. Fails: poster, demo, extended abstract, short paper (about 4 pages or fewer, or an Adjunct, Companion, Posters or Abstracts track), survey, or opinion or position paper."
+      },
+      {
+        "codes": [
+          "I2",
+          "E2"
+        ],
+        "title": "Publication date",
+        "secs": 0,
+        "where": "Metadata (filled in for you)",
+        "look": "Published 2018 to 2026, or an important earlier foundational world-model study.",
+        "auto": {
+          "field": "year",
+          "min": 2018,
+          "max": 2026
+        }
+      },
+      {
+        "codes": [
+          "I6",
+          "E6"
+        ],
+        "title": "Domain",
+        "secs": 20,
+        "where": "Experiments section: which environments and benchmarks",
+        "look": "Evaluated in a game, virtual world or interactive simulated environment, including driving simulators (CARLA) and simulated control benchmarks (DMC, MuJoCo). Fails: physical robots (hardware, manipulation, locomotion, surgical or aerial control, sim-to-real), real-world recorded datasets only (e.g. nuScenes, Waymo, real video), unrelated non-interactive domains (networks, energy, radar, finance), or isolated asset generation.",
+        "rqs": [
+          "C5"
+        ]
+      },
+      {
+        "codes": [
+          "I3",
+          "E3"
+        ],
+        "title": "Learned world model",
+        "secs": 40,
+        "where": "Method section, system overview figure",
+        "look": "A learned model (neural network, transformer, diffusion, VAE, LLM and so on) that constructs, represents, predicts, generates or simulates the environment or its dynamics. Fails: only procedural generation, a conventional game engine or physics simulator, or an AI policy with no learned environment model.",
+        "rqs": [
+          "C1",
+          "C3"
+        ]
+      },
+      {
+        "codes": [
+          "I4",
+          "E4"
+        ],
+        "title": "Interaction",
+        "secs": 30,
+        "where": "Method: what goes into the model and what comes out",
+        "look": "The learned model predicts how the environment changes from agent or player actions, or lets users interact with or modify the generated environment. Visual, structural or latent predictions all count; Dreamer, MuZero and TreeQN-style transition models qualify, including papers whose contribution is training, planning or exploration built on such a model. Fails: only isolated or static assets, standalone reward, value or policy-parameter predictions, representations with no dynamics or scene modification, or video generation that ignores actions.",
+        "rqs": [
+          "C2"
+        ]
+      },
+      {
+        "codes": [
+          "I5",
+          "E5"
+        ],
+        "title": "Evaluation",
+        "secs": 20,
+        "where": "Results section, tables and figures",
+        "look": "A measured technical, interaction, benchmark or human evaluation. Fails: purely conceptual frameworks, planned or projected results, or a demo with no measurements.",
+        "rqs": [
+          "C4"
+        ]
+      }
+    ]
+  }
+}
