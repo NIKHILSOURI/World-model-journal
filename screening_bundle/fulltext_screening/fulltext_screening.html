@@ -276,6 +276,7 @@ details.rules summary{cursor:pointer;color:var(--accent);font-weight:500}
 details.rules ul{margin:6px 0 0;padding-left:18px}
 details.rules li{margin:3px 0}
 .chips.also .chip{font-size:12px;padding:4px 11px}
+.chips.also .allchip{border-style:dashed}
 .descstate{font-size:12.5px;margin:8px 0 0;color:var(--nr);font-weight:500}
 .descstate.ok{color:var(--inc)}
 .flagline{display:flex;gap:10px;align-items:flex-start;margin-top:12px;font-size:12.5px;color:var(--muted);cursor:pointer}
@@ -675,7 +676,7 @@ function descForm(r) {
       `<button class="cat" role="radio" aria-checked="${x.cat === c.code}" data-cat="${esc(c.code)}">
         <kbd>${k + 1}</kbd><span><b>${esc(c.name)}</b><small>${esc(c.pick_when || "")}</small></span></button>`).join("")}</div>
     ${rules.length ? `<details class="rules"><summary>Two categories fit?</summary><ul>${rules.map(t => `<li>${esc(t)}</li>`).join("")}</ul></details>` : ""}
-    <div class="fl">Also useful for <span class="opt">optional, any number</span></div>
+    <div class="fl">Also useful for <span class="opt">optional, any number, up to all of them</span></div>
     <div class="chips also" id="alsoChips"></div>
     <label class="fl" for="sumBox">Summary <span class="opt">2 or 3 lines, no length limit</span></label>
     <textarea class="notes-box" id="sumBox" placeholder="${esc(S.criteria?.summary_prompt || "What they built, what it generates or predicts, where it was tested, and the main result.")}">${esc(x.sum || "")}</textarea>
@@ -686,9 +687,14 @@ function renderDescBits() {
   const r = curPaper(); if (!r || !$("#descForm")) return;
   const x = descOf(r.id);
   $$(".cat").forEach(b => b.setAttribute("aria-checked", String(b.dataset.cat === x.cat)));
-  $("#alsoChips").innerHTML = CATS().filter(c => c.code !== x.cat).map(c =>
-    `<button class="chip" data-also="${esc(c.code)}" aria-pressed="${x.also.includes(c.code)}">${esc(c.name)}</button>`).join("");
-  $$("#alsoChips .chip").forEach(b => b.onclick = () => toggleAlso(b.dataset.also));
+  const others = CATS().filter(c => c.code !== x.cat);
+  const allOn = others.length > 0 && others.every(c => x.also.includes(c.code));
+  $("#alsoChips").innerHTML = others.map(c =>
+    `<button class="chip" data-also="${esc(c.code)}" aria-pressed="${x.also.includes(c.code)}">${esc(c.name)}</button>`).join("")
+    + (others.length > 1 ? `<button class="chip allchip" data-allalso aria-pressed="${allOn}" title="Tick or untick every other category">All of them</button>` : "");
+  $$("#alsoChips .chip[data-also]").forEach(b => b.onclick = () => toggleAlso(b.dataset.also));
+  const ab = $("#alsoChips [data-allalso]");
+  if (ab) ab.onclick = () => { setDesc(r.id, { also: allOn ? [] : others.map(c => c.code) }); renderDescBits(); };
   renderDescState();
 }
 function renderDescState() {

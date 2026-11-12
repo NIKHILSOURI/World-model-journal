@@ -56,6 +56,7 @@ An included paper without a category or summary shows up under **To describe**, 
 
 When two fit:
 - Pick the one the paper's title and abstract lead with, and put the other under **Also useful for**.
+- Tick every other category the paper has real material for, as many as apply. **All of them** ticks the other four in one click. A paper earns an extra category by giving that section something to use: cost numbers or quality metrics (Evaluation), memory, drift or horizon analysis (State and persistence), a distinct domain or a limitation study (Synthesis).
 - Almost every model-based RL paper claims sample efficiency. That alone is not a reason to pick Evaluation.
 
 ## Writing the summary
