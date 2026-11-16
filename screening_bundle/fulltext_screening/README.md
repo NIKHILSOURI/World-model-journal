@@ -44,6 +44,21 @@ Each person screens only the papers on their own retrieval tab. That includes th
 
 An included paper without a category or summary shows up under **To describe**, and the progress bar counts it until it's done.
 
+## Team rulings on borderline cases
+
+Agreed during full-text screening (16 November 2026). Apply them to your own papers so all three of us decide the same way.
+
+| Case | Ruling | Check |
+|---|---|---|
+| ICASSP (and similar) main-track papers with 4 pages + references | Full conference papers, not short papers | I1 passes |
+| Robot arms, hands or legged robots simulated in MuJoCo (no hardware) | Simulated control benchmarks | I6 passes |
+| Model-based RL on a standard, unchanged world model (e.g. plain DreamerV3) where the contribution is an RL technique (reward, exploration, replay, multi-agent coordination) | Include, as I4 says | I4 passes |
+| Models that only predict low-dimensional state vectors (MuJoCo joints, StarCraft unit stats, traffic speeds) | Include | I4 passes |
+| World model built from non-neural rule or program learning (Bayesian program induction, schema networks) | Not a learned world model for this review | I3 fails (E3) |
+| Rule or program world models written or inferred by a neural network or LLM (e.g. LLM-written planning domains, neuro-symbolic programs from video) | Learned world model | I3 passes |
+| Mostly real-world video plus some synthetic or game data, with user camera navigation as the action | Include | I6 passes |
+| Passes every check but reports results weakly (e.g. pooled across environments) | Include; say "use with caution" in the note | I5 passes |
+
 ## Picking the category
 
 | Key | Category | Pick it when the main contribution is... | Contribution in the paper |

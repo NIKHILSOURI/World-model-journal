@@ -10,7 +10,7 @@
  "listed": 63,
  "criteria_version": "2026-10-29",
  "criteria_source": "builtin",
- "exported_at": "2026-11-16T09:52:56.561Z",
+ "exported_at": "2026-11-16T10:01:11.988Z",
  "note": "This screener's own work only. Papers not listed are still to do, or were settled at retrieval (see fulltext_corpus.json).",
  "decisions": [
   {
@@ -38,7 +38,7 @@
    "flagged": false,
    "note": "ICLR 2020 full paper, 28 pp. Atari 100k. Action-conditioned frame + reward prediction. Foundational for Atari 100k benchmark.",
    "secs": 0,
-   "ts": "2026-11-16T09:52:56.561Z"
+   "ts": "2026-11-16T10:01:11.988Z"
   },
   {
    "corpus_id": "S306",
@@ -63,7 +63,7 @@
    "flagged": false,
    "note": "Neurocomputing 2020, 12 pp. Gym classic control + Atari. Learned transition model used for rollouts.",
    "secs": 0,
-   "ts": "2026-11-16T09:52:56.561Z"
+   "ts": "2026-11-16T10:01:11.988Z"
   },
   {
    "corpus_id": "I195",
@@ -90,7 +90,7 @@
    "flagged": false,
    "note": "ICASSP 2026, 4 pp + references. Team ruling 2026-11-16: ICASSP main-track papers are full conference papers, so I1 passes. Passes I6 because the output is an interactive virtual environment for agent training, though the input data are real captures (Replica, UAV-Recon). Learned part is the NeRF scene model; dynamics come from a physics engine, and interaction is user editing of the generated scene (I4 'users modify a generated virtual environment').",
    "secs": 0,
-   "ts": "2026-11-16T09:52:56.561Z"
+   "ts": "2026-11-16T10:01:11.988Z"
   },
   {
    "corpus_id": "S239",
@@ -117,7 +117,7 @@
    "flagged": false,
    "note": "NeurIPS 2025, 25 pp incl. appendix. Procgen (+CLEVR, ALE in appendix).",
    "secs": 0,
-   "ts": "2026-11-16T09:52:56.561Z"
+   "ts": "2026-11-16T10:01:11.988Z"
   },
   {
    "corpus_id": "I097",
@@ -143,7 +143,7 @@
    "flagged": false,
    "note": "IEEE TNNLS 2021, 13 pp. CARLA simulator. Learned transition model used for lookahead/self-assessment.",
    "secs": 0,
-   "ts": "2026-11-16T09:52:56.561Z"
+   "ts": "2026-11-16T10:01:11.988Z"
   },
   {
    "corpus_id": "S055",
@@ -170,7 +170,7 @@
    "flagged": false,
    "note": "Robotics and Autonomous Systems 2026, 17 pp. Venue is a robotics journal but all experiments are in simulated multi-agent games (PPG, MPE, MARL-PEG), no hardware.",
    "secs": 0,
-   "ts": "2026-11-16T09:52:56.561Z"
+   "ts": "2026-11-16T10:01:11.988Z"
   },
   {
    "corpus_id": "S004",
@@ -197,7 +197,7 @@
    "flagged": false,
    "note": "ICML 2025 (PMLR 267), 19 pp. Crafter. Reports FPS.",
    "secs": 0,
-   "ts": "2026-11-16T09:52:56.561Z"
+   "ts": "2026-11-16T10:01:11.988Z"
   },
   {
    "corpus_id": "S371",
@@ -222,7 +222,7 @@
    "flagged": false,
    "note": "NeurIPS 2023, 20 pp. DMC + Atari. Action-conditioned RSSM.",
    "secs": 0,
-   "ts": "2026-11-16T09:52:56.561Z"
+   "ts": "2026-11-16T10:01:11.988Z"
   },
   {
    "corpus_id": "S444",
@@ -248,7 +248,7 @@
    "flagged": false,
    "note": "IEEE T-ITS 2026, 14 pp. MetaDrive + CARLA simulators.",
    "secs": 0,
-   "ts": "2026-11-16T09:52:56.561Z"
+   "ts": "2026-11-16T10:01:11.988Z"
   },
   {
    "corpus_id": "S433",
@@ -275,7 +275,7 @@
    "flagged": false,
    "note": "NeurIPS 2021, 19 pp. Text-based games (Jericho). Structural, action-conditioned prediction.",
    "secs": 0,
-   "ts": "2026-11-16T09:52:56.561Z"
+   "ts": "2026-11-16T10:01:11.988Z"
   },
   {
    "corpus_id": "S358",
@@ -301,7 +301,7 @@
    "flagged": false,
    "note": "ICCV 2025, 12 pp. Memory Maze + Minecraft. Memory/consistency is the lead claim.",
    "secs": 0,
-   "ts": "2026-11-16T09:52:56.561Z"
+   "ts": "2026-11-16T10:01:11.988Z"
   },
   {
    "corpus_id": "S240",
@@ -326,7 +326,7 @@
    "flagged": false,
    "note": "AAMAS 2026 full paper, 10 pp (not an extended abstract).",
    "secs": 0,
-   "ts": "2026-11-16T09:52:56.561Z"
+   "ts": "2026-11-16T10:01:11.988Z"
   },
   {
    "corpus_id": "S029",
@@ -353,7 +353,7 @@
    "flagged": false,
    "note": "ACM TOG 2024, 16 pp. Minecraft dataset (game) + real tennis broadcast video; domain passes on Minecraft.",
    "secs": 0,
-   "ts": "2026-11-16T09:52:56.561Z"
+   "ts": "2026-11-16T10:01:11.988Z"
   },
   {
    "corpus_id": "S490",
@@ -381,7 +381,7 @@
    "flagged": false,
    "note": "ICLR 2025, 27 pp. Interactive generative game; human evaluation.",
    "secs": 0,
-   "ts": "2026-11-16T09:52:56.561Z"
+   "ts": "2026-11-16T10:01:11.988Z"
   },
   {
    "corpus_id": "S261",
@@ -407,7 +407,7 @@
    "flagged": false,
    "note": "NeurIPS 2025, 40 pp incl. appendix. Atari 100k, Crafter, ViZDoom. Memory is the lead claim.",
    "secs": 0,
-   "ts": "2026-11-16T09:52:56.561Z"
+   "ts": "2026-11-16T10:01:11.988Z"
   },
   {
    "corpus_id": "S131",
@@ -434,7 +434,7 @@
    "flagged": false,
    "note": "SIGGRAPH 2026 conference paper, 12 pp. Team decision 2026-11-16: included; real-world video plus a synthetic Unreal-Engine set, with user camera navigation as the action.",
    "secs": 0,
-   "ts": "2026-11-16T09:52:56.561Z"
+   "ts": "2026-11-16T10:01:11.988Z"
   },
   {
    "corpus_id": "S443",
@@ -461,7 +461,7 @@
    "flagged": false,
    "note": "TMLR 2026 (journal), 33 pp. Atari. Main contribution is measurement of model scale vs fidelity.",
    "secs": 0,
-   "ts": "2026-11-16T09:52:56.561Z"
+   "ts": "2026-11-16T10:01:11.988Z"
   },
   {
    "corpus_id": "S124",
@@ -487,7 +487,7 @@
    "flagged": false,
    "note": "ICLR 2023, 16 pp. Atari 100k. Cost (wall-clock) is the lead contribution.",
    "secs": 0,
-   "ts": "2026-11-16T09:52:56.561Z"
+   "ts": "2026-11-16T10:01:11.988Z"
   },
   {
    "corpus_id": "S176",
@@ -514,7 +514,7 @@
    "flagged": false,
    "note": "Information Sciences 2024, 25 pp. RTS games. Domain-focused (RTS + safety/sustainability).",
    "secs": 0,
-   "ts": "2026-11-16T09:52:56.561Z"
+   "ts": "2026-11-16T10:01:11.988Z"
   },
   {
    "corpus_id": "S150",
@@ -537,7 +537,7 @@
    "flagged": false,
    "note": "AAAI 2025, 9 pp (AAAI main track full paper). Atari 100k.",
    "secs": 0,
-   "ts": "2026-11-16T09:52:56.561Z"
+   "ts": "2026-11-16T10:01:11.988Z"
   },
   {
    "corpus_id": "S346",
@@ -565,7 +565,7 @@
    "flagged": false,
    "note": "ICML 2024 (PMLR 235), 27 pp. Platformer game videos + robotics video (secondary). Domain passes on game videos.",
    "secs": 0,
-   "ts": "2026-11-16T09:52:56.561Z"
+   "ts": "2026-11-16T10:01:11.988Z"
   },
   {
    "corpus_id": "S293",
@@ -586,7 +586,7 @@
    "flagged": false,
    "note": "ACL 2023 Volume 2: Short Papers (pp. 648-656). Short-paper track. Would otherwise pass: learned neuro-symbolic (LNN) world model of TextWorld-Commonsense games with action memory, 85% fewer steps and 2.3x score.",
    "secs": 0,
-   "ts": "2026-11-16T09:52:56.561Z"
+   "ts": "2026-11-16T10:01:11.988Z"
   },
   {
    "corpus_id": "S182",
@@ -612,7 +612,7 @@
    "flagged": false,
    "note": "AAAI 2023 main track, 9 pp. SMAC.",
    "secs": 0,
-   "ts": "2026-11-16T09:52:56.561Z"
+   "ts": "2026-11-16T10:01:11.988Z"
   },
   {
    "corpus_id": "S233",
@@ -639,7 +639,7 @@
    "flagged": false,
    "note": "NeurIPS 2024, 31 pp. SMAC images. Learned action-conditioned dynamics.",
    "secs": 0,
-   "ts": "2026-11-16T09:52:56.561Z"
+   "ts": "2026-11-16T10:01:11.988Z"
   },
   {
    "corpus_id": "S467",
@@ -666,7 +666,7 @@
    "flagged": false,
    "note": "Expert Systems 2021 (Wiley journal, special issue), 15 pp. Custom maze and RTS-style games.",
    "secs": 0,
-   "ts": "2026-11-16T09:52:56.561Z"
+   "ts": "2026-11-16T10:01:11.988Z"
   },
   {
    "corpus_id": "I049",
@@ -691,7 +691,7 @@
    "flagged": true,
    "note": "ICACITE 2024, 5 pp. No meaningful measured evaluation: results text describes its own figures as 'probably displays measures like efficiency, accuracy, or convergence rate', no numbers, tables or setup. Abstract and method closely paraphrase Rajeswaran et al. 2020 'A game theoretic framework for MBRL' (S037, also on this list), including the same tasks (InHand-Pen, 7DOF-Reacher, DKitty-Orient, DClaw-Turn). Flagged for the team as a possible paper-mill / plagiarised paper. Two copies of the PDF are in Full Papers.",
    "secs": 0,
-   "ts": "2026-11-16T09:52:56.561Z"
+   "ts": "2026-11-16T10:01:11.988Z"
   },
   {
    "corpus_id": "S392",
@@ -717,7 +717,7 @@
    "flagged": false,
    "note": "ICAART 2026, 15 pp (full paper). Car Racing. Human plays inside the learned world model.",
    "secs": 0,
-   "ts": "2026-11-16T09:52:56.561Z"
+   "ts": "2026-11-16T10:01:11.988Z"
   },
   {
    "corpus_id": "S135",
@@ -742,7 +742,7 @@
    "flagged": false,
    "note": "ECML PKDD 2023 (LNCS/LNAI 14172, pp. 540-555), 16 pp. Found inside the proceedings PDF 978-3-031-43421-1.pdf, pp. 585-600. SMAC.",
    "secs": 0,
-   "ts": "2026-11-16T09:52:56.561Z"
+   "ts": "2026-11-16T10:01:11.988Z"
   },
   {
    "corpus_id": "S186",
@@ -767,7 +767,7 @@
    "flagged": false,
    "note": "NAACL 2025 long paper, 23 pp. HomeGrid, Crafter, Minecraft.",
    "secs": 0,
-   "ts": "2026-11-16T09:52:56.561Z"
+   "ts": "2026-11-16T10:01:11.988Z"
   },
   {
    "corpus_id": "S308",
@@ -793,7 +793,7 @@
    "flagged": false,
    "note": "ICML 2025 (PMLR 267), 21 pp. Bleeding Edge game data (main) + RT-1 robot data (appendix). Domain passes on the game.",
    "secs": 0,
-   "ts": "2026-11-16T09:52:56.561Z"
+   "ts": "2026-11-16T10:01:11.988Z"
   },
   {
    "corpus_id": "S216",
@@ -820,7 +820,7 @@
    "flagged": false,
    "note": "SGAI AI-2019, LNAI 11927, 14 pp. Found inside the proceedings PDF 978-3-030-34885-4.pdf, pp. 48-61. Authors call the results 'preliminary' but they are measured (12-trial learning curves).",
    "secs": 0,
-   "ts": "2026-11-16T09:52:56.561Z"
+   "ts": "2026-11-16T10:01:11.988Z"
   },
   {
    "corpus_id": "S054",
@@ -845,7 +845,7 @@
    "flagged": false,
    "note": "ICML 2024 (PMLR 235). PDF in Full Papers (4380_Learning_to_Model_the_Wor.pdf) is the ICLR 2024 under-review version titled 'Understanding Language in the World by Predicting the Future'; no PDF in Zotero. Same work; attach the published ICML version to Zotero before quoting numbers.",
    "secs": 0,
-   "ts": "2026-11-16T09:52:56.561Z"
+   "ts": "2026-11-16T10:01:11.988Z"
   },
   {
    "corpus_id": "S470",
@@ -871,7 +871,7 @@
    "flagged": false,
    "note": "EMNLP 2023 main conference, 17 pp. The 'learned model' is an LLM that generates the whole interactive game (a playable text environment), so I3 and I4 pass via 'LLM ... constructs ... virtual environments' and 'users interact with a generated environment'.",
    "secs": 0,
-   "ts": "2026-11-16T09:52:56.561Z"
+   "ts": "2026-11-16T10:01:11.988Z"
   },
   {
    "corpus_id": "S071",
@@ -897,7 +897,7 @@
    "flagged": false,
    "note": "ICMLA 2025 (IEEE), 8 pp. MiniGrid Memory + Atari 100k. Memory is the lead claim.",
    "secs": 0,
-   "ts": "2026-11-16T09:52:56.561Z"
+   "ts": "2026-11-16T10:01:11.988Z"
   },
   {
    "corpus_id": "S412",
@@ -923,7 +923,7 @@
    "flagged": false,
    "note": "ICML 2023 (PMLR 202), 20 pp. Atari. Exploration built on a learned action-conditioned model; wall-clock comparison in Appendix E.",
    "secs": 0,
-   "ts": "2026-11-16T09:52:56.561Z"
+   "ts": "2026-11-16T10:01:11.988Z"
   },
   {
    "corpus_id": "A006",
@@ -949,7 +949,7 @@
    "flagged": false,
    "note": "FDG 2026 full paper, 10 pp. Team decision 2026-11-16: included; learned rules predict how the world reacts to the player-controlled entity, even though the player sprite itself is not modelled from inputs.",
    "secs": 0,
-   "ts": "2026-11-16T09:52:56.561Z"
+   "ts": "2026-11-16T10:01:11.988Z"
   },
   {
    "corpus_id": "S171",
@@ -975,7 +975,7 @@
    "flagged": false,
    "note": "ECCV 2026 (LNCS vol. 17029), 20 pp. Found inside the proceedings PDF 978-3-032-37627-5.pdf, pp. 514-533. Action conditioning via adaLN confirmed.",
    "secs": 0,
-   "ts": "2026-11-16T09:52:56.561Z"
+   "ts": "2026-11-16T10:01:11.988Z"
   },
   {
    "corpus_id": "S187",
@@ -996,7 +996,7 @@
    "flagged": false,
    "note": "Frontiers in Robotics and AI 2026, article type 'Perspective' (printed on page 1), 10 pp. Perspective/position paper, so fails the format check. It does include a small CARLA validation of an 'event phase space' safety layer (AUC 0.812, 29.6% fewer collisions, 1.9 ms per decision), but the article type rules it out.",
    "secs": 0,
-   "ts": "2026-11-16T09:52:56.561Z"
+   "ts": "2026-11-16T10:01:11.988Z"
   },
   {
    "corpus_id": "S075",
@@ -1022,7 +1022,7 @@
    "flagged": false,
    "note": "ICLR 2024, 20 pp. The reward head is part of an action-conditioned world model (not a standalone reward predictor), so I4 passes. RoboDesk/Shadow Hand are simulated.",
    "secs": 0,
-   "ts": "2026-11-16T09:52:56.561Z"
+   "ts": "2026-11-16T10:01:11.988Z"
   },
   {
    "corpus_id": "I100",
@@ -1045,7 +1045,7 @@
    "flagged": false,
    "note": "IEEE ISI 2026, 6 pp. Team decision 2026-11-16: included; an LLM-built symbolic model of action effects used for planning counts as a learned environment model.",
    "secs": 0,
-   "ts": "2026-11-16T09:52:56.561Z"
+   "ts": "2026-11-16T10:01:11.988Z"
   },
   {
    "corpus_id": "S299",
@@ -1070,7 +1070,7 @@
    "flagged": false,
    "note": "NeurIPS 2025, 30 pp. Atari (Pong, Montezuma's Revenge). Program-structured, action-conditioned world model.",
    "secs": 0,
-   "ts": "2026-11-16T09:52:56.561Z"
+   "ts": "2026-11-16T10:01:11.988Z"
   },
   {
    "corpus_id": "S037",
@@ -1095,7 +1095,7 @@
    "flagged": false,
    "note": "ICML 2020, 11 pp. Team decision 2026-11-16: simulated MuJoCo robot tasks count as simulated control benchmarks (I6 passes). I049 appears to copy this paper.",
    "secs": 0,
-   "ts": "2026-11-16T09:52:56.561Z"
+   "ts": "2026-11-16T10:01:11.988Z"
   },
   {
    "corpus_id": "S184",
@@ -1121,7 +1121,7 @@
    "flagged": false,
    "note": "Knowledge-Based Systems 2025, 14 pp. Gym-JSBSim flight-simulator game (simulated, no hardware).",
    "secs": 0,
-   "ts": "2026-11-16T09:52:56.561Z"
+   "ts": "2026-11-16T10:01:11.988Z"
   },
   {
    "corpus_id": "S020",
@@ -1147,7 +1147,7 @@
    "flagged": false,
    "note": "ICML 2025 (PMLR 267), 19 pp. Studies a failure mode (world changes the model did not learn).",
    "secs": 0,
-   "ts": "2026-11-16T09:52:56.561Z"
+   "ts": "2026-11-16T10:01:11.988Z"
   },
   {
    "corpus_id": "S046",
@@ -1173,7 +1173,7 @@
    "flagged": false,
    "note": "Communications in Transportation Research 2024, 19 pp. SUMO traffic simulator. Hybrid physics + learned residual transition model.",
    "secs": 0,
-   "ts": "2026-11-16T09:52:56.561Z"
+   "ts": "2026-11-16T10:01:11.988Z"
   },
   {
    "corpus_id": "I010",
@@ -1199,32 +1199,30 @@
    "flagged": false,
    "note": "IEEE Transactions on Intelligent Vehicles 2023, 10 pp. CARLA simulator.",
    "secs": 0,
-   "ts": "2026-11-16T09:52:56.561Z"
+   "ts": "2026-11-16T10:01:11.988Z"
   },
   {
    "corpus_id": "S259",
    "title": "Delta schema network in model-based reinforcement learning",
    "owner": "Nikhil",
-   "decision": "include",
-   "primary": "",
-   "codes": [],
+   "decision": "exclude",
+   "primary": "E3",
+   "codes": [
+    "E3"
+   ],
    "checks": {
     "I2/E2": "pass",
     "I1/E1": "pass",
     "I6/E6": "pass",
-    "I3/E3": "pass",
-    "I4/E4": "pass",
-    "I5/E5": "pass"
+    "I3/E3": "fail"
    },
-   "category": "C1",
-   "also": [
-    "C2"
-   ],
-   "summary": "Delta Schema Network: extends schema networks to learn logical rules linking objects and actions to changes in object attributes, then predicts future states and plans actions toward reward. Tested on Atari Breakout with object-level observations; plans effectively and transfers well when game properties change, though it stalls once remaining bricks are out of its planning reach.",
+   "category": "",
+   "also": [],
+   "summary": "",
    "flagged": false,
-   "note": "AGI 2020, LNAI 12177, 11 pp. Found inside the proceedings PDF 978-3-030-52152-3.pdf, pp. 183-193. Evaluation is thin (one game, episode-reward curves in Fig. 2) but measured.",
+   "note": "AGI 2020, LNAI 12177, 11 pp (proceedings PDF 978-3-030-52152-3.pdf, pp. 183-193); passes format, date and domain (Atari Breakout). Team ruling 2026-11-16, same as S459: fails I3. The Delta Schema Network learns logical object-action rules with a non-neural schema-learning method, which does not count as a learned world model for this review. Evaluation is also thin (one game, reward curves only).",
    "secs": 0,
-   "ts": "2026-11-16T09:52:56.561Z"
+   "ts": "2026-11-16T10:01:11.988Z"
   },
   {
    "corpus_id": "S400",
@@ -1251,7 +1249,7 @@
    "flagged": false,
    "note": "NeurIPS 2025, 21 pp. Minecraft (game) + RealEstate10K (real video); domain passes on Minecraft.",
    "secs": 0,
-   "ts": "2026-11-16T09:52:56.561Z"
+   "ts": "2026-11-16T10:01:11.988Z"
   },
   {
    "corpus_id": "S092",
@@ -1274,7 +1272,7 @@
    "flagged": false,
    "note": "IEEE Transactions on Systems, Man, and Cybernetics: Systems 2026, 14 pp. Atari 100k.",
    "secs": 0,
-   "ts": "2026-11-16T09:52:56.561Z"
+   "ts": "2026-11-16T10:01:11.988Z"
   },
   {
    "corpus_id": "S105",
@@ -1300,7 +1298,7 @@
    "flagged": false,
    "note": "TMLR 2026 (journal), 36 pp. Atari + Procgen. Addresses an open problem (catastrophic forgetting in world models).",
    "secs": 0,
-   "ts": "2026-11-16T09:52:56.561Z"
+   "ts": "2026-11-16T10:01:11.988Z"
   },
   {
    "corpus_id": "S383",
@@ -1326,7 +1324,7 @@
    "flagged": false,
    "note": "L4DC 2022 (PMLR 168), 14 pp. ViZDoom. Persistent spatial map as world state.",
    "secs": 0,
-   "ts": "2026-11-16T09:52:56.561Z"
+   "ts": "2026-11-16T10:01:11.988Z"
   },
   {
    "corpus_id": "S254",
@@ -1351,7 +1349,7 @@
    "flagged": false,
    "note": "AAAI 2026, 9 pp. CARLA, DMC, Atari, MemoryMaze.",
    "secs": 0,
-   "ts": "2026-11-16T09:52:56.561Z"
+   "ts": "2026-11-16T10:01:11.988Z"
   },
   {
    "corpus_id": "S473",
@@ -1376,7 +1374,7 @@
    "flagged": false,
    "note": "ICLR 2025, 26 pp. Procgen + grid navigation (Game of 24 is a language task with a known model).",
    "secs": 0,
-   "ts": "2026-11-16T09:52:56.561Z"
+   "ts": "2026-11-16T10:01:11.988Z"
   },
   {
    "corpus_id": "S466",
@@ -1402,7 +1400,7 @@
    "flagged": false,
    "note": "IEEE TNNLS 2023, 10 pp. DeepMind Lab mazes.",
    "secs": 0,
-   "ts": "2026-11-16T09:52:56.561Z"
+   "ts": "2026-11-16T10:01:11.988Z"
   },
   {
    "corpus_id": "I019",
@@ -1427,7 +1425,7 @@
    "flagged": false,
    "note": "ICASSP 2026, 4 pp + references. Team ruling 2026-11-16: ICASSP main-track papers are full conference papers, so I1 passes. MuJoCo (Gym).",
    "secs": 0,
-   "ts": "2026-11-16T09:52:56.561Z"
+   "ts": "2026-11-16T10:01:11.988Z"
   },
   {
    "corpus_id": "S022",
@@ -1452,7 +1450,7 @@
    "flagged": false,
    "note": "DDCLS 2021 (IEEE conference), 6 pp, full paper. The PDF's text layer uses a shifted font encoding (decoded to screen it). Single MuJoCo task, thin but measured evaluation (learning curves over seeds, reward table).",
    "secs": 0,
-   "ts": "2026-11-16T09:52:56.561Z"
+   "ts": "2026-11-16T10:01:11.988Z"
   },
   {
    "corpus_id": "S061",
@@ -1478,7 +1476,7 @@
    "flagged": false,
    "note": "SCCC 2025 (IEEE conference), 7 pp. Single game (MsPacman).",
    "secs": 0,
-   "ts": "2026-11-16T09:52:56.561Z"
+   "ts": "2026-11-16T10:01:11.988Z"
   },
   {
    "corpus_id": "S368",
@@ -1505,34 +1503,30 @@
    "flagged": false,
    "note": "NeurIPS 2025, 22 pp. Procgen.",
    "secs": 0,
-   "ts": "2026-11-16T09:52:56.561Z"
+   "ts": "2026-11-16T10:01:11.988Z"
   },
   {
    "corpus_id": "S459",
    "title": "Human-level learning of complex novel tasks as theory-based modelling, exploration and planning",
    "owner": "Nikhil",
-   "decision": "include",
-   "primary": "",
-   "codes": [],
+   "decision": "exclude",
+   "primary": "E3",
+   "codes": [
+    "E3"
+   ],
    "checks": {
     "I2/E2": "pass",
     "I1/E1": "pass",
     "I6/E6": "pass",
-    "I3/E3": "pass",
-    "I4/E4": "pass",
-    "I5/E5": "pass"
+    "I3/E3": "fail"
    },
-   "category": "C2",
-   "also": [
-    "C1",
-    "C4",
-    "C5"
-   ],
-   "summary": "EMPA (Exploring, Modelling and Planning Agent): theory-based RL that infers program-like game theories (object types and interaction rules) by Bayesian inference from experience, explores to test them and plans with them. On 90 simple but novel video games it matches human learning efficiency (most games learned within minutes) and generalises to new levels like people do, while deep RL agents (DDQN, Rainbow, PPO) need orders of magnitude more experience; compared against a large human behavioural study.",
+   "category": "",
+   "also": [],
+   "summary": "",
    "flagged": false,
-   "note": "Phil. Trans. R. Soc. A 2026 (theme issue 'World models in natural and artificial intelligence'), 24 pp research article. Learned world model is a probabilistic program inferred from data rather than a neural net; counts as I3 'machine learning to construct ... a model'.",
+   "note": "Phil. Trans. R. Soc. A 2026, 24 pp research article; passes format, date and domain (90 novel video games). Team ruling 2026-11-16: fails I3. EMPA's world model is a game theory inferred by Bayesian program induction, not a neural-network or LLM-based learned model, so it does not count as a learned world model for this review. (Otherwise strong: matches human learning efficiency where DDQN/Rainbow/PPO need orders of magnitude more experience.)",
    "secs": 0,
-   "ts": "2026-11-16T09:52:56.561Z"
+   "ts": "2026-11-16T10:01:11.988Z"
   },
   {
    "corpus_id": "S390",
@@ -1559,7 +1553,7 @@
    "flagged": false,
    "note": "Nature 2025, 19 pp. Foundational Dreamer reference.",
    "secs": 0,
-   "ts": "2026-11-16T09:52:56.561Z"
+   "ts": "2026-11-16T10:01:11.988Z"
   },
   {
    "corpus_id": "S224",
@@ -1584,7 +1578,7 @@
    "flagged": false,
    "note": "I2ITCON 2025 (IEEE conference), 7 pp. Team decision 2026-11-16: included. Use with caution in the synthesis: results are one table pooled across CARLA, DMC and a maze with no per-environment breakdown.",
    "secs": 0,
-   "ts": "2026-11-16T09:52:56.561Z"
+   "ts": "2026-11-16T10:01:11.988Z"
   },
   {
    "corpus_id": "S006",
@@ -1611,7 +1605,7 @@
    "flagged": false,
    "note": "EMNLP 2022 main conference long paper, 18 pp. Text-based games (Jericho).",
    "secs": 0,
-   "ts": "2026-11-16T09:52:56.561Z"
+   "ts": "2026-11-16T10:01:11.988Z"
   },
   {
    "corpus_id": "S475",
@@ -1633,7 +1627,7 @@
    "flagged": false,
    "note": "ICSSIT 2026, 7 pp. Fails at the domain check: the stated application is resource control in future wireless systems (networks, out of scope), and the paper evaluates nothing in a game or simulated environment. It is a conceptual 'modular AGI' architecture (DreamerV3 + DNC memory + neurosymbolic reasoning + meta-learning) with no experiments, tables or results, so it would also fail E5.",
    "secs": 0,
-   "ts": "2026-11-16T09:52:56.561Z"
+   "ts": "2026-11-16T10:01:11.988Z"
   }
  ],
  "open_items": []
