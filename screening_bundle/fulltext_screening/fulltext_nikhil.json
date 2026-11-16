@@ -10,7 +10,7 @@
  "listed": 63,
  "criteria_version": "2026-10-29",
  "criteria_source": "builtin",
- "exported_at": "2026-11-12T15:50:26.105Z",
+ "exported_at": "2026-11-16T09:26:39.918Z",
  "note": "This screener's own work only. Papers not listed are still to do, or were settled at retrieval (see fulltext_corpus.json).",
  "decisions": [
   {
@@ -38,7 +38,7 @@
    "flagged": false,
    "note": "ICLR 2020 full paper, 28 pp. Atari 100k. Action-conditioned frame + reward prediction. Foundational for Atari 100k benchmark.",
    "secs": 0,
-   "ts": "2026-11-12T15:50:26.105Z"
+   "ts": "2026-11-16T09:26:39.918Z"
   },
   {
    "corpus_id": "S306",
@@ -63,7 +63,7 @@
    "flagged": false,
    "note": "Neurocomputing 2020, 12 pp. Gym classic control + Atari. Learned transition model used for rollouts.",
    "secs": 0,
-   "ts": "2026-11-12T15:50:26.105Z"
+   "ts": "2026-11-16T09:26:39.918Z"
   },
   {
    "corpus_id": "I195",
@@ -84,7 +84,7 @@
    "flagged": true,
    "note": "ICASSP 2026, 4 pages + 1 page refs, so fails the 'about 4 pages or fewer' rule. Also weak on later checks: NeRF reconstruction of Replica (real indoor scans) for UAV training, object pose editing, dynamics from a physics engine, not a learned transition model. Flagged because ICASSP is a full-paper track with a 4-page format; team should rule on ICASSP once (see also I019).",
    "secs": 0,
-   "ts": "2026-11-12T15:50:26.105Z"
+   "ts": "2026-11-16T09:26:39.918Z"
   },
   {
    "corpus_id": "S239",
@@ -111,7 +111,7 @@
    "flagged": false,
    "note": "NeurIPS 2025, 25 pp incl. appendix. Procgen (+CLEVR, ALE in appendix).",
    "secs": 0,
-   "ts": "2026-11-12T15:50:26.105Z"
+   "ts": "2026-11-16T09:26:39.918Z"
   },
   {
    "corpus_id": "I097",
@@ -137,7 +137,7 @@
    "flagged": false,
    "note": "IEEE TNNLS 2021, 13 pp. CARLA simulator. Learned transition model used for lookahead/self-assessment.",
    "secs": 0,
-   "ts": "2026-11-12T15:50:26.105Z"
+   "ts": "2026-11-16T09:26:39.918Z"
   },
   {
    "corpus_id": "S055",
@@ -164,7 +164,7 @@
    "flagged": false,
    "note": "Robotics and Autonomous Systems 2026, 17 pp. Venue is a robotics journal but all experiments are in simulated multi-agent games (PPG, MPE, MARL-PEG), no hardware.",
    "secs": 0,
-   "ts": "2026-11-12T15:50:26.105Z"
+   "ts": "2026-11-16T09:26:39.918Z"
   },
   {
    "corpus_id": "S004",
@@ -191,7 +191,7 @@
    "flagged": false,
    "note": "ICML 2025 (PMLR 267), 19 pp. Crafter. Reports FPS.",
    "secs": 0,
-   "ts": "2026-11-12T15:50:26.105Z"
+   "ts": "2026-11-16T09:26:39.918Z"
   },
   {
    "corpus_id": "S371",
@@ -216,7 +216,7 @@
    "flagged": false,
    "note": "NeurIPS 2023, 20 pp. DMC + Atari. Action-conditioned RSSM.",
    "secs": 0,
-   "ts": "2026-11-12T15:50:26.105Z"
+   "ts": "2026-11-16T09:26:39.918Z"
   },
   {
    "corpus_id": "S444",
@@ -242,7 +242,7 @@
    "flagged": false,
    "note": "IEEE T-ITS 2026, 14 pp. MetaDrive + CARLA simulators.",
    "secs": 0,
-   "ts": "2026-11-12T15:50:26.105Z"
+   "ts": "2026-11-16T09:26:39.918Z"
   },
   {
    "corpus_id": "S433",
@@ -269,7 +269,7 @@
    "flagged": false,
    "note": "NeurIPS 2021, 19 pp. Text-based games (Jericho). Structural, action-conditioned prediction.",
    "secs": 0,
-   "ts": "2026-11-12T15:50:26.105Z"
+   "ts": "2026-11-16T09:26:39.918Z"
   },
   {
    "corpus_id": "S358",
@@ -295,7 +295,7 @@
    "flagged": false,
    "note": "ICCV 2025, 12 pp. Memory Maze + Minecraft. Memory/consistency is the lead claim.",
    "secs": 0,
-   "ts": "2026-11-12T15:50:26.105Z"
+   "ts": "2026-11-16T09:26:39.918Z"
   },
   {
    "corpus_id": "S240",
@@ -320,7 +320,7 @@
    "flagged": false,
    "note": "AAMAS 2026 full paper, 10 pp (not an extended abstract).",
    "secs": 0,
-   "ts": "2026-11-12T15:50:26.105Z"
+   "ts": "2026-11-16T09:26:39.918Z"
   },
   {
    "corpus_id": "S029",
@@ -347,7 +347,7 @@
    "flagged": false,
    "note": "ACM TOG 2024, 16 pp. Minecraft dataset (game) + real tennis broadcast video; domain passes on Minecraft.",
    "secs": 0,
-   "ts": "2026-11-12T15:50:26.105Z"
+   "ts": "2026-11-16T09:26:39.918Z"
   },
   {
    "corpus_id": "S490",
@@ -375,7 +375,7 @@
    "flagged": false,
    "note": "ICLR 2025, 27 pp. Interactive generative game; human evaluation.",
    "secs": 0,
-   "ts": "2026-11-12T15:50:26.105Z"
+   "ts": "2026-11-16T09:26:39.918Z"
   },
   {
    "corpus_id": "S261",
@@ -401,7 +401,7 @@
    "flagged": false,
    "note": "NeurIPS 2025, 40 pp incl. appendix. Atari 100k, Crafter, ViZDoom. Memory is the lead claim.",
    "secs": 0,
-   "ts": "2026-11-12T15:50:26.105Z"
+   "ts": "2026-11-16T09:26:39.918Z"
   },
   {
    "corpus_id": "S131",
@@ -428,7 +428,7 @@
    "flagged": true,
    "note": "SIGGRAPH 2026 conference paper, 12 pp. Flagged on domain: mostly real-world video (RealEstate10K, Tanks & Temples, DL3DV) plus a synthetic Unreal-Engine subset (Context-as-Memory); 'action' is user camera navigation. Include under the 'not real-world only' reading; team to confirm.",
    "secs": 0,
-   "ts": "2026-11-12T15:50:26.105Z"
+   "ts": "2026-11-16T09:26:39.918Z"
   },
   {
    "corpus_id": "S443",
@@ -455,7 +455,7 @@
    "flagged": false,
    "note": "TMLR 2026 (journal), 33 pp. Atari. Main contribution is measurement of model scale vs fidelity.",
    "secs": 0,
-   "ts": "2026-11-12T15:50:26.105Z"
+   "ts": "2026-11-16T09:26:39.918Z"
   },
   {
    "corpus_id": "S124",
@@ -481,7 +481,7 @@
    "flagged": false,
    "note": "ICLR 2023, 16 pp. Atari 100k. Cost (wall-clock) is the lead contribution.",
    "secs": 0,
-   "ts": "2026-11-12T15:50:26.105Z"
+   "ts": "2026-11-16T09:26:39.918Z"
   },
   {
    "corpus_id": "S176",
@@ -508,7 +508,7 @@
    "flagged": false,
    "note": "Information Sciences 2024, 25 pp. RTS games. Domain-focused (RTS + safety/sustainability).",
    "secs": 0,
-   "ts": "2026-11-12T15:50:26.105Z"
+   "ts": "2026-11-16T09:26:39.918Z"
   },
   {
    "corpus_id": "S150",
@@ -531,7 +531,7 @@
    "flagged": false,
    "note": "AAAI 2025, 9 pp (AAAI main track full paper). Atari 100k.",
    "secs": 0,
-   "ts": "2026-11-12T15:50:26.105Z"
+   "ts": "2026-11-16T09:26:39.918Z"
   },
   {
    "corpus_id": "S346",
@@ -559,7 +559,7 @@
    "flagged": false,
    "note": "ICML 2024 (PMLR 235), 27 pp. Platformer game videos + robotics video (secondary). Domain passes on game videos.",
    "secs": 0,
-   "ts": "2026-11-12T15:50:26.105Z"
+   "ts": "2026-11-16T09:26:39.918Z"
   },
   {
    "corpus_id": "S293",
@@ -580,7 +580,7 @@
    "flagged": false,
    "note": "ACL 2023 Volume 2: Short Papers (pp. 648-656). Short-paper track. Would otherwise pass: learned neuro-symbolic (LNN) world model of TextWorld-Commonsense games with action memory, 85% fewer steps and 2.3x score.",
    "secs": 0,
-   "ts": "2026-11-12T15:50:26.105Z"
+   "ts": "2026-11-16T09:26:39.918Z"
   },
   {
    "corpus_id": "S182",
@@ -606,7 +606,7 @@
    "flagged": false,
    "note": "AAAI 2023 main track, 9 pp. SMAC.",
    "secs": 0,
-   "ts": "2026-11-12T15:50:26.105Z"
+   "ts": "2026-11-16T09:26:39.918Z"
   },
   {
    "corpus_id": "S233",
@@ -633,7 +633,7 @@
    "flagged": false,
    "note": "NeurIPS 2024, 31 pp. SMAC images. Learned action-conditioned dynamics.",
    "secs": 0,
-   "ts": "2026-11-12T15:50:26.105Z"
+   "ts": "2026-11-16T09:26:39.918Z"
   },
   {
    "corpus_id": "S467",
@@ -660,7 +660,7 @@
    "flagged": false,
    "note": "Expert Systems 2021 (Wiley journal, special issue), 15 pp. Custom maze and RTS-style games.",
    "secs": 0,
-   "ts": "2026-11-12T15:50:26.105Z"
+   "ts": "2026-11-16T09:26:39.918Z"
   },
   {
    "corpus_id": "I049",
@@ -685,7 +685,7 @@
    "flagged": true,
    "note": "ICACITE 2024, 5 pp. No meaningful measured evaluation: results text describes its own figures as 'probably displays measures like efficiency, accuracy, or convergence rate', no numbers, tables or setup. Abstract and method closely paraphrase Rajeswaran et al. 2020 'A game theoretic framework for MBRL' (S037, also on this list), including the same tasks (InHand-Pen, 7DOF-Reacher, DKitty-Orient, DClaw-Turn). Flagged for the team as a possible paper-mill / plagiarised paper. Two copies of the PDF are in Full Papers.",
    "secs": 0,
-   "ts": "2026-11-12T15:50:26.105Z"
+   "ts": "2026-11-16T09:26:39.918Z"
   },
   {
    "corpus_id": "S392",
@@ -711,7 +711,7 @@
    "flagged": false,
    "note": "ICAART 2026, 15 pp (full paper). Car Racing. Human plays inside the learned world model.",
    "secs": 0,
-   "ts": "2026-11-12T15:50:26.105Z"
+   "ts": "2026-11-16T09:26:39.918Z"
   },
   {
    "corpus_id": "S135",
@@ -736,7 +736,7 @@
    "flagged": false,
    "note": "ECML PKDD 2023 (LNCS/LNAI 14172, pp. 540-555), 16 pp. Found inside the proceedings PDF 978-3-031-43421-1.pdf, pp. 585-600. SMAC.",
    "secs": 0,
-   "ts": "2026-11-12T15:50:26.105Z"
+   "ts": "2026-11-16T09:26:39.918Z"
   },
   {
    "corpus_id": "S186",
@@ -761,7 +761,7 @@
    "flagged": false,
    "note": "NAACL 2025 long paper, 23 pp. HomeGrid, Crafter, Minecraft.",
    "secs": 0,
-   "ts": "2026-11-12T15:50:26.105Z"
+   "ts": "2026-11-16T09:26:39.918Z"
   },
   {
    "corpus_id": "S308",
@@ -787,7 +787,7 @@
    "flagged": false,
    "note": "ICML 2025 (PMLR 267), 21 pp. Bleeding Edge game data (main) + RT-1 robot data (appendix). Domain passes on the game.",
    "secs": 0,
-   "ts": "2026-11-12T15:50:26.105Z"
+   "ts": "2026-11-16T09:26:39.918Z"
   },
   {
    "corpus_id": "S216",
@@ -814,7 +814,7 @@
    "flagged": false,
    "note": "SGAI AI-2019, LNAI 11927, 14 pp. Found inside the proceedings PDF 978-3-030-34885-4.pdf, pp. 48-61. Authors call the results 'preliminary' but they are measured (12-trial learning curves).",
    "secs": 0,
-   "ts": "2026-11-12T15:50:26.105Z"
+   "ts": "2026-11-16T09:26:39.918Z"
   },
   {
    "corpus_id": "S054",
@@ -839,7 +839,791 @@
    "flagged": false,
    "note": "ICML 2024 (PMLR 235). PDF in Full Papers (4380_Learning_to_Model_the_Wor.pdf) is the ICLR 2024 under-review version titled 'Understanding Language in the World by Predicting the Future'; no PDF in Zotero. Same work; attach the published ICML version to Zotero before quoting numbers.",
    "secs": 0,
-   "ts": "2026-11-12T15:50:26.105Z"
+   "ts": "2026-11-16T09:26:39.918Z"
+  },
+  {
+   "corpus_id": "S470",
+   "title": "BYTESIZED32: A Corpus and Challenge Task for Generating Task-Specific World Models Expressed as Text Games",
+   "owner": "Nikhil",
+   "decision": "include",
+   "primary": "",
+   "codes": [],
+   "checks": {
+    "I2/E2": "pass",
+    "I1/E1": "pass",
+    "I6/E6": "pass",
+    "I3/E3": "pass",
+    "I4/E4": "pass",
+    "I5/E5": "pass"
+   },
+   "category": "C1",
+   "also": [
+    "C4",
+    "C5"
+   ],
+   "summary": "BYTESIZED32: corpus of 32 reasoning-focused text games (20k lines of Python) used as in-context templates for GPT-4 to generate new task-specific text games, i.e. explicit, interactive world models expressed as code. GPT-4 produces runnable games on unseen topics 28% of the time, rising to 57% with self-reflection on errors; new automated metrics for technical validity, specification compliance, winnability and physical/commonsense fidelity agree well with expert human ratings.",
+   "flagged": false,
+   "note": "EMNLP 2023 main conference, 17 pp. The 'learned model' is an LLM that generates the whole interactive game (a playable text environment), so I3 and I4 pass via 'LLM ... constructs ... virtual environments' and 'users interact with a generated environment'.",
+   "secs": 0,
+   "ts": "2026-11-16T09:26:39.918Z"
+  },
+  {
+   "corpus_id": "S071",
+   "title": "Mamba World Model for RL: Enhancing Long-term Memory in Model-based Reinforcement Learning",
+   "owner": "Nikhil",
+   "decision": "include",
+   "primary": "",
+   "codes": [],
+   "checks": {
+    "I2/E2": "pass",
+    "I1/E1": "pass",
+    "I6/E6": "pass",
+    "I3/E3": "pass",
+    "I4/E4": "pass",
+    "I5/E5": "pass"
+   },
+   "category": "C3",
+   "also": [
+    "C1",
+    "C4"
+   ],
+   "summary": "Mamba World Model (MWM): replaces the RNN or Transformer in a Dreamer-style world model with Mamba, giving long histories at O(1) inference cost, plus a new entropy term for sample efficiency. Beats DreamerV3, STORM and DRAMA on large MiniGrid Memory tasks and matches them on Atari 100k with a 19.7M-parameter model and shorter training time than other PyTorch MBRL methods.",
+   "flagged": false,
+   "note": "ICMLA 2025 (IEEE), 8 pp. MiniGrid Memory + Atari 100k. Memory is the lead claim.",
+   "secs": 0,
+   "ts": "2026-11-16T09:26:39.918Z"
+  },
+  {
+   "corpus_id": "S412",
+   "title": "Posterior Sampling for Deep Reinforcement Learning",
+   "owner": "Nikhil",
+   "decision": "include",
+   "primary": "",
+   "codes": [],
+   "checks": {
+    "I2/E2": "pass",
+    "I1/E1": "pass",
+    "I6/E6": "pass",
+    "I3/E3": "pass",
+    "I4/E4": "pass",
+    "I5/E5": "pass"
+   },
+   "category": "C2",
+   "also": [
+    "C1",
+    "C4"
+   ],
+   "summary": "PSDRL: scalable posterior sampling for deep RL that keeps uncertainty over a latent state-space world model (Bayesian last layer on the transition model) and plans continually with a value function on sampled models, giving deep exploration. On 55 Atari games (1M steps) it clearly beats earlier scalable posterior-sampling methods and is competitive with DreamerV2 in sample efficiency and wall-clock time.",
+   "flagged": false,
+   "note": "ICML 2023 (PMLR 202), 20 pp. Atari. Exploration built on a learned action-conditioned model; wall-clock comparison in Appendix E.",
+   "secs": 0,
+   "ts": "2026-11-16T09:26:39.918Z"
+  },
+  {
+   "corpus_id": "A006",
+   "title": "Finite Automata Extraction: Low-data World Model Learning as Programs from Gameplay Video",
+   "owner": "Nikhil",
+   "decision": "include",
+   "primary": "",
+   "codes": [],
+   "checks": {
+    "I2/E2": "pass",
+    "I1/E1": "pass",
+    "I6/E6": "pass",
+    "I3/E3": "pass",
+    "I4/E4": "pass",
+    "I5/E5": "pass"
+   },
+   "category": "C1",
+   "also": [
+    "C4",
+    "C5"
+   ],
+   "summary": "Finite Automata Extraction (FAE): learns a neuro-symbolic game world model as readable programs in a new DSL (Retro Coder) from a single gameplay video, with rules saying how each sprite reacts to the player-controlled entity and to other sprites (e.g. ghosts follow Pac-Man, pellets vanish when touched). On Pac-Man and River Raid it predicts frames far better than GameGAN at this tiny data budget (FID 0.23-0.28 vs about 10) and gives more general code (about 2 vs 73 conditions) than Game Engine Learning.",
+   "flagged": true,
+   "note": "FDG 2026 full paper, 10 pp. Flagged on I4 (borderline): the player sprite itself is not modelled from inputs (marked 'non-learnable due to player control'); the learned rules predict how the rest of the world reacts to the player's position. Included because the model simulates the environment's response to the player and is intended as an editable, playable game model.",
+   "secs": 0,
+   "ts": "2026-11-16T09:26:39.918Z"
+  },
+  {
+   "corpus_id": "S171",
+   "title": "Recurrent Autoregressive Diffusion: Global Memory Meets Local Attention",
+   "owner": "Nikhil",
+   "decision": "include",
+   "primary": "",
+   "codes": [],
+   "checks": {
+    "I2/E2": "pass",
+    "I1/E1": "pass",
+    "I6/E6": "pass",
+    "I3/E3": "pass",
+    "I4/E4": "pass",
+    "I5/E5": "pass"
+   },
+   "category": "C3",
+   "also": [
+    "C1",
+    "C4"
+   ],
+   "summary": "RAD (Recurrent Autoregressive Diffusion): action-conditioned diffusion transformer that adds an LSTM block after attention in each DiT layer as a fixed-size global memory, with full attention on overlapping sliding windows and no train-inference gap. On Memory Maze and Minecraft long-video generation it keeps scenes more consistent beyond the attention window than sliding-window, TTT and Mamba variants (better PSNR, LPIPS and VBench), with FLOPs analysis of the cost.",
+   "flagged": false,
+   "note": "ECCV 2026 (LNCS vol. 17029), 20 pp. Found inside the proceedings PDF 978-3-032-37627-5.pdf, pp. 514-533. Action conditioning via adaLN confirmed.",
+   "secs": 0,
+   "ts": "2026-11-16T09:26:39.918Z"
+  },
+  {
+   "corpus_id": "S187",
+   "title": "Qualia as control-theoretic constructs for autonomous agents: event phase space as an action-oriented semantic safety layer",
+   "owner": "Nikhil",
+   "decision": "exclude",
+   "primary": "E1",
+   "codes": [
+    "E1"
+   ],
+   "checks": {
+    "I2/E2": "pass",
+    "I1/E1": "fail"
+   },
+   "category": "",
+   "also": [],
+   "summary": "",
+   "flagged": false,
+   "note": "Frontiers in Robotics and AI 2026, article type 'Perspective' (printed on page 1), 10 pp. Perspective/position paper, so fails the format check. It does include a small CARLA validation of an 'event phase space' safety layer (AUC 0.812, 29.6% fewer collisions, 1.9 ms per decision), but the article type rules it out.",
+   "secs": 0,
+   "ts": "2026-11-16T09:26:39.918Z"
+  },
+  {
+   "corpus_id": "S075",
+   "title": "DREAMSMOOTH: IMPROVING MODEL-BASED REINFORCEMENT LEARNING VIA REWARD SMOOTHING",
+   "owner": "Nikhil",
+   "decision": "include",
+   "primary": "",
+   "codes": [],
+   "checks": {
+    "I2/E2": "pass",
+    "I1/E1": "pass",
+    "I6/E6": "pass",
+    "I3/E3": "pass",
+    "I4/E4": "pass",
+    "I5/E5": "pass"
+   },
+   "category": "C1",
+   "also": [
+    "C2",
+    "C5"
+   ],
+   "summary": "DreamSmooth: shows that reward prediction is often the bottleneck of model-based RL with sparse rewards (e.g. DreamerV3 predicts almost no reward in Crafter), and has the world model predict a temporally smoothed reward instead of the exact per-step reward. Plugged into DreamerV3, TD-MPC and MBPO it reaches state-of-the-art sample efficiency and final performance on long-horizon sparse-reward tasks (RoboDesk, Shadow Hand, Earthmoving, Crafter) without hurting DMC or Atari.",
+   "flagged": false,
+   "note": "ICLR 2024, 20 pp. The reward head is part of an action-conditioned world model (not a standalone reward predictor), so I4 passes. RoboDesk/Shadow Hand are simulated.",
+   "secs": 0,
+   "ts": "2026-11-16T09:26:39.918Z"
+  },
+  {
+   "corpus_id": "I100",
+   "title": "An LLM-enabled Framework Integrating Strategic Planning with Deep Reinforcement Learning",
+   "owner": "Nikhil",
+   "decision": "include",
+   "primary": "",
+   "codes": [],
+   "checks": {
+    "I2/E2": "pass",
+    "I1/E1": "pass",
+    "I6/E6": "pass",
+    "I3/E3": "pass",
+    "I4/E4": "pass",
+    "I5/E5": "pass"
+   },
+   "category": "C2",
+   "also": [],
+   "summary": "LLM-HPRL: an LLM builds a hierarchical plan representation (domain actions, preconditions, effects and task hierarchy) from natural-language domain descriptions in two stages with self-consistency checks, and a hierarchical planner over this model gives sub-goals to a deep RL agent. In sparse-reward MiniGrid games (DoorKey, FourSwitch, EightSwitch) it learns faster than PPO, SAC, SORL, HDQN, DHRL and MuZero, with the biggest gains on the hardest task.",
+   "flagged": true,
+   "note": "IEEE ISI 2026, 6 pp. Flagged on I3/I4 (borderline): the 'world model' is a symbolic planning domain (action effects) written by an LLM from text descriptions, not a predictive model learned from interaction. Included because it is a machine-learning-built model of how actions change the environment, used for planning.",
+   "secs": 0,
+   "ts": "2026-11-16T09:26:39.918Z"
+  },
+  {
+   "corpus_id": "S299",
+   "title": "PoE-World: Compositional World Modeling with Products of Programmatic Experts",
+   "owner": "Nikhil",
+   "decision": "include",
+   "primary": "",
+   "codes": [],
+   "checks": {
+    "I2/E2": "pass",
+    "I1/E1": "pass",
+    "I6/E6": "pass",
+    "I3/E3": "pass",
+    "I4/E4": "pass",
+    "I5/E5": "pass"
+   },
+   "category": "C1",
+   "also": [
+    "C2"
+   ],
+   "summary": "PoE-World: world model represented as an exponentially weighted product of many small programmatic experts (Python rules) synthesised by an LLM from a few observed transitions, handling stochastic, non-grid dynamics. Embedded in a model-based planning agent, it learns Atari Pong and Montezuma's Revenge from a handful of demonstrations, plans to goals such as grabbing the key, and generalises to altered versions of the games where deep RL baselines (PPO, DreamerV3) and the earlier WorldCoder fall short.",
+   "flagged": false,
+   "note": "NeurIPS 2025, 30 pp. Atari (Pong, Montezuma's Revenge). Program-structured, action-conditioned world model.",
+   "secs": 0,
+   "ts": "2026-11-16T09:26:39.918Z"
+  },
+  {
+   "corpus_id": "S037",
+   "title": "A game theoretic framework for model based reinforcement learning",
+   "owner": "Nikhil",
+   "decision": "include",
+   "primary": "",
+   "codes": [],
+   "checks": {
+    "I2/E2": "pass",
+    "I1/E1": "pass",
+    "I6/E6": "pass",
+    "I3/E3": "pass",
+    "I4/E4": "pass",
+    "I5/E5": "pass"
+   },
+   "category": "C2",
+   "also": [
+    "C1"
+   ],
+   "summary": "Casts model-based RL as a two-player game between a policy player (maximise reward in the learned model) and a model player (fit the data the policy collects), and derives Stackelberg-style algorithms (Policy-As-Leader, Model-As-Leader). On simulated MuJoCo control tasks (7DOF Reacher, 24-DOF in-hand pen, ROBEL DClaw-Turn and DKitty-Orient) they reach state-of-the-art sample efficiency and match model-free asymptotic performance.",
+   "flagged": true,
+   "note": "ICML 2020, 11 pp. Flagged on domain: every task is a simulated robot (arm, dexterous hand, claw, quadruped) in MuJoCo. Passes I6 under 'simulated control benchmarks (MuJoCo)' and the full-text rule that only physical robots fail, but E6 lists manipulation/locomotion; team should rule once for all simulated-robot papers. I049 appears to copy this paper.",
+   "secs": 0,
+   "ts": "2026-11-16T09:26:39.918Z"
+  },
+  {
+   "corpus_id": "S184",
+   "title": "Enhancing multi-agent reinforcement learning via world model assisted single-agent population policies in multi-UAV cooperative-competitive scenario",
+   "owner": "Nikhil",
+   "decision": "include",
+   "primary": "",
+   "codes": [],
+   "checks": {
+    "I2/E2": "pass",
+    "I1/E1": "pass",
+    "I6/E6": "pass",
+    "I3/E3": "pass",
+    "I4/E4": "pass",
+    "I5/E5": "pass"
+   },
+   "category": "C2",
+   "also": [
+    "C1",
+    "C5"
+   ],
+   "summary": "World-model-assisted CEM-MARL: an RSSM world model that also infers opponents' mental states predicts and scores future trajectories, so an evolutionary population of single-agent policies is updated in imagination and exchanges guidance with the MARL policy. In 4v4 F-16 air-combat scenarios in Gym-JSBSim it learns about 40x faster than model-free MARL (MAPPO, MADDPG, HAPPO) and about 10x faster than the variant without evolution.",
+   "flagged": false,
+   "note": "Knowledge-Based Systems 2025, 14 pp. Gym-JSBSim flight-simulator game (simulated, no hardware).",
+   "secs": 0,
+   "ts": "2026-11-16T09:26:39.918Z"
+  },
+  {
+   "corpus_id": "S020",
+   "title": "Novelty Detection in Reinforcement Learning with World Models",
+   "owner": "Nikhil",
+   "decision": "include",
+   "primary": "",
+   "codes": [],
+   "checks": {
+    "I2/E2": "pass",
+    "I1/E1": "pass",
+    "I6/E6": "pass",
+    "I3/E3": "pass",
+    "I4/E4": "pass",
+    "I5/E5": "pass"
+   },
+   "category": "C5",
+   "also": [
+    "C3",
+    "C4"
+   ],
+   "summary": "Novelty detection for world-model agents: uses the mismatch between the DreamerV2 world model's predicted (hallucinated) states and the observed states, with KL-based bounds, to detect sudden changes in visuals or transition dynamics without hand-set thresholds. On MiniGrid, Atari and DeepMind Control novelties it gives lower false-positive rates and detection delay, higher AUC than standard and RL-specific novelty detectors, and runs in real time.",
+   "flagged": false,
+   "note": "ICML 2025 (PMLR 267), 19 pp. Studies a failure mode (world changes the model did not learn).",
+   "secs": 0,
+   "ts": "2026-11-16T09:26:39.918Z"
+  },
+  {
+   "corpus_id": "S046",
+   "title": "Traffic expertise meets residual RL: Knowledge-informed model-based residual reinforcement learning for CAV trajectory control",
+   "owner": "Nikhil",
+   "decision": "include",
+   "primary": "",
+   "codes": [],
+   "checks": {
+    "I2/E2": "pass",
+    "I1/E1": "pass",
+    "I6/E6": "pass",
+    "I3/E3": "pass",
+    "I4/E4": "pass",
+    "I5/E5": "pass"
+   },
+   "category": "C5",
+   "also": [
+    "C1",
+    "C2"
+   ],
+   "summary": "Knowledge-informed model-based residual RL for connected automated vehicles: the virtual environment model combines the intelligent driver model (IDM) for basic car-following dynamics with a neural network that learns the residual dynamics, and the policy learns a residual on top of a classical controller. In SUMO/Flow mixed-traffic scenarios it dissipates stop-and-go waves better and learns faster than model-free RL, pure model-based RL and classical controllers.",
+   "flagged": false,
+   "note": "Communications in Transportation Research 2024, 19 pp. SUMO traffic simulator. Hybrid physics + learned residual transition model.",
+   "secs": 0,
+   "ts": "2026-11-16T09:26:39.918Z"
+  },
+  {
+   "corpus_id": "I010",
+   "title": "Uncertainty-Aware Model-Based Reinforcement Learning: Methodology and Application in Autonomous Driving",
+   "owner": "Nikhil",
+   "decision": "include",
+   "primary": "",
+   "codes": [],
+   "checks": {
+    "I2/E2": "pass",
+    "I1/E1": "pass",
+    "I6/E6": "pass",
+    "I3/E3": "pass",
+    "I4/E4": "pass",
+    "I5/E5": "pass"
+   },
+   "category": "C2",
+   "also": [
+    "C1",
+    "C5"
+   ],
+   "summary": "UA-MBRL: an action-conditioned ensemble environment model with uncertainty estimates supplies virtual interactions to a SAC agent, and an adaptive truncation cuts imagined rollouts when model uncertainty gets too high. In CARLA (Town10) end-to-end lateral driving scenarios it learns faster than model-free SAC and both faster and better than earlier model-based RL.",
+   "flagged": false,
+   "note": "IEEE Transactions on Intelligent Vehicles 2023, 10 pp. CARLA simulator.",
+   "secs": 0,
+   "ts": "2026-11-16T09:26:39.918Z"
+  },
+  {
+   "corpus_id": "S259",
+   "title": "Delta schema network in model-based reinforcement learning",
+   "owner": "Nikhil",
+   "decision": "include",
+   "primary": "",
+   "codes": [],
+   "checks": {
+    "I2/E2": "pass",
+    "I1/E1": "pass",
+    "I6/E6": "pass",
+    "I3/E3": "pass",
+    "I4/E4": "pass",
+    "I5/E5": "pass"
+   },
+   "category": "C1",
+   "also": [
+    "C2"
+   ],
+   "summary": "Delta Schema Network: extends schema networks to learn logical rules linking objects and actions to changes in object attributes, then predicts future states and plans actions toward reward. Tested on Atari Breakout with object-level observations; plans effectively and transfers well when game properties change, though it stalls once remaining bricks are out of its planning reach.",
+   "flagged": false,
+   "note": "AGI 2020, LNAI 12177, 11 pp. Found inside the proceedings PDF 978-3-030-52152-3.pdf, pp. 183-193. Evaluation is thin (one game, episode-reward curves in Fig. 2) but measured.",
+   "secs": 0,
+   "ts": "2026-11-16T09:26:39.918Z"
+  },
+  {
+   "corpus_id": "S400",
+   "title": "WORLDMEM: Long-term Consistent World Simulation with Memory",
+   "owner": "Nikhil",
+   "decision": "include",
+   "primary": "",
+   "codes": [],
+   "checks": {
+    "I2/E2": "pass",
+    "I1/E1": "pass",
+    "I6/E6": "pass",
+    "I3/E3": "pass",
+    "I4/E4": "pass",
+    "I5/E5": "pass"
+   },
+   "category": "C3",
+   "also": [
+    "C1",
+    "C2",
+    "C4"
+   ],
+   "summary": "WORLDMEM: action-conditioned diffusion-transformer world model (Diffusion Forcing) with a memory bank of past frames plus their states (pose, timestamp) and state-aware memory attention, so it can reconstruct previously seen places after large viewpoint or time gaps and model changes over time such as placed objects. On Minecraft (MineDojo) and RealEstate10K it beats Diffusion Forcing and other baselines on long-range PSNR, LPIPS and consistency.",
+   "flagged": false,
+   "note": "NeurIPS 2025, 21 pp. Minecraft (game) + RealEstate10K (real video); domain passes on Minecraft.",
+   "secs": 0,
+   "ts": "2026-11-16T09:26:39.918Z"
+  },
+  {
+   "corpus_id": "S092",
+   "title": "Twin World Model Assisted by Multifrequency-Enhanced Image Features",
+   "owner": "Nikhil",
+   "decision": "include",
+   "primary": "",
+   "codes": [],
+   "checks": {
+    "I2/E2": "pass",
+    "I1/E1": "pass",
+    "I6/E6": "pass",
+    "I3/E3": "pass",
+    "I4/E4": "pass",
+    "I5/E5": "pass"
+   },
+   "category": "C1",
+   "also": [],
+   "summary": "MF-TWM: twin world model that processes the original image and a Fourier/filter-bank multifrequency-enhanced view with shared weights, aligned by a Gaussian-weighted cross-view contrastive loss, on top of a hybrid Mamba2-Transformer dynamics backbone; the agent trains in imagination. On Atari 100k it gets the highest mean and median human-normalised score among compared world-model agents, slightly behind DreamerV3 on a few games such as Road Runner.",
+   "flagged": false,
+   "note": "IEEE Transactions on Systems, Man, and Cybernetics: Systems 2026, 14 pp. Atari 100k.",
+   "secs": 0,
+   "ts": "2026-11-16T09:26:39.918Z"
+  },
+  {
+   "corpus_id": "S105",
+   "title": "ARROW: Augmented Replay for RObust World models",
+   "owner": "Nikhil",
+   "decision": "include",
+   "primary": "",
+   "codes": [],
+   "checks": {
+    "I2/E2": "pass",
+    "I1/E1": "pass",
+    "I6/E6": "pass",
+    "I3/E3": "pass",
+    "I4/E4": "pass",
+    "I5/E5": "pass"
+   },
+   "category": "C5",
+   "also": [
+    "C1",
+    "C4"
+   ],
+   "summary": "ARROW: model-based continual RL that extends DreamerV3 with a memory-efficient replay design (a short-term FIFO buffer plus a long-term distribution-matching buffer) so the world model keeps earlier tasks while learning new ones. On task sequences without shared structure (Atari) and with shared structure (Procgen CoinRun variants) it forgets much less than model-free and model-based baselines with same-size buffers while keeping forward transfer.",
+   "flagged": false,
+   "note": "TMLR 2026 (journal), 36 pp. Atari + Procgen. Addresses an open problem (catastrophic forgetting in world models).",
+   "secs": 0,
+   "ts": "2026-11-16T09:26:39.918Z"
+  },
+  {
+   "corpus_id": "S383",
+   "title": "Tracking and Planning with Spatial World Models",
+   "owner": "Nikhil",
+   "decision": "include",
+   "primary": "",
+   "codes": [],
+   "checks": {
+    "I2/E2": "pass",
+    "I1/E1": "pass",
+    "I6/E6": "pass",
+    "I3/E3": "pass",
+    "I4/E4": "pass",
+    "I5/E5": "pass"
+   },
+   "category": "C2",
+   "also": [
+    "C3",
+    "C4"
+   ],
+   "summary": "Real-time navigation by planning (A*) in a learned 3D spatial world model built with differentiable rendering from RGB-D, combined with a learned agent dynamics prior and a point-to-plane pose tracker for state estimation. In six ViZDoom levels built from human-designed floor plans it reaches up to 92% navigation success at 15 Hz under stochastic continuous dynamics.",
+   "flagged": false,
+   "note": "L4DC 2022 (PMLR 168), 14 pp. ViZDoom. Persistent spatial map as world state.",
+   "secs": 0,
+   "ts": "2026-11-16T09:26:39.918Z"
+  },
+  {
+   "corpus_id": "S254",
+   "title": "Perceiving the Knowledge Boundary: Uncertainty-Guided Exploration and Imagination for World Models",
+   "owner": "Nikhil",
+   "decision": "include",
+   "primary": "",
+   "codes": [],
+   "checks": {
+    "I2/E2": "pass",
+    "I1/E1": "pass",
+    "I6/E6": "pass",
+    "I3/E3": "pass",
+    "I4/E4": "pass",
+    "I5/E5": "pass"
+   },
+   "category": "C2",
+   "also": [
+    "C1"
+   ],
+   "summary": "Defines the world model's 'knowledge boundary' via disagreement in an ensemble of lightweight predictors, and uses that uncertainty both as an intrinsic exploration reward toward learnable but unexplored regions and as a filter that drops unreliable imagined rollouts from policy learning. Beats leading model-based and model-free methods on CARLA, DeepMind Control, Atari 100k and Memory Maze.",
+   "flagged": false,
+   "note": "AAAI 2026, 9 pp. CARLA, DMC, Atari, MemoryMaze.",
+   "secs": 0,
+   "ts": "2026-11-16T09:26:39.918Z"
+  },
+  {
+   "corpus_id": "S473",
+   "title": "LEARNING TO SEARCH FROM DEMONSTRATION SEQUENCES",
+   "owner": "Nikhil",
+   "decision": "include",
+   "primary": "",
+   "codes": [],
+   "checks": {
+    "I2/E2": "pass",
+    "I1/E1": "pass",
+    "I6/E6": "pass",
+    "I3/E3": "pass",
+    "I4/E4": "pass",
+    "I5/E5": "pass"
+   },
+   "category": "C2",
+   "also": [
+    "C1"
+   ],
+   "summary": "D-TSN (Differentiable Tree Search Network): learns to build best-first search trees from demonstration sequences alone, jointly training an encoder, value function and latent world model, with the tree-expansion policy optimised by REINFORCE with variance reduction. Tested on Game of 24 (known model), 2D grid navigation and Procgen games (learned latent model); beats supervised and model-based search baselines, most clearly when the world model is learned jointly. Limited to deterministic, discrete-action problems.",
+   "flagged": false,
+   "note": "ICLR 2025, 26 pp. Procgen + grid navigation (Game of 24 is a language task with a known model).",
+   "secs": 0,
+   "ts": "2026-11-16T09:26:39.918Z"
+  },
+  {
+   "corpus_id": "S466",
+   "title": "Learning a World Model With Multitimescale Memory Augmentation",
+   "owner": "Nikhil",
+   "decision": "include",
+   "primary": "",
+   "codes": [],
+   "checks": {
+    "I2/E2": "pass",
+    "I1/E1": "pass",
+    "I6/E6": "pass",
+    "I3/E3": "pass",
+    "I4/E4": "pass",
+    "I5/E5": "pass"
+   },
+   "category": "C3",
+   "also": [
+    "C1",
+    "C2"
+   ],
+   "summary": "Two-branch action-conditioned video prediction world model with multi-timescale memory: an RNN encodes long-term history in latent space, while the most recent frames are warped by a self-supervised, action-conditioned optical-flow module to reconstruct the next frame directly (avoiding compounding error), then corrected with the long-term memory. On DeepMind Lab maze navigation it gives more realistic long-term predictions and much better prediction accuracy than state-of-the-art baselines, and its imagined frames drive an exploration strategy that improves a model-free controller.",
+   "flagged": false,
+   "note": "IEEE TNNLS 2023, 10 pp. DeepMind Lab mazes.",
+   "secs": 0,
+   "ts": "2026-11-16T09:26:39.918Z"
+  },
+  {
+   "corpus_id": "I019",
+   "title": "DWC-PO: Dynamic Weight Constraints for Model-Based Policy Optimization via Wasserstein Policy Improvement Bounds",
+   "owner": "Nikhil",
+   "decision": "exclude",
+   "primary": "E1",
+   "codes": [
+    "E1"
+   ],
+   "checks": {
+    "I2/E2": "pass",
+    "I1/E1": "fail"
+   },
+   "category": "",
+   "also": [],
+   "summary": "",
+   "flagged": true,
+   "note": "ICASSP 2026, 4 pages + 1 page refs; excluded as a short paper for consistency with I195. Would otherwise pass: Wasserstein policy-improvement bound giving adaptive model-loss weights (model bias vs model shift) for MBPO-style learning, tested on four MuJoCo continuous-control tasks. Flagged so the team rules on ICASSP once.",
+   "secs": 0,
+   "ts": "2026-11-16T09:26:39.918Z"
+  },
+  {
+   "corpus_id": "S022",
+   "title": "Model-based Ensemble Reinforcement Learning with Soft Proximal Policy Optimization",
+   "owner": "Nikhil",
+   "decision": "include",
+   "primary": "",
+   "codes": [],
+   "checks": {
+    "I2/E2": "pass",
+    "I1/E1": "pass",
+    "I6/E6": "pass",
+    "I3/E3": "pass",
+    "I4/E4": "pass",
+    "I5/E5": "pass"
+   },
+   "category": "C2",
+   "also": [
+    "C1"
+   ],
+   "summary": "Learns an ensemble neural-network dynamics model used inside model predictive control, and uses the model-based controller to pre-train a model-free policy that is then fine-tuned with a 'soft' PPO update. On MuJoCo HalfCheetah it gets higher average reward than model-free and model-based baselines with good sample efficiency.",
+   "flagged": false,
+   "note": "DDCLS 2021 (IEEE conference), 6 pp, full paper. The PDF's text layer uses a shifted font encoding (decoded to screen it). Single MuJoCo task, thin but measured evaluation (learning curves over seeds, reward table).",
+   "secs": 0,
+   "ts": "2026-11-16T09:26:39.918Z"
+  },
+  {
+   "corpus_id": "S061",
+   "title": "Learning Object-Based World Models in MsPacman with DreamerV2",
+   "owner": "Nikhil",
+   "decision": "include",
+   "primary": "",
+   "codes": [],
+   "checks": {
+    "I2/E2": "pass",
+    "I1/E1": "pass",
+    "I6/E6": "pass",
+    "I3/E3": "pass",
+    "I4/E4": "pass",
+    "I5/E5": "pass"
+   },
+   "category": "C5",
+   "also": [
+    "C1",
+    "C4"
+   ],
+   "summary": "DreamerV2-OB: adds an object-location channel and a dual reconstruction loss so DreamerV2's latent world model explicitly learns where key objects are, studied in Atari MsPacman. With 10M frames it scores about 50% above the DreamerV2 baseline (around 3,000 points, much better per-frame efficiency than the 200M-frame original), and the object type supplied shapes behaviour: collectibles give aggressive play, own position gives cautious play, unlabelled ghosts hurt. Training-time costs are reported.",
+   "flagged": false,
+   "note": "SCCC 2025 (IEEE conference), 7 pp. Single game (MsPacman).",
+   "secs": 0,
+   "ts": "2026-11-16T09:26:39.918Z"
+  },
+  {
+   "corpus_id": "S368",
+   "title": "Imagined Autocurricula",
+   "owner": "Nikhil",
+   "decision": "include",
+   "primary": "",
+   "codes": [],
+   "checks": {
+    "I2/E2": "pass",
+    "I1/E1": "pass",
+    "I6/E6": "pass",
+    "I3/E3": "pass",
+    "I4/E4": "pass",
+    "I5/E5": "pass"
+   },
+   "category": "C2",
+   "also": [
+    "C1",
+    "C4",
+    "C5"
+   ],
+   "summary": "IMAC (Imagined Autocurricula): trains agents entirely inside a diffusion world model (DIAMOND-style EDM) learned from offline data, using Unsupervised Environment Design to build an automatic curriculum over imagined worlds and rollout lengths. On procedurally generated Procgen games it transfers better to held-out environments than offline RL and world-model baselines despite a narrower training dataset; compute time per stage is reported.",
+   "flagged": false,
+   "note": "NeurIPS 2025, 22 pp. Procgen.",
+   "secs": 0,
+   "ts": "2026-11-16T09:26:39.918Z"
+  },
+  {
+   "corpus_id": "S459",
+   "title": "Human-level learning of complex novel tasks as theory-based modelling, exploration and planning",
+   "owner": "Nikhil",
+   "decision": "include",
+   "primary": "",
+   "codes": [],
+   "checks": {
+    "I2/E2": "pass",
+    "I1/E1": "pass",
+    "I6/E6": "pass",
+    "I3/E3": "pass",
+    "I4/E4": "pass",
+    "I5/E5": "pass"
+   },
+   "category": "C2",
+   "also": [
+    "C1",
+    "C4",
+    "C5"
+   ],
+   "summary": "EMPA (Exploring, Modelling and Planning Agent): theory-based RL that infers program-like game theories (object types and interaction rules) by Bayesian inference from experience, explores to test them and plans with them. On 90 simple but novel video games it matches human learning efficiency (most games learned within minutes) and generalises to new levels like people do, while deep RL agents (DDQN, Rainbow, PPO) need orders of magnitude more experience; compared against a large human behavioural study.",
+   "flagged": false,
+   "note": "Phil. Trans. R. Soc. A 2026 (theme issue 'World models in natural and artificial intelligence'), 24 pp research article. Learned world model is a probabilistic program inferred from data rather than a neural net; counts as I3 'machine learning to construct ... a model'.",
+   "secs": 0,
+   "ts": "2026-11-16T09:26:39.918Z"
+  },
+  {
+   "corpus_id": "S390",
+   "title": "Mastering diverse control tasks through world models",
+   "owner": "Nikhil",
+   "decision": "include",
+   "primary": "",
+   "codes": [],
+   "checks": {
+    "I2/E2": "pass",
+    "I1/E1": "pass",
+    "I6/E6": "pass",
+    "I3/E3": "pass",
+    "I4/E4": "pass",
+    "I5/E5": "pass"
+   },
+   "category": "C1",
+   "also": [
+    "C2",
+    "C4",
+    "C5"
+   ],
+   "summary": "DreamerV3: a single-configuration world-model agent (RSSM with robustness tricks such as symlog, free bits, return normalisation) that learns by imagining futures. Across 150+ tasks (Atari, ProcGen, DMLab, DMC, Crafter, BSuite, Minecraft) it beats specialised methods, is the first to collect diamonds in Minecraft from scratch without human data, and larger models give both higher scores and better data efficiency.",
+   "flagged": false,
+   "note": "Nature 2025, 19 pp. Foundational Dreamer reference.",
+   "secs": 0,
+   "ts": "2026-11-16T09:26:39.918Z"
+  },
+  {
+   "corpus_id": "S224",
+   "title": "Training AI to Simulate Reality Through Self-Constructed Representations",
+   "owner": "Nikhil",
+   "decision": "include",
+   "primary": "",
+   "codes": [],
+   "checks": {
+    "I2/E2": "pass",
+    "I1/E1": "pass",
+    "I6/E6": "pass",
+    "I3/E3": "pass",
+    "I4/E4": "pass",
+    "I5/E5": "pass"
+   },
+   "category": "C1",
+   "also": [
+    "C4"
+   ],
+   "summary": "VAE + GAN encoder-decoder with a GRU latent world model that predicts the next latent state from the current state and action, trained self-supervised. Reported on CARLA, DeepMind Control and a 2D maze: about 22% lower prediction MSE than a World Models baseline, SSIM 0.86 vs 0.79, 15% higher Inception Score and FID 24.1 vs 27.8.",
+   "flagged": true,
+   "note": "I2ITCON 2025 (IEEE conference), 7 pp. Flagged on credibility, not on criteria: results are one table pooled across CARLA, DMC and a maze with no per-environment breakdown, few implementation details, all authors 'independent researchers'. Passes I1-I6 as written; team may want to treat it with caution in the synthesis.",
+   "secs": 0,
+   "ts": "2026-11-16T09:26:39.918Z"
+  },
+  {
+   "corpus_id": "S006",
+   "title": "PLM-based World Models for Text-based Games",
+   "owner": "Nikhil",
+   "decision": "include",
+   "primary": "",
+   "codes": [],
+   "checks": {
+    "I2/E2": "pass",
+    "I1/E1": "pass",
+    "I6/E6": "pass",
+    "I3/E3": "pass",
+    "I4/E4": "pass",
+    "I5/E5": "pass"
+   },
+   "category": "C1",
+   "also": [
+    "C2",
+    "C3",
+    "C5"
+   ],
+   "summary": "Uses pre-trained language models (T5-style) as the whole world model for text-based games, reformulating generation as constrained decoding that splits actions into verb templates and objects, to predict both the next valid actions and the knowledge-graph change caused by an action. On JerichoWorld (2.0) it beats Worldformer on valid-action and graph-change prediction and better reflects commonsense than a plain PLM.",
+   "flagged": false,
+   "note": "EMNLP 2022 main conference long paper, 18 pp. Text-based games (Jericho).",
+   "secs": 0,
+   "ts": "2026-11-16T09:26:39.918Z"
+  },
+  {
+   "corpus_id": "S475",
+   "title": "AGI-Guided Reinforcement Learning for Intelligent Resource Control in Future Wireless Systems",
+   "owner": "Nikhil",
+   "decision": "exclude",
+   "primary": "E6",
+   "codes": [
+    "E6"
+   ],
+   "checks": {
+    "I2/E2": "pass",
+    "I1/E1": "pass",
+    "I6/E6": "fail"
+   },
+   "category": "",
+   "also": [],
+   "summary": "",
+   "flagged": false,
+   "note": "ICSSIT 2026, 7 pp. Fails at the domain check: the stated application is resource control in future wireless systems (networks, out of scope), and the paper evaluates nothing in a game or simulated environment. It is a conceptual 'modular AGI' architecture (DreamerV3 + DNC memory + neurosymbolic reasoning + meta-learning) with no experiments, tables or results, so it would also fail E5.",
+   "secs": 0,
+   "ts": "2026-11-16T09:26:39.918Z"
   }
  ],
  "open_items": []
