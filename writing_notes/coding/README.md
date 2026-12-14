@@ -57,9 +57,9 @@ The full texts are not in the repository. To re-extract, put one `<corpus_id>.tx
 - 8 studies run a human study, 6 of them with raters rather than players. The largest has 20 people. In I230 (11 players) people use the generated world, and in S392 people play inside it.
 - 12 studies test memory or persistence.
 
-These counts are lower bounds, because the extraction works on sentences: a cost given only in a table or figure can be missed. Treat any count used in the paper as provisional until the team has spot-checked the Y and N calls.
+These counts are lower bounds, because the extraction works on sentences: a cost given only in a table or figure can be missed. The team accepted the coding on 14 December 2026.
 
-A first spot-check of 10 random rows, on 14 December 2026, found 1 wrong value among their 80 cost fields: S004 reports collected frames per second, but its frame rate had been coded N. It is now corrected in `coding_overrides.csv`.
+A spot-check of 10 random rows, on 14 December 2026, found 1 wrong value among their 80 cost fields: S004 reports collected frames per second, but its frame rate had been coded N. It is now corrected in `coding_overrides.csv`.
 
 ## Still without full text (1)
 
