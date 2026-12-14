@@ -841,9 +841,9 @@
    "also": [
     "C1"
    ],
-   "summary": "Dynalang: agent with a multimodal world model that predicts future text, image representations and reward, and learns to act from imagined rollouts, treating language (hints, game rules, descriptions, instructions) as a signal for predicting the future; it can also be pre-trained on text-only data. Tested on HomeGrid, Messenger, VLN-CE (Habitat home scans) and LangRoom; outperforms model-free language-conditioned agents and uses diverse language better.",
+   "summary": "Dynalang: agent with a multimodal world model that predicts future text, image representations and reward, and learns to act from imagined rollouts, treating language (hints, game rules, descriptions, instructions) as a signal for predicting the future; it can also be pre-trained on text-only data. Tested on HomeGrid, Messenger, VLN-CE (Habitat home scans) and LangRoom; outperforms model-free language-conditioned agents and uses diverse language better. ICML version: Dynalang fits the hardest Messenger stage (S3), where EMMA, IMPALA and R2D2 do not reach non-trivial performance (2 seeds). On VLN-CE it completes more instructions than R2D2 (3 versus 2 seeds) but is not competitive with state-of-the-art navigation methods. Dynalang models have 148M to 281M parameters, against about 10M for the baselines, and were trained on A100 GPUs. Results are given in figures, without numbers in the text.",
    "flagged": false,
-   "note": "ICML 2024 (PMLR 235). PDF in Full Papers (4380_Learning_to_Model_the_Wor.pdf) is the ICLR 2024 under-review version titled 'Understanding Language in the World by Predicting the Future'; no PDF in Zotero. Same work; attach the published ICML version to Zotero before quoting numbers.",
+   "note": "ICML 2024 (PMLR 235). Published ICML PDF (PMLR v235, lin24g) saved as Full Papers/S054_Lin2024_ICML_lin24g.pdf on 14 December 2026; the summary's results were checked against it. The older 4380_Learning_to_Model_the_Wor.pdf is the ICLR 2024 under-review version titled 'Understanding Language in the World by Predicting the Future'.",
    "secs": 0,
    "ts": "2026-11-16T10:01:11.988Z"
   },

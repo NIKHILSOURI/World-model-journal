@@ -81,9 +81,9 @@
       },
       "category": "C2",
       "also": [],
-      "summary": "Each limb of a simulated MuJoCo cheetah or ant robot acts as a separate agent. A learned model of how the robot moves is used to judge how much each limb's action contributed to the shared reward.\n\nTarun to add the headline result from the paper.",
+      "summary": "Each limb of a simulated MuJoCo cheetah or ant robot acts as a separate agent. A learned model of how the robot moves is used to judge how much each limb's action contributed to the shared reward. On both robots, the credit-assignment variants that use the learned model (MB-Shapley, MB-Banzhaf) reach higher average reward and learn faster than multi-agent PPO, and MB-Shapley beats its model-free counterpart Q-Shapley. The results appear only as training curves over five seeds, with no numbers in the text.",
       "flagged": false,
-      "note": "Team ruling, 14 December 2026. Include: the only tests are simulated MuJoCo cheetah and ant locomotion, and simulated MuJoCo robots pass I6 under the existing ruling. Learned dynamics model used for multi-agent credit assignment (I3, I4 pass). Summary drafted from the screening note; result figure still to add.",
+      "note": "Team ruling, 14 December 2026. Include: the only tests are simulated MuJoCo cheetah and ant locomotion, and simulated MuJoCo robots pass I6 under the existing ruling. Learned dynamics model used for multi-agent credit assignment (I3, I4 pass). Summary drafted from the screening note; headline result added from Section 4.2 and Figure 3 of the paper on 14 December 2026.",
       "secs": 2794,
       "ts": "2026-12-14T12:00:00.000Z"
     },

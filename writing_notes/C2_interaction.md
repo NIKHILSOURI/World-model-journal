@@ -8,11 +8,11 @@ These notes are a first draft for the Interaction section and the interaction ta
 
 ### Who acts on the world
 
-In most included studies the actor is an RL agent, not a person. We count 20 of the 155 studies in which a human (or a human-style control signal such as a camera path) drives a generated world: \cite{swkim2020simulate,wmenapace2022playable,menapace2024promptable,bruce2024genie,alonso2024diffusion,valevski2025diffusion,feng2025matrix,li2025unbounded,jcheng2025animegamer,xiao2025worldmem,wu2025video,xu2026ucm,po2025long,chen2026recurrent,kli2026dynamic,savov2025exploration,kwon2026stable,pearce2025scaling,kazantzidis2026safe,anon2026generated}. This list is our reading of the screening notes; check it once before reporting the count. Only one study lets a person play inside an agent-facing world model to produce training data: in DROPJ a human plays Car Racing in the learned "dream world" and gives preferences and safety justifications \cite{kazantzidis2026safe}.
+In most included studies the actor is an RL agent, not a person. We count 20 of the 155 studies in which a human (or a human-style control signal such as a camera path) drives a generated world: \cite{swkim2020simulate,wmenapace2022playable,menapace2024promptable,bruce2024genie,alonso2024diffusion,valevski2025diffusion,feng2025matrix,li2025unbounded,jcheng2025animegamer,xiao2025worldmem,wu2025video,xu2026ucm,po2025long,chen2026recurrent,kli2026dynamic,savov2025exploration,kwon2026stable,pearce2025scaling,kazantzidis2026safe,xie2026generated}. This list is our reading of the screening notes; check it once before reporting the count. Only one study lets a person play inside an agent-facing world model to produce training data: in DROPJ a human plays Car Racing in the learned "dream world" and gives preferences and safety justifications \cite{kazantzidis2026safe}.
 
 ### Input and action types
 
-The action spaces fall into six groups. Discrete game actions dominate (Atari, Procgen, Crafter, Sokoban, ViZDoom). Continuous control signals come from DeepMind Control, MuJoCo and driving simulators \cite{jwu2023uncertainty,li2025regularizing}. Camera poses or trajectories drive the walkthrough generators \cite{xiao2025worldmem,wu2025video,xu2026ucm,feng2025matrix}. Text drives life simulations, game prompts and language-conditioned agents \cite{li2025unbounded,jcheng2025animegamer,menapace2024promptable,lin2024model}. Head and hand tracking drive a VR generator \cite{anon2026generated}. Joint actions of several agents drive the StarCraft and particle-world models. A seventh case has no action labels at all: latent actions are inferred from video, as in Genie's eight discrete latent actions, LAPO and VeoRL \cite{bruce2024genie,schmidt2024act,pan2025video}.
+The action spaces fall into six groups. Discrete game actions dominate (Atari, Procgen, Crafter, Sokoban, ViZDoom). Continuous control signals come from DeepMind Control, MuJoCo and driving simulators \cite{jwu2023uncertainty,li2025regularizing}. Camera poses or trajectories drive the walkthrough generators \cite{xiao2025worldmem,wu2025video,xu2026ucm,feng2025matrix}. Text drives life simulations, game prompts and language-conditioned agents \cite{li2025unbounded,jcheng2025animegamer,menapace2024promptable,lin2024model}. Head and hand tracking drive a VR generator \cite{xie2026generated}. Joint actions of several agents drive the StarCraft and particle-world models. A seventh case has no action labels at all: latent actions are inferred from video, as in Genie's eight discrete latent actions, LAPO and VeoRL \cite{bruce2024genie,schmidt2024act,pan2025video}.
 
 ### How actions condition the model and how the model is used
 
@@ -38,7 +38,7 @@ Several studies add a cost or safety model to the dynamics. ACTSAFE explored Saf
 
 ### Responsiveness and controllability for players
 
-Player-facing studies report latency and control accuracy, which agent-facing studies rarely do. Generated Reality ran at 11 FPS with 1.4 s latency and raised VR task accuracy from 3.0% to 71.2% in an 11-person study \cite{anon2026generated}. The Matrix reached 16 FPS on eight A100 GPUs \cite{feng2025matrix}. AnimeGamer scored 9.95 for instruction following against 7.37 for the best comparison, at 24 s per turn \cite{jcheng2025animegamer}. Promptable Game Models answered text commands such as "make the opponent miss" \cite{menapace2024promptable}. Playable Environments matched actions to motion with 95.7% accuracy against 73.5% for CADDY \cite{wmenapace2022playable}.
+Player-facing studies report latency and control accuracy, which agent-facing studies rarely do. Generated Reality ran at 11 FPS with 1.4 s latency and raised VR task accuracy from 3.0% to 71.2% in an 11-person study \cite{xie2026generated}. The Matrix reached 16 FPS on eight A100 GPUs \cite{feng2025matrix}. AnimeGamer scored 9.95 for instruction following against 7.37 for the best comparison, at 24 s per turn \cite{jcheng2025animegamer}. Promptable Game Models answered text commands such as "make the opponent miss" \cite{menapace2024promptable}. Playable Environments matched actions to motion with 95.7% accuracy against 73.5% for CADDY \cite{wmenapace2022playable}.
 
 ### Is the model the engine or a helper?
 
@@ -111,12 +111,12 @@ Model family, prediction space and domain are hand-assigned in `study_tags.csv`;
 | `wang2025decentralized` | 2025 | Recurrent latent (RSSM, Dreamer family) | Latent state | SMAC | C1, C3, C4, C5 |
 | `xu2025enhanced` | 2025 | Other latent dynamics | Latent state | SMAC, Predator-Prey | C1, C3, C4, C5 |
 | `yang2025resim` | 2025 | Diffusion | Pixels or video | CARLA, NAVSIM | C1, C5 |
-| `anon2026generated` | 2026 | Diffusion | Pixels or video | VR with hand and head tracking | C1, C4, C5 |
 | `he2026pre` | 2026 | Diffusion | Pixels or video | CoinRun, Ninja, Breakout, Battle Zone | C1 |
 | `kazantzidis2026safe` | 2026 | CNN, VAE or GAN predictor | Latent state | Car Racing | C4, C5 |
 | `liu2026perceiving` | 2026 | Feed-forward or ensemble dynamics | Latent state | CARLA, DMC, Atari, Memory Maze | C1 |
 | `lmo2026dual` | 2026 | Recurrent latent (RSSM, Dreamer family) | Structured state (vector, grid, graph, text) | Sokoban | C1, C3, C4, C5 |
 | `wang2026multi` | 2026 | CNN, VAE or GAN predictor | Latent state | SMAC, SMACv2, MAMuJoCo, LBF | C1 |
+| `xie2026generated` | 2026 | Diffusion | Pixels or video | VR with hand and head tracking | C1, C4, C5 |
 | `xliu2026llm` | 2026 | Language model as world model | Structured state (vector, grid, graph, text) | MiniGrid | none |
 | `zhao2026ma2mb` | 2026 | Other latent dynamics | Latent state | MPE, predator-prey, pursuit-evasion grid | C1, C3, C5 |
 
@@ -236,9 +236,9 @@ Summary and screening note as recorded at full-text screening. Numbers come from
 
 `han2022multiagent` · Han et al. (2022) · Proceedings of the International Joint Conference on Autonomous Agents and Multiagent Systems, AAMAS · corpus S489 · screened by Tarun
 
-**Summary.** Each limb of a simulated MuJoCo cheetah or ant robot acts as a separate agent. A learned model of how the robot moves is used to judge how much each limb's action contributed to the shared reward. Tarun to add the headline result from the paper.
+**Summary.** Each limb of a simulated MuJoCo cheetah or ant robot acts as a separate agent. A learned model of how the robot moves is used to judge how much each limb's action contributed to the shared reward. On both robots, the credit-assignment variants that use the learned model (MB-Shapley, MB-Banzhaf) reach higher average reward and learn faster than multi-agent PPO, and MB-Shapley beats its model-free counterpart Q-Shapley. The results appear only as training curves over five seeds, with no numbers in the text.
 
-**Screening note.** Team ruling, 14 December 2026. Include: the only tests are simulated MuJoCo cheetah and ant locomotion, and simulated MuJoCo robots pass I6 under the existing ruling. Learned dynamics model used for multi-agent credit assignment (I3, I4 pass). Summary drafted from the screening note; result figure still to add.
+**Screening note.** Team ruling, 14 December 2026. Include: the only tests are simulated MuJoCo cheetah and ant locomotion, and simulated MuJoCo robots pass I6 under the existing ruling. Learned dynamics model used for multi-agent credit assignment (I3, I4 pass). Summary drafted from the screening note; headline result added from Section 4.2 and Figure 3 of the paper on 14 December 2026.
 
 ### MaxEnt Dreamer: Maximum Entropy Reinforcement Learning with World Model
 
@@ -340,9 +340,9 @@ Summary and screening note as recorded at full-text screening. Numbers come from
 
 `lin2024model` · Lin et al. (2024) · Proceedings of Machine Learning Research · corpus S054 · screened by Nikhil · also useful for C1
 
-**Summary.** Dynalang: agent with a multimodal world model that predicts future text, image representations and reward, and learns to act from imagined rollouts, treating language (hints, game rules, descriptions, instructions) as a signal for predicting the future; it can also be pre-trained on text-only data. Tested on HomeGrid, Messenger, VLN-CE (Habitat home scans) and LangRoom; outperforms model-free language-conditioned agents and uses diverse language better.
+**Summary.** Dynalang: agent with a multimodal world model that predicts future text, image representations and reward, and learns to act from imagined rollouts, treating language (hints, game rules, descriptions, instructions) as a signal for predicting the future; it can also be pre-trained on text-only data. Tested on HomeGrid, Messenger, VLN-CE (Habitat home scans) and LangRoom; outperforms model-free language-conditioned agents and uses diverse language better. ICML version: Dynalang fits the hardest Messenger stage (S3), where EMMA, IMPALA and R2D2 do not reach non-trivial performance (2 seeds). On VLN-CE it completes more instructions than R2D2 (3 versus 2 seeds) but is not competitive with state-of-the-art navigation methods. Dynalang models have 148M to 281M parameters, against about 10M for the baselines, and were trained on A100 GPUs. Results are given in figures, without numbers in the text.
 
-**Screening note.** ICML 2024 (PMLR 235). PDF in Full Papers (4380_Learning_to_Model_the_Wor.pdf) is the ICLR 2024 under-review version titled 'Understanding Language in the World by Predicting the Future'; no PDF in Zotero. Same work; attach the published ICML version to Zotero before quoting numbers.
+**Screening note.** ICML 2024 (PMLR 235). Published ICML PDF (PMLR v235, lin24g) saved as Full Papers/S054_Lin2024_ICML_lin24g.pdf on 14 December 2026; the summary's results were checked against it. The older 4380_Learning_to_Model_the_Wor.pdf is the ICLR 2024 under-review version titled 'Understanding Language in the World by Predicting the Future'.
 
 ### Grounded Answers for Multi-agent Decision-making Problem through Generative World Model
 
@@ -528,14 +528,6 @@ Summary and screening note as recorded at full-text screening. Numbers come from
 
 **Screening note.** ReSim learns from real and simulated driving, renders video conditioned on a candidate ego trajectory, and can feed the generated frames back to a driving policy. Video2Reward scores those rollouts. CARLA supplies an independent simulator test. Figure 7 compares reward rankings for expert and sampled routes. On CARLA, ReSim scored 60.0% versus 50.4% for Vista. The corresponding NAVSIM values were 66.0% and 48.4%. The separate NAVSIM planning test scored 86.6 PDMS (Table 4).
 
-### Generated Reality: Human-centric World Simulation using Interactive Video Generation with Hand and Camera Control
-
-`anon2026generated` · [authors missing] (2026) · 2026 IEEE/CVF Conference on Computer Vision and Pattern Recognition- FINDINGS Track (CVPRF) · corpus I230 · screened by Sameen · also useful for C1, C4, C5
-
-**Summary.** Generated Reality uses a video model to update a virtual scene in response to head and hand movements. In an 11-person VR study, participants complete tasks with 71.2% accuracy versus 3.0% for the baseline. The system generates 11 frames per second with 1.4 seconds of latency.
-
-**Screening note.** Full collected 11-page CVPR Findings 2026 paper; its separately referenced user-study Appendix is not included. All six eligibility checks pass: real recorded training data supports an implemented interactive VR generator. Main category C2; additional C1/C4/C5; no dedicated persistence contribution. Distinguish 14B offline conditioning ablations from the causal 5B system (5B teacher→5B student), 12-frame chunks, and remote H100 inference from Quest 3 tracking/display. Reported 11 FPS coexists with 1.4-second latency; visual drift appears after a few seconds. Three user tasks yield accuracy 71.2% vs 3.0% and perceived control 4.21 vs 1.74/7. The study has 11 participants, eight-second tasks and four randomized trials per task/person (two per condition); the baseline retains head-pose conditioning. Flag only the unreported statistical-test details and operational success-assessment procedure; do not assert verified statistical significance. Hybrid hand control is best on pose metrics, with modest gains over skeleton-only; joint control balances modalities rather than beating every specialist. Use aligned 3D pose metrics separately from 2D pixel error. Low latency, durable stereo worlds and skill transfer are not demonstrated. Current explicit team flag: No; retain the reporting caveat in Notes and qualify or omit affected numerical claims.
-
 ### Pre-Trained Video Generative Models as World Simulators
 
 `he2026pre` · He et al. (2026) · Proceedings of the AAAI Conference on Artificial Intelligence · corpus S082 · screened by Tarun · also useful for C1
@@ -575,6 +567,14 @@ Summary and screening note as recorded at full-text screening. Numbers come from
 **Summary.** MMSA: multi-agent model-based RL in which a VAE world model is augmented with state-action learned embeddings (SALE), used both for imagined rollouts and for the QMIX-style joint value network. Tested on SMAC/SMACv2, Multi-Agent MuJoCo and Level-Based Foraging; consistently beats model-free MARL and model-based MAMBA, MAG and MABL.
 
 **Screening note.** AAMAS 2026 full paper, 10 pp (not an extended abstract).
+
+### Generated Reality: Human-centric World Simulation using Interactive Video Generation with Hand and Camera Control
+
+`xie2026generated` · Xie et al. (2026) · 2026 IEEE/CVF Conference on Computer Vision and Pattern Recognition- FINDINGS Track (CVPRF) · corpus I230 · screened by Sameen · also useful for C1, C4, C5
+
+**Summary.** Generated Reality uses a video model to update a virtual scene in response to head and hand movements. In an 11-person VR study, participants complete tasks with 71.2% accuracy versus 3.0% for the baseline. The system generates 11 frames per second with 1.4 seconds of latency.
+
+**Screening note.** Full collected 11-page CVPR Findings 2026 paper; its separately referenced user-study Appendix is not included. All six eligibility checks pass: real recorded training data supports an implemented interactive VR generator. Main category C2; additional C1/C4/C5; no dedicated persistence contribution. Distinguish 14B offline conditioning ablations from the causal 5B system (5B teacher→5B student), 12-frame chunks, and remote H100 inference from Quest 3 tracking/display. Reported 11 FPS coexists with 1.4-second latency; visual drift appears after a few seconds. Three user tasks yield accuracy 71.2% vs 3.0% and perceived control 4.21 vs 1.74/7. The study has 11 participants, eight-second tasks and four randomized trials per task/person (two per condition); the baseline retains head-pose conditioning. Flag only the unreported statistical-test details and operational success-assessment procedure; do not assert verified statistical significance. Hybrid hand control is best on pose metrics, with modest gains over skeleton-only; joint control balances modalities rather than beating every specialist. Use aligned 3D pose metrics separately from 2D pixel error. Low latency, durable stereo worlds and skill transfer are not demonstrated. Current explicit team flag: No; retain the reporting caveat in Notes and qualify or omit affected numerical claims.
 
 ### An LLM-enabled Framework Integrating Strategic Planning with Deep Reinforcement Learning
 

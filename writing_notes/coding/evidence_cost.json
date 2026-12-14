@@ -23,6 +23,16 @@
 "In this regard, the comparable results shown in this section demonstrated the superiority of our algorithm, since it provides a considerable improvement in training speed compared to Vanilla-SAC without compromising the ultimate performance."
 ]
 },
+"I011": {
+"T": [],
+"H": [],
+"P": [],
+"F": [],
+"M": [],
+"C": [],
+"E": [],
+"X": []
+},
 "I017": {
 "T": [],
 "H": [],
@@ -44,6 +54,16 @@
 "X": []
 },
 "I036": {
+"T": [],
+"H": [],
+"P": [],
+"F": [],
+"M": [],
+"C": [],
+"E": [],
+"X": []
+},
+"I083": {
 "T": [],
 "H": [],
 "P": [],
@@ -233,6 +253,16 @@
 "E": [],
 "X": []
 },
+"S023": {
+"T": [],
+"H": [],
+"P": [],
+"F": [],
+"M": [],
+"C": [],
+"E": [],
+"X": []
+},
 "S027": {
 "T": [],
 "H": [
@@ -327,12 +357,24 @@
 "By default, we do not employ planning or synthetic data during pretraining due to the significant increase in training time (approximately 10× slower, extending training to months)."
 ]
 },
+"S052": {
+"T": [
+"In total, the experiments take ∼5 days of wall-clock time to train on consumer-level hardware.  54 P.-A."
+],
+"H": [],
+"P": [],
+"F": [],
+"M": [],
+"C": [],
+"E": [],
+"X": []
+},
 "S054": {
 "T": [],
 "H": [],
 "P": [
-"In Messenger and VLN- CE, where agents must generalize to synonyms and linguistic variations, we embed each sentence with T5-small (60M parameters) and use the last hidden layer representation for each token.",
-"Both baseline models are ∼10M parameters, and we did not find that these models benefit from scaling parameter count. 6  Under review as a conference paper at ICLR 2024 0 250K 500K Env Steps 0.5 0.0 0.5 1.0 Score Alternative Architectures Dynalang Sentence Emb"
+"In Messenger and VLN-CE, where agents must generalize to synonyms and linguistic variations, we embed each sentence with T5-small (60M parameters) and use the last hidden layer representation for each token.",
+"Both baseline models are ∼10M parameters, and we did not find that these models benefit from scaling parameter count. 4.1 Aligning Language, Vision, and Action in a World Model First, we isolate the effect of our design choices for the multimodal architecture "
 ],
 "F": [],
 "M": [],
@@ -385,6 +427,30 @@
 "Compared to the baseline, training time increased by only 4–6%, confirming that memory address reading is an efficient strategy for incorporating semantic information without significantly extending training duration.",
 "For example, adding the pellet channel—the one with the highest performance gain—only extended total training time by approximately two hours compared to the baseline, which is well within the bounds of a multi-day experiment."
 ]
+},
+"S066": {
+"T": [
+"Despite its 302M-parameter backbone, training across all 26 games takes approximately 28 hours on eight GPUs, corresponding to 8.6 GPU-hours per game."
+],
+"H": [
+"All Atari and Pushblock experiments are conducted using eight NVIDIA RTX 6000 Ada GPUs.",
+"Reported training times are descriptive rather than hardware-normalized; the baseline times are for one game and for one GPU, whereas the MAE time covers all 26 games with eight GPUs. each additional 1k interactions, and retaining a streamlined architecture co"
+],
+"P": [
+"Specifically, as we scale the transformer from 6M to 300M parameters, its predictive loss progressively decreases and ultimately converges at the largest scale, empirically motivating our choice of the 300M-parameter model.",
+"The resulting transformer backbone contains approximately 302 million parameters.",
+"Each specialized model contains approximately 12.6M parameters, giving 328M parameters across the 26-model suite, which is comparable to the 302M parameters of the shared model.",
+"At matched per-model capacity, the 12.6M shared model yields a validation pixel MSE of 391.66 ± 2.98, whereas the 26 specialized models, each containing 12.6M parameters, achieve 278.92 ± 1.26.",
+"The suite of 26 specialized models contains approximately 328M parameters in total, which is comparable to the 302M parameters of the full shared model.",
+"Scaling the transformer from 6M to 302M parameters progressively improves predictive performance, with the largest configurations reaching a saturated regime."
+],
+"F": [],
+"M": [],
+"C": [
+"Despite its 302M-parameter backbone, training across all 26 games takes approximately 28 hours on eight GPUs, corresponding to 8.6 GPU-hours per game."
+],
+"E": [],
+"X": []
 },
 "S071": {
 "T": [],
@@ -452,6 +518,19 @@
 "Compared with the single-branch architecture, the overall perstep FLOPs increase by merely 17%, wherein the ﬁltering operations account for a negligible ∼12.59 M.",
 "Compared with DreamerV3, MF-TWM demonstrates a distinct proﬁle, utilizing only ∼13% of the baseline parameters and ∼38% of the per-step FLOPs."
 ]
+},
+"S095": {
+"T": [],
+"H": [
+"Map n agents H EPOCHS KCPC Budget Map-specific overrides 3m 3 15 4 8 50k — 8m 8 8 10 8 50k — MMM 10 8 10 8 50k WM/AC batch →20 (≥9 agents) 2m_vs_1z 2 15 4 8 50k entropy 0.01, distributional reward loss (ce_for_r) 2s3z 5 5 30 5 50k raised-entropy variant: entro",
+"WM update (ms) Peak GPU mem (GB) Map n MARIE MACT ∆ MARIE MACT ∆ 3m 3 333 583 +75% 7.53 8.14 +8.1% MMM 10 469 593 +26% 7.41 8.07 +8.9% 17  Published in Transactions on Machine Learning Research (09/2026) consumes \u0002 h i t ; e i t ; a i t:t+k−1 \u0003 (for k=0 the ac"
+],
+"P": [],
+"F": [],
+"M": [],
+"C": [],
+"E": [],
+"X": []
 },
 "S105": {
 "T": [
@@ -595,6 +674,16 @@
 "E": [],
 "X": []
 },
+"S133": {
+"T": [],
+"H": [],
+"P": [],
+"F": [],
+"M": [],
+"C": [],
+"E": [],
+"X": []
+},
 "S135": {
 "T": [],
 "H": [
@@ -614,6 +703,16 @@
 "F": [
 "This is equivalent to 409, 600 frames from the Atari game (114 minutes at 60 FPS)."
 ],
+"M": [],
+"C": [],
+"E": [],
+"X": []
+},
+"S145": {
+"T": [],
+"H": [],
+"P": [],
+"F": [],
 "M": [],
 "C": [],
 "E": [],
@@ -716,6 +815,18 @@
 "Compared with the full parameter fine-tuning and the LoRA, this method only requires the pre-trained embedding to encode the data in the query dataset and the memory once, and the number of trainable parameters is even significantly less than LoRA."
 ]
 },
+"S162": {
+"T": [],
+"H": [
+"We use Linux machines with the Intel(R) Xeon(R) W-2133 CPU and the NVIDIA GeForce RTX 3090 GPU."
+],
+"P": [],
+"F": [],
+"M": [],
+"C": [],
+"E": [],
+"X": []
+},
 "S166": {
 "T": [],
 "H": [
@@ -778,6 +889,18 @@
 "For this reason, we have thoroughly evaluated  our model through the lens of sustainability, that is, how much power draw our model takes to train.",
 "Unfortunately, we  could not ﬁnd any model that reports CO2 emissions, but we hope that our work serves as a good baseline for future work in safe  model-based RL."
 ],
+"X": []
+},
+"S179": {
+"T": [],
+"H": [
+"The table below compares runtime and resource usage between distributed and centralized setups, demonstrating improved deployability. *Test environment: 3s_vs_3z scenario, Ubuntu 20.04, Intel i5 13600K CPU, RTX 2080ti GPU."
+],
+"P": [],
+"F": [],
+"M": [],
+"C": [],
+"E": [],
 "X": []
 },
 "S182": {
@@ -881,6 +1004,18 @@
 "In Table 2 we have shown that our method 15  Published as a conference paper at ICLR 2023 Table 3: Approximate runtime (i.e., training and evaluation time for a single run) of our method compared with previous methods that also evaluate on the Atari 100k bench"
 ]
 },
+"S213": {
+"T": [],
+"H": [
+"All the experiments were run on a single RTX Titan and reported as an average of five random seeds."
+],
+"P": [],
+"F": [],
+"M": [],
+"C": [],
+"E": [],
+"X": []
+},
 "S215": {
 "T": [],
 "H": [
@@ -929,6 +1064,20 @@
 "M": [
 "Hardware and Software  All the experiments are performed on the workstation with  an NVISA RTX 3090 GPU, 64GB of RAM, and an Intel Core  i9 CPU."
 ],
+"C": [],
+"E": [],
+"X": []
+},
+"S225": {
+"T": [],
+"H": [
+"Computational Efficiency To compare the computational efficiency (in terms of CPU run-time) of AMPL, the training speed of all algorithms are provided in Table V.",
+"All algorithms are implemented on an Intel Core i9-12900H CPU paired with an Nvidia RTX 3080 GPU.",
+"The results show that, with a similar computational budget and CPU run-time, AMPL surpasses the final performance of the other algorithms."
+],
+"P": [],
+"F": [],
+"M": [],
 "C": [],
 "E": [],
 "X": []
@@ -1032,6 +1181,26 @@
 "X": [
 "Hieros takes roughly 14 hours ≈0.6 days and is thus significantly faster than IRIS while being on par with DreamerV3 and TWM."
 ]
+},
+"S245": {
+"T": [],
+"H": [],
+"P": [],
+"F": [],
+"M": [],
+"C": [],
+"E": [],
+"X": []
+},
+"S252": {
+"T": [],
+"H": [],
+"P": [],
+"F": [],
+"M": [],
+"C": [],
+"E": [],
+"X": []
 },
 "S254": {
 "T": [],
@@ -1253,6 +1422,16 @@
 "Coefficients can then be estimated straightforwardly through a line of best fit on a plot of FLOPs vs parameters or data for these efficient models.",
 "For a compute budget of 1018 and 1019 FLOPs we find that model sizes of 2M and 11M are compute-optimal for BC- Token-540 compared to 27M and 110M for WM-Token-540."
 ]
+},
+"S311": {
+"T": [],
+"H": [],
+"P": [],
+"F": [],
+"M": [],
+"C": [],
+"E": [],
+"X": []
 },
 "S319": {
 "T": [],
@@ -1512,10 +1691,32 @@
 "This is further reflected by the fact that DIAMOND has significantly fewer parameters and takes less time to train than IRIS, as provided in Appendix H. 6 Scaling the diffusion world model to Counter-Strike: Global Offensive4 To investigate the ability of DIAM"
 ]
 },
+"S360": {
+"T": [],
+"H": [],
+"P": [
+"As  shown in Table 3, the number of parameters for RMPC are 1.5M only,  and the Dreamer-v2 are 20M, DrQ-v2 are 11.4M."
+],
+"F": [],
+"M": [],
+"C": [],
+"E": [],
+"X": []
+},
 "S363": {
 "T": [
 "Pn(π′) + D(π, π′) ≤d} , (3) where D(π, π′) = Eτ π′ \"T −1 X t=0 min {Lc ∥π′(st) −π(st)∥, 2Cmax} + TCmax min \u001aLf ∥π′(st) −π(st)∥ σ , 1 \u001b# Interpretation of Definition 4.7 We maintain a pessimistic estimate, Pn of the constraint value function Jc w.r.t. our model"
 ],
+"H": [],
+"P": [],
+"F": [],
+"M": [],
+"C": [],
+"E": [],
+"X": []
+},
+"S366": {
+"T": [],
 "H": [],
 "P": [],
 "F": [],
@@ -1603,6 +1804,23 @@
 "While DreamerV3 (Hafner et al., 2023) achieves strong performance across diverse tasks with fixed hyperparameters, our experiment results in Table 1 demonstrate that it underperforms in offline RL settings without hyperparameter tuning compared to DreamerV2."
 ]
 },
+"S389": {
+"T": [
+"In addition, our MFRL agent only takes 15 minutes to train for 1M environment steps on one A100 GPU. 3.3.",
+"However, due to substantial training times (∼2 days), we do not include this agent in our ablation studies (Section 4.3) and comparative studies (Section 4.4)."
+],
+"H": [
+"In addition, our MFRL agent only takes 15 minutes to train for 1M environment steps on one A100 GPU. 3.3.",
+"However, while REMs employ a retentive network (Sun et al., 2023), BTF offers broader applicability across any transformer architecture. 7  Improving Transformer World Models for Data-Efficient RL Table 1 | Results on Craftax-classic after 1M environment inter",
+"Each experiment is run on 8 H100 GPUs."
+],
+"P": [],
+"F": [],
+"M": [],
+"C": [],
+"E": [],
+"X": []
+},
 "S390": {
 "T": [
 "It takes experienced human players about  20 minutes to obtain diamonds21.",
@@ -1623,6 +1841,20 @@
 ],
 "F": [],
 "M": [],
+"C": [],
+"E": [],
+"X": []
+},
+"S391": {
+"T": [],
+"H": [
+"Each model is trained with two GPUs (GTX 1080 Ti), one CPU (Xeon E5-1650 v3), and 18 GB of memory for 45 h to reach around 1300 iterations."
+],
+"P": [],
+"F": [],
+"M": [
+"Each model is trained with two GPUs (GTX 1080 Ti), one CPU (Xeon E5-1650 v3), and 18 GB of memory for 45 h to reach around 1300 iterations."
+],
 "C": [],
 "E": [],
 "X": []
@@ -1684,6 +1916,16 @@
 "E": [],
 "X": []
 },
+"S405": {
+"T": [],
+"H": [],
+"P": [],
+"F": [],
+"M": [],
+"C": [],
+"E": [],
+"X": []
+},
 "S412": {
 "T": [
 "In order to guarantee a fair comparison, we chose hyperparameters that allow each algorithm to finish training for each game in under 10 hours.",
@@ -1710,6 +1952,36 @@
 "C": [],
 "E": [],
 "X": []
+},
+"S421": {
+"T": [],
+"H": [
+"The time for calculating each action on the 250 boards was measured using a desktop computer with an Intel i7 8700K CPU and a Nvidia RTX3090 GPU."
+],
+"P": [],
+"F": [
+"While S1 takes 0.002 seconds per step, S2 requires on average 0.34 seconds.",
+"For solved boards DPDreamercl is almost twice as fast on average with 0.05 seconds per step, compared to 0.10 for S2, with even greater improvement on the median.",
+"With an average time per step of 0.243 seconds, DPDreamerroll requires less computation time than both S2 and DPDreamercl."
+],
+"M": [],
+"C": [],
+"E": [],
+"X": []
+},
+"S425": {
+"T": [],
+"H": [],
+"P": [
+"Despite implementing a more parsimonious parameter structure (singlelayer neural network with 128 units compared to LSTM networks with > 500K parameters) compared with sequence-learning architectures such as Meta-RL (Wang et al., 2016), which employ LSTM mecha"
+],
+"F": [],
+"M": [],
+"C": [],
+"E": [],
+"X": [
+"Despite implementing a more parsimonious parameter structure (singlelayer neural network with 128 units compared to LSTM networks with > 500K parameters) compared with sequence-learning architectures such as Meta-RL (Wang et al., 2016), which employ LSTM mecha"
+]
 },
 "S431": {
 "T": [],
@@ -1780,7 +2052,43 @@
 "While the VDD method generally shows higher surprise values than DreamerV3, the increase is minor in shifted environments, suggesting that VDD exhibits greater robustness to changes in vehicle dynamics parameters. 6) Visualizations: Visualizations of the propo"
 ]
 },
+"S449": {
+"T": [],
+"H": [
+"We adopt LoRA with rank 8 and fine-tune the model for 2 epochs using a learning rate of 5 × 10−5 on NVIDIA GeForce RTX 3090 GPUs."
+],
+"P": [],
+"F": [],
+"M": [],
+"C": [],
+"E": [],
+"X": [
+"Compared with StarWM, NovaWM achieves clear improvements on enemy hitpoint MAE and Enemy AWD, suggesting that Historical Memory provides useful priors for enemy-state prediction under fog of war."
+]
+},
 "S453": {
+"T": [],
+"H": [],
+"P": [],
+"F": [],
+"M": [],
+"C": [],
+"E": [],
+"X": []
+},
+"S454": {
+"T": [],
+"H": [
+"We train the model on 8*8 A800 GPUs."
+],
+"P": [],
+"F": [],
+"M": [],
+"C": [],
+"E": [],
+"X": []
+},
+"S455": {
 "T": [],
 "H": [],
 "P": [],
@@ -1911,6 +2219,18 @@
 "S479": {
 "T": [],
 "H": [],
+"P": [],
+"F": [],
+"M": [],
+"C": [],
+"E": [],
+"X": []
+},
+"S488": {
+"T": [],
+"H": [
+"Hyperparameters Our algorithm is based on synchronous n-step DQN 1, the synchronous variant of asynchronous n-step DQN (Mnih et al. 2016) which has equal performance but makes effective use of GPUs. tmax in nstep DQN is set to 5 and the number of threads is se"
+],
 "P": [],
 "F": [],
 "M": [],

@@ -1,24 +1,23 @@
 ﻿cite_key,corpus_id,year,audience,model_use,timing,full_text,cost_train_time,cost_hardware,cost_params,cost_speed,cost_memory,cost_compute,cost_energy,cost_compared,costs_reported,benefit_metrics,primary_benefit,baseline_types,persistence_test,longest_horizon,human_study,human_n,human_role,check
 abbood2025durable,S106,2025,agent,IMG,training,open copy,N,Y,N,N,N,N,N,N,1,agent score;prediction accuracy,agent score,model-free RL;world model,N,,N,,,automatic
-adockhorn2020forward,I083,2020,agent,SRCH,decision,none,,,,,,,,,,,agent score,,,,,,,no full text
+adockhorn2020forward,I083,2020,agent,SRCH,decision,published PDF,N,N,N,N,N,N,N,N,0,agent score;prediction accuracy,agent score,model-free RL,N,,N,,,automatic
 ahmed2025synthesizing,S185,2025,agent,SRCH,decision,open copy,N,N,N,N,N,N,N,N,0,agent score;prediction accuracy,agent score,language model,N,,N,,,automatic
 alonso2024diffusion,S359,2024,both,IMG;PLAY,training;play,open copy,Y,Y,Y,Y,N,N,N,Y,4,agent score;prediction accuracy,prediction accuracy,model-free RL;world model;human reference,N,"1,000-step drift test (Atari); 4-frame history",N,,,manual and automatic
 alyahya2026arrow,S105,2026,agent,IMG,training,published PDF,Y,Y,N,N,N,N,N,Y,2,frame quality,agent score,model-free RL;world model,N,,N,,,manual and automatic
 ammanabrolu2021knowledge,S433,2021,agent,PRED,decision,published PDF,N,Y,Y,N,N,N,N,N,2,prediction accuracy,prediction accuracy,language model,N,,N,,,manual and automatic
 andersen2019model,S216,2019,agent,IMG,training,published PDF,Y,N,N,N,N,N,N,N,1,agent score,agent score,model-free RL,N,,N,,,manual and automatic
-andersen2020safe,S245,2020,agent,IMG,training,none,,,,,,,,,,,agent score,,,,,,,no full text
+andersen2020safe,S245,2020,agent,IMG,training,published PDF,N,N,N,N,N,N,N,N,0,agent score;prediction accuracy,agent score,model-free RL,N,,N,,,automatic
 andersen2021increasing,S467,2021,agent,IMG,training,published PDF,N,N,N,N,N,N,N,N,0,controllability,agent score,model-free RL,N,,N,,,automatic
-andersen2021oracle,S052,2021,agent,IMG,training,none,,,,,,,,,,,agent score,,,,,,,no full text
+andersen2021oracle,S052,2021,agent,IMG,training,published PDF,Y,N,N,N,N,N,N,N,1,agent score,agent score,model-free RL;world model,N,,N,,,manual and automatic
 andersen2024safe,S176,2024,agent,IMG,training,published PDF,Y,Y,N,N,N,N,Y,N,3,agent score;prediction accuracy,agent score,model-free RL;human reference,N,,N,,,automatic
-anon2026generated,I230,2026,player,PLAY,play,open copy,N,Y,N,Y,N,N,N,N,2,frame quality;controllability;human judgement,frame quality,video generator,N,visual drift after a few seconds; 12-frame chunks,Y,11,players,manual and automatic
-antonoglou2022planning,S366,2022,agent,SRCH,decision,none,,,,,,,,,,,agent score,,,,,,,no full text
+antonoglou2022planning,S366,2022,agent,SRCH,decision,published PDF,N,N,N,N,N,N,N,N,0,,agent score,world model;human reference,N,,N,,,automatic
 aovalle2020bootstrapped,I017,2020,agent,SRCH,decision,open copy,N,N,N,N,N,N,N,N,0,,agent score,model-free RL,N,,N,,,automatic
 as2025actsafe,S363,2025,agent,SRCH;EXPL,decision;training,open copy,N,N,N,N,N,N,N,N,0,frame quality,agent score,,N,,N,,,manual and automatic
 bamford2020neural,S394,2020,agent,PRED,decision,open copy,N,Y,N,N,N,N,N,N,1,prediction accuracy,prediction accuracy,human reference,N,,N,,,automatic
 barde2024model,S273,2024,agent,IMG,training,open copy,N,N,N,N,N,N,N,N,0,,agent score,model-free RL,N,,N,,,automatic
 blakowski2025neuromorphic,S341,2025,agent,IMG,training,open copy,Y,Y,N,Y,N,N,N,N,3,agent score;prediction accuracy,agent score,,N,,N,,,manual and automatic
 bruce2024genie,S346,2024,player,PLAY,play,published PDF,N,Y,Y,Y,N,Y,N,Y,4,frame quality;controllability;human judgement,frame quality,world model,N,16-s training clips at 10 FPS,N,,,manual and automatic
-burchi2025accurate,S004,2025,agent,IMG,training,published PDF,N,Y,N,N,N,N,N,Y,1,agent score;prediction accuracy,agent score,world model;human reference,N,,N,,,automatic
+burchi2025accurate,S004,2025,agent,IMG,training,published PDF,N,Y,N,Y,N,N,N,Y,2,agent score;prediction accuracy,agent score,world model;human reference,N,,N,,,manual and automatic
 burchi2025transformer,S329,2025,agent,IMG,training,open copy,N,N,N,N,N,N,N,N,0,agent score,agent score,world model;human reference,N,,N,,,automatic
 cai2023world,S466,2023,agent,EXPL,training,published PDF,N,N,Y,N,N,N,N,Y,1,agent score;frame quality;prediction accuracy,agent score,model-free RL,N,,N,,,manual and automatic
 cao2025mamba,S071,2025,agent,IMG,training,published PDF,N,Y,Y,N,N,N,N,Y,2,agent score,agent score,world model,Y,memory task with long-range dependency,N,,,manual and automatic
@@ -28,16 +27,16 @@ chen2025knot,S196,2025,agent,EVAL;IMG,evaluation;training,open copy,N,N,N,N,N,N,
 chen2026recurrent,S171,2026,player,PLAY,play,published PDF,N,Y,N,N,N,Y,N,Y,2,frame quality,frame quality,,Y,beyond the attention window on Memory Maze and Minecraft (length to check),N,,,manual and automatic
 cheng2025enhancing,S184,2025,agent,IMG,training,published PDF,N,Y,N,N,Y,N,N,Y,2,agent score,agent score,model-free RL;world model,N,,N,,,manual and automatic
 cheng2025scaling,S049,2025,agent,SRCH,decision,open copy,Y,Y,Y,N,N,N,N,Y,3,agent score;prediction accuracy,agent score,model-free RL;human reference,N,,N,,,automatic
-chernyavskiy2025applying,S213,2025,agent,IMG,training,none,,,,,,,,,,,agent score,,,,,,,no full text
+chernyavskiy2025applying,S213,2025,agent,IMG,training,published PDF,N,Y,N,N,N,N,N,N,1,agent score,agent score,,N,,N,,,manual and automatic
 chuang2021deductive,I097,2021,agent,SRCH,decision,published PDF,N,N,N,N,N,N,N,N,0,agent score,agent score,model-free RL,N,,N,,,manual and automatic
 chung2023thinker,S353,2023,agent,SRCH,decision,open copy,N,N,N,N,N,N,N,N,0,agent score,agent score,model-free RL;world model,N,,N,,,automatic
 cohen2024improving,S291,2024,agent,IMG,training,open copy,Y,Y,N,N,N,N,N,Y,2,agent score,agent score,model-free RL;world model;human reference,N,,N,,,manual and automatic
 deac2023equivariant,S156,2023,agent,SRCH,decision,open copy,N,N,N,N,N,N,N,N,0,,agent score,world model,N,,N,,,automatic
-dedieu2025improving,S389,2025,agent,IMG,training,none,,,,,,,,,,,agent score,,,,,,,no full text
+dedieu2025improving,S389,2025,agent,IMG,training,open copy,Y,Y,N,N,N,N,N,N,2,agent score;prediction accuracy,agent score,model-free RL;world model;human reference,N,,N,,,automatic
 dorka2023dynamic,S294,2023,agent,IMG,training,open copy,N,N,N,N,N,N,N,Y,0,agent score,agent score,world model,N,,N,,,automatic
 feng2025matrix,S230,2025,player,PLAY,play,open copy,N,Y,Y,Y,N,N,N,N,3,frame quality,frame quality,language model,N,about one hour of 720p generation,N,,,manual and automatic
 ferrao2025world,S479,2025,agent,IMG;EXPL,training,open copy,N,N,N,N,N,N,N,N,0,,agent score,model-free RL;world model,N,,N,,,automatic
-foffano2022robust,S133,2022,agent,IMG,training,none,,,,,,,,,,,agent score,,,,,,,no full text
+foffano2022robust,S133,2022,agent,IMG,training,published PDF,N,N,N,N,N,N,N,N,0,agent score,agent score,model-free RL,N,,N,,,automatic
 goel2026finite,A006,2026,agent,PRED,decision,published PDF,N,N,N,N,N,N,N,N,0,frame quality;prediction accuracy,prediction accuracy,world model,N,,N,,,automatic
 guzel2025imagined,S368,2025,agent,IMG,training,published PDF,Y,Y,N,N,N,Y,N,N,3,agent score,agent score,model-free RL;world model;video generator,N,,N,,,automatic
 haber2018play,S327,2018,agent,EXPL,training,open copy,N,N,N,N,N,N,N,N,0,,agent score,,N,,N,,,automatic
@@ -48,9 +47,9 @@ hamrick2021role,S107,2021,agent,SRCH,decision,open copy,N,N,N,N,N,N,N,N,0,predic
 han2022multiagent,S489,2022,agent,CRED,training,open copy,N,N,N,N,N,N,N,N,0,,agent score,model-free RL,N,,N,,,manual and automatic
 he2025glam,S150,2025,agent,IMG,training,published PDF,N,N,N,N,N,N,N,N,0,agent score,agent score,world model,N,,N,,,automatic
 he2026pre,S082,2026,agent,AUG,training,open copy,N,N,Y,N,N,N,N,N,1,agent score;frame quality;controllability,agent score,model-free RL;world model;language model,N,,N,,,manual and automatic
-hma2022maxent,I011,2022,agent,IMG,training,none,,,,,,,,,,,agent score,,,,,,,no full text
-huang2019bootstrap,S488,2019,agent,SRCH;EXPL,decision;training,none,,,,,,,,,,,agent score,,,,,,,no full text
-ikram2026world,S252,2026,agent,IMG;DET,training;decision,none,,,,,,,,,,,agent score,,,,,,,no full text
+hma2022maxent,I011,2022,agent,IMG,training,published PDF,N,N,N,N,N,N,N,N,0,agent score;prediction accuracy;controllability,agent score,model-free RL;world model,N,,N,,,automatic
+huang2019bootstrap,S488,2019,agent,SRCH;EXPL,decision;training,published PDF,N,N,N,N,N,N,N,N,0,,agent score,model-free RL;world model,N,,N,,,manual and automatic
+ikram2026world,S252,2026,agent,IMG;DET,training;decision,published PDF,N,N,N,N,N,N,N,N,0,agent score,agent score,world model,N,,N,,,automatic
 jain2022robust,S343,2022,agent,IMG,training,open copy,Y,Y,N,N,Y,N,N,Y,3,prediction accuracy;controllability;human judgement,agent score,model-free RL;world model,N,,N,,,automatic
 jcheng2025animegamer,I086,2025,player,PLAY,play,open copy,N,N,N,Y,N,N,N,N,1,controllability;human judgement,controllability,video generator;language model,N,multi-turn episodes; 24 s per turn,Y,20,raters,manual and automatic
 jwu2023uncertainty,I010,2023,agent,IMG,training,published PDF,N,Y,N,N,N,N,N,Y,1,prediction accuracy,agent score,model-free RL,N,,N,,,manual and automatic
@@ -58,32 +57,32 @@ kaiser2020model,S138,2020,agent,IMG,training,published PDF,N,N,N,N,N,N,N,N,0,pre
 kauvar2023curious,S354,2023,agent,IMG,training,open copy,N,N,N,N,N,N,N,Y,0,agent score,agent score,world model,N,,N,,,automatic
 kayalbay2022tracking,S383,2022,agent,SRCH,decision,published PDF,N,N,N,Y,N,N,N,N,1,agent score,agent score,,N,,N,,,automatic
 kazantzidis2026safe,S392,2026,both,PLAY;SRCH,play;decision,published PDF,Y,N,N,N,N,N,N,N,1,agent score;prediction accuracy,prediction accuracy,,N,15-step planning horizon,Y,,players,manual and automatic
-kich2026action,S095,2026,agent,IMG,training,none,,,,,,,,,,,agent score,,,,,,,no full text
+kich2026action,S095,2026,agent,IMG,training,published PDF,N,N,N,N,Y,N,N,Y,1,agent score;prediction accuracy,agent score,model-free RL;world model,N,,N,,,manual and automatic
 kim2022plm,S006,2022,agent,PRED,decision,published PDF,Y,Y,Y,N,N,N,N,N,3,prediction accuracy,prediction accuracy,model-free RL;language model,N,,N,,,manual and automatic
-kim2025prefrontal,S425,2025,agent,IMG,training,none,,,,,,,,,,,agent score,,,,,,,no full text
-kim2026deriving,S066,2026,agent,IMG,training,none,,,,,,,,,,,agent score,,,,,,,no full text
+kim2025prefrontal,S425,2025,agent,IMG,training,open copy,N,N,N,N,N,N,N,N,0,agent score;prediction accuracy;human judgement,agent score,model-free RL,N,,N,,,manual and automatic
+kim2026deriving,S066,2026,agent,IMG,training,published PDF,Y,Y,Y,N,N,Y,N,Y,4,agent score;prediction accuracy,agent score,world model;human reference,N,,N,,,manual and automatic
 kim2026probing,S443,2026,agent,IMG,training,published PDF,N,N,Y,N,N,N,N,N,1,prediction accuracy,agent score,model-free RL;world model;human reference,N,,N,,,manual and automatic
 kli2026dynamic,I195,2026,player,PLAY,play,published PDF,N,N,N,N,N,N,N,N,0,controllability,controllability,,N,,N,,,manual and automatic
-kuo2024empirical,S391,2024,agent,SRCH,decision,none,,,,,,,,,,,agent score,,,,,,,no full text
+kuo2024empirical,S391,2024,agent,SRCH,decision,published PDF,Y,Y,N,N,Y,N,N,N,3,,agent score,world model,N,,N,,,manual and automatic
 kwon2026stable,S276,2026,player,EVAL,evaluation,open copy,N,N,N,N,N,N,N,Y,0,frame quality;prediction accuracy;controllability,frame quality,world model;video generator,Y,move-and-return camera test (CS:GO and DeepMind Lab),N,,,manual and automatic
-lan2024sample,S225,2024,agent,IMG,training,none,,,,,,,,,,,agent score,,,,,,,no full text
+lan2024sample,S225,2024,agent,IMG,training,published PDF,Y,Y,N,N,N,N,N,Y,2,prediction accuracy,agent score,model-free RL;world model;human reference,N,,N,,,manual and automatic
 lee2024dreamsmooth,S075,2024,agent,IMG,training,published PDF,N,N,N,N,N,N,N,N,0,agent score;prediction accuracy,agent score,world model,N,,N,,,automatic
 lee2025counterfactual,S279,2025,agent,AUG,training,open copy,N,Y,N,N,N,N,N,N,1,,agent score,model-free RL;world model,N,,N,,,automatic
 lee2025edeline,S261,2025,agent,IMG,training,published PDF,N,Y,N,N,N,Y,N,Y,2,agent score;prediction accuracy,agent score,world model;human reference,Y,,N,,,manual and automatic
 lei2023variational,S460,2023,agent,PRED,decision,open copy,N,N,N,N,N,N,N,N,0,prediction accuracy,prediction accuracy,,N,,N,,,automatic
 li2021model,S022,2021,agent,SRCH,decision,published PDF,N,N,N,N,N,N,N,N,0,,agent score,model-free RL,N,,N,,,automatic
-li2024mvp,S023,2024,agent,SRCH,decision,none,,,,,,,,,,,agent score,,,,,,,no full text
+li2024mvp,S023,2024,agent,SRCH,decision,published PDF,N,N,N,N,N,N,N,N,0,,agent score,language model,N,,N,,,automatic
 li2025open,S468,2025,agent,IMG,training,open copy,Y,Y,N,N,Y,N,N,N,3,agent score,agent score,world model,N,,N,,,automatic
-li2025regularizing,S360,2025,agent,SRCH,decision,none,,,,,,,,,,,agent score,,,,,,,no full text
+li2025regularizing,S360,2025,agent,SRCH,decision,published PDF,N,N,Y,N,N,N,N,Y,1,agent score,agent score,model-free RL;world model,N,,N,,,manual and automatic
 li2025unbounded,S490,2025,player,PLAY,play,published PDF,Y,Y,N,Y,N,N,N,Y,3,controllability;human judgement,controllability,language model,N,open-ended turns; about 1 s per scene,Y,4,raters,manual and automatic
 li2026twin,S092,2026,agent,IMG,training,published PDF,N,Y,N,N,N,Y,N,Y,2,agent score;prediction accuracy,agent score,world model,N,,N,,,manual and automatic
 li2026vehicle,S444,2026,agent,IMG,training,published PDF,N,N,N,N,N,N,N,N,0,agent score,agent score,model-free RL;world model,N,,N,,,manual and automatic
 liang2021inferring,S356,2021,agent,SRCH,decision,open copy,N,N,N,N,N,N,N,N,0,agent score,agent score,model-free RL,N,,N,,,automatic
-lin2024model,S054,2024,agent,IMG,training,open copy,N,N,Y,N,N,N,N,N,1,agent score;controllability,agent score,model-free RL;world model;language model,N,,N,,,automatic
+lin2024model,S054,2024,agent,IMG,training,published PDF,N,Y,Y,N,N,N,N,N,2,agent score;controllability,agent score,model-free RL;world model;language model,N,,N,,,manual and automatic
 liu2024grounded,S233,2024,agent,IMG,training,published PDF,N,N,N,N,N,N,N,N,0,agent score;prediction accuracy;controllability,agent score,model-free RL;human reference,N,,N,,,automatic
 liu2025world,S186,2025,agent,IMG;EXPL,training,published PDF,N,N,N,N,N,N,N,N,0,agent score,agent score,model-free RL;world model;language model;human reference,N,,N,,,automatic
 liu2026perceiving,S254,2026,agent,IMG;EXPL,training,published PDF,N,N,N,N,N,N,N,N,0,,agent score,model-free RL;world model,Y,,N,,,manual and automatic
-lmo2026dual,S421,2026,agent,SRCH,decision,none,,,,,,,,,,,agent score,,,,,,,no full text
+lmo2026dual,S421,2026,agent,SRCH,decision,published PDF,N,Y,N,Y,N,N,N,Y,2,agent score,agent score,world model,N,,N,,,manual and automatic
 luo2020pma,S306,2020,agent,IMG,training,published PDF,N,Y,N,N,N,N,N,N,1,prediction accuracy,agent score,model-free RL,N,,N,,,manual and automatic
 mattes2024hieros,S243,2024,agent,IMG,training,open copy,Y,Y,N,N,N,N,N,Y,2,agent score;prediction accuracy,agent score,model-free RL;world model,N,,N,,,manual and automatic
 mei2023speedyzero,S124,2023,agent,SRCH,decision,published PDF,Y,Y,N,N,N,N,N,Y,2,,agent score,model-free RL;world model,N,,N,,,manual and automatic
@@ -100,9 +99,9 @@ piriyakulkij2025poe,S299,2025,agent,SRCH,decision,published PDF,N,N,N,N,N,N,N,N,
 po2025long,S358,2025,player,PLAY,play,published PDF,N,N,N,Y,N,N,N,Y,1,frame quality,frame quality,,Y,400-frame retrieval test; 192-frame baseline context,N,,,manual and automatic
 pu2025unizero,S381,2025,agent,SRCH,decision,open copy,N,N,N,N,N,N,N,Y,0,agent score;prediction accuracy,agent score,model-free RL;world model,Y,,N,,,manual and automatic
 qiao2024mind,S038,2024,agent,IMG,training,open copy,N,Y,N,N,N,N,N,N,1,agent score;prediction accuracy,agent score,model-free RL;world model,N,,N,,,automatic
-qiao2025modelling,S145,2025,agent,IMG,training,none,,,,,,,,,,,agent score,,,,,,,no full text
+qiao2025modelling,S145,2025,agent,IMG,training,published PDF,N,N,N,N,N,N,N,N,0,agent score,agent score,model-free RL,N,,N,,,automatic
 rajeswaran2020game,S037,2020,agent,IMG,training,published PDF,N,N,N,N,N,N,N,N,0,agent score,agent score,model-free RL;world model,N,,N,,,automatic
-ramasubramanian2025improving,S311,2025,agent,IMG,training,none,,,,,,,,,,,agent score,,,,,,,no full text
+ramasubramanian2025improving,S311,2025,agent,IMG,training,published PDF,N,N,N,N,N,N,N,N,0,agent score;prediction accuracy,agent score,world model,N,,N,,,automatic
 robine2023smaller,S464,2023,agent,IMG,training,open copy,N,N,N,N,N,N,N,Y,0,prediction accuracy,agent score,model-free RL;world model,N,,N,,,automatic
 robine2023transformer,S207,2023,agent,IMG,training,open copy,Y,Y,N,Y,N,N,N,Y,3,agent score,agent score,model-free RL;world model,N,,N,,,manual and automatic
 robine2025simple,S349,2025,agent,IMG,training,open copy,Y,Y,N,N,N,N,N,Y,2,agent score;frame quality;prediction accuracy,agent score,model-free RL;world model,N,,N,,,manual and automatic
@@ -123,25 +122,26 @@ valevski2025diffusion,S147,2025,player,PLAY,play,open copy,N,Y,N,Y,N,N,N,Y,2,age
 villaflor2022addressing,S320,2022,agent,SRCH,decision,open copy,N,N,N,Y,N,N,N,N,1,agent score;controllability,agent score,model-free RL,N,,N,,,manual and automatic
 wang2022causal,S453,2022,agent,PRED,decision,open copy,N,N,N,N,N,N,N,N,0,prediction accuracy;controllability,prediction accuracy,model-free RL,N,,N,,,automatic
 wang2023bytesized32,S470,2023,agent,GEN,training,published PDF,N,N,N,N,N,N,N,N,0,agent score;frame quality;human judgement,agent score,language model;human reference,N,,Y,2,raters,manual and automatic
-wang2025decentralized,S179,2025,agent,IMG,training,none,,,,,,,,,,,agent score,,,,,,,no full text
+wang2025decentralized,S179,2025,agent,IMG,training,published PDF,N,N,N,N,N,N,N,Y,0,agent score;prediction accuracy,agent score,model-free RL;world model,N,,N,,,manual and automatic
 wang2025drama,S215,2025,agent,IMG,training,open copy,N,Y,Y,N,N,N,N,Y,2,prediction accuracy;controllability,agent score,model-free RL;world model;human reference,Y,,N,,,manual and automatic
 wang2025dyn,S239,2025,agent,PRED,decision,published PDF,N,N,N,N,N,N,N,N,0,frame quality;prediction accuracy,prediction accuracy,world model;video generator,N,,N,,,automatic
-wang2025empowering,S454,2025,agent,PRED,decision,none,,,,,,,,,,,prediction accuracy,,,,,,,no full text
-wang2025leveraging,S162,2025,agent,IMG,training,none,,,,,,,,,,,agent score,,,,,,,no full text
-wang2026beyond,S405,2026,agent,IMG;EXPL,training,none,,,,,,,,,,,agent score,,,,,,,no full text
+wang2025empowering,S454,2025,agent,PRED,decision,published PDF,N,Y,N,N,N,N,N,N,1,frame quality,prediction accuracy,,N,,N,,,automatic
+wang2025leveraging,S162,2025,agent,IMG,training,open copy,N,Y,N,N,N,N,N,N,1,agent score;prediction accuracy;controllability,agent score,model-free RL;world model,N,,N,,,automatic
+wang2026beyond,S405,2026,agent,IMG;EXPL,training,published PDF,N,N,N,N,N,N,N,N,0,agent score,agent score,model-free RL;world model,N,,N,,,automatic
 wang2026multi,S240,2026,agent,IMG,training,published PDF,N,N,N,N,N,N,N,N,0,agent score,agent score,model-free RL;world model,N,,N,,,automatic
 wmenapace2022playable,I184,2022,player,PLAY,play,open copy,N,N,N,N,N,N,N,N,0,frame quality;prediction accuracy;controllability;human judgement,frame quality,video generator,N,,N,,,manual and automatic
 wu2023models,S182,2023,agent,IMG,training,published PDF,N,N,N,N,N,N,N,N,0,agent score;prediction accuracy,agent score,model-free RL;world model,N,,N,,,automatic
 wu2025rlvr,S298,2025,agent,PRED,decision,open copy,Y,Y,Y,N,N,Y,N,N,4,agent score;frame quality;prediction accuracy;human judgement,prediction accuracy,model-free RL;world model;language model;human reference,N,,N,,,manual and automatic
 wu2025video,S005,2025,player,PLAY,play,open copy,N,Y,N,N,N,N,N,Y,1,frame quality;controllability;human judgement,frame quality,video generator,Y,forward and reversed camera paths,Y,20,raters,manual and automatic
 xiao2025worldmem,S400,2025,player,PLAY,play,published PDF,N,Y,N,N,N,N,N,N,1,frame quality;prediction accuracy,frame quality,video generator,Y,100 frames generated from a 600-frame memory bank,N,,,manual and automatic
+xie2026generated,I230,2026,player,PLAY,play,open copy,N,Y,N,Y,N,N,N,N,2,frame quality;controllability;human judgement,frame quality,video generator,N,visual drift after a few seconds; 12-frame chunks,Y,11,players,manual and automatic
 xliu2026llm,I100,2026,agent,SRCH,decision,published PDF,N,N,N,N,N,N,N,N,0,,agent score,,N,,N,,,automatic
 xu2025enhanced,S141,2025,agent,IMG,training,none,,,,,,,,,,,agent score,,,,,,,no full text
 xu2026ucm,S131,2026,player,PLAY,play,published PDF,Y,Y,N,N,N,N,N,N,2,frame quality;prediction accuracy;controllability,frame quality,world model;video generator,Y,561-frame clip-by-clip generation with revisits,N,,,manual and automatic
 xyao2025navmorph,I196,2025,agent,SRCH,decision,open copy,N,Y,Y,N,N,N,N,Y,2,agent score;prediction accuracy,agent score,language model,N,,N,,,manual and automatic
 yang2025efficient,S160,2025,agent,PRED,decision,open copy,N,N,N,N,N,N,N,N,0,,prediction accuracy,model-free RL;world model;language model,N,,N,,,manual and automatic
 yang2025resim,S378,2025,agent,IMG,training,open copy,Y,Y,N,Y,N,N,N,N,3,frame quality;controllability;human judgement,agent score,world model;video generator;language model,N,,Y,15,raters,manual and automatic
-ye2023become,S455,2023,agent,SRCH,decision,none,,,,,,,,,,,agent score,,,,,,,no full text
+ye2023become,S455,2023,agent,SRCH,decision,published PDF,N,N,N,N,N,N,N,N,0,agent score,agent score,world model;human reference,N,,N,,,automatic
 yuan2023task,S371,2023,agent,IMG,training,published PDF,N,N,N,N,N,N,N,N,0,,agent score,model-free RL;world model,N,,N,,,automatic
 ywang2026dwc,I019,2026,agent,IMG,training,published PDF,N,N,N,N,N,N,N,N,0,,agent score,model-free RL;world model,N,,N,,,automatic
 yzhong2020disentangling,I036,2020,agent,REP;EXPL,training,open copy,N,N,N,N,N,N,N,N,0,prediction accuracy;controllability,agent score,model-free RL,N,,N,,,automatic
@@ -150,7 +150,7 @@ zhang2023storm,S111,2023,agent,IMG,training,open copy,Y,Y,N,N,N,N,N,Y,2,agent sc
 zhang2024decentralized,S307,2024,agent,IMG,training,open copy,N,N,N,N,N,N,N,N,0,agent score;prediction accuracy,agent score,model-free RL;world model,N,,N,,,automatic
 zhang2024language,S149,2024,agent,IMG,training,open copy,N,N,N,N,N,N,N,N,0,agent score;controllability,agent score,world model;language model,N,,N,,,automatic
 zhang2025dymodreamer,S328,2025,agent,IMG,training,open copy,Y,Y,N,N,Y,N,N,N,3,agent score;prediction accuracy,agent score,model-free RL;world model,N,,N,,,automatic
-zhang2026novawm,S449,2026,agent,SRCH,decision,none,,,,,,,,,,,agent score,,,,,,,no full text
+zhang2026novawm,S449,2026,agent,SRCH,decision,published PDF,N,Y,N,N,N,N,N,N,1,agent score;prediction accuracy,agent score,language model,N,,N,,,manual and automatic
 zhao2026ma2mb,S055,2026,agent,IMG,training,published PDF,N,Y,N,N,N,N,N,N,1,agent score;prediction accuracy,agent score,model-free RL;world model,N,,N,,,automatic
 zhou2025wall,S431,2025,agent,SRCH,decision,open copy,N,N,N,N,N,N,N,N,0,agent score,agent score,model-free RL;world model;human reference,N,,N,,,automatic
 zollicoffer2025novelty,S020,2025,agent,DET,decision,published PDF,N,N,N,N,N,N,N,N,0,prediction accuracy,prediction accuracy,world model,N,,N,,,automatic

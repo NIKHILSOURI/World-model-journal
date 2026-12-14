@@ -7924,7 +7924,14 @@
    "id": "I230",
    "type": "CONF",
    "title": "Generated Reality: Human-centric World Simulation using Interactive Video Generation with Hand and Camera Control",
-   "authors": [],
+   "authors": [
+    "Xie, L.",
+    "Sun, L.C.",
+    "Neall, A.",
+    "Wu, T.",
+    "Cai, S.",
+    "Wetzstein, G."
+   ],
    "year": "2026",
    "venue": "2026 IEEE/CVF Conference on Computer Vision and Pattern Recognition- FINDINGS Track (CVPRF)",
    "volume": "",

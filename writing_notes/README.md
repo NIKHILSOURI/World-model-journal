@@ -44,9 +44,10 @@ Run it again after any change to the decision files or to `study_tags.csv`. A ne
 - **Check numbers against the PDF.** The summaries were written at screening and some notes flag inconsistencies inside the papers.
 - **Model family, prediction space and domain are our tags.** They are a judgement call; check a row before you rely on a count.
 - **Known gaps:**
-  - S489 needs its headline result, from Tarun.
-  - I230 (Generated Reality) has no authors in the corpus, so its key is `anon2026generated`; fix the authors in the BibTeX and the key once known.
-  - The S054 (Dynalang) numbers should come from the published ICML version.
-  - IRIS training hardware is `[XX]` in the C4 cost table.
+  - Closed on 14 December 2026:
+    - S489's headline result was added from the paper.
+    - I230's authors were added to the corpus, so its key is now `xie2026generated`.
+    - S054 was checked against the published ICML version.
+    - The IRIS hardware (8 A100 GPUs, about 3.5 GPU-days per game and seed) is now in the C4 cost table.
 - **Comparison with existing surveys** (C5) is not covered by the screening data.
 - **Style.** The synthesis notes follow the shared paper style guide: plain sentences, numbers with baselines, and no em-dashes. Keep that when turning them into paper text.

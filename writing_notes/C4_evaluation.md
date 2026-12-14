@@ -26,7 +26,7 @@ The screening notes warn several times against mixing these. TWM's 653 frames pe
 | UniZero \cite{pu2025unizero} | about 4 h per Atari 100k run | one A100 80GB |
 | TWM \cite{robine2023transformer} | 23.3 h per run | P100 |
 | DIAMOND \cite{alonso2024diffusion} | about 2.9 days per run; 13M parameters (CS:GO model 381M at 10 Hz) | RTX 4090 |
-| IRIS \cite{micheli2023transformers} | about seven days of training [check hardware in PDF] | [XX] |
+| IRIS \cite{micheli2023transformers} | about 7 days with two games sharing one GPU, so about 3.5 GPU-days per game and seed; 5 seeds per game | 8 A100 40GB |
 | MARIE \cite{zhang2024decentralized} | 1 to 4 days, 22 GB GPU memory | RTX 3090 |
 | REM \cite{cohen2024improving} | imagination 15.4× faster than IRIS; under 12 h training | RTX 4090 |
 | DRAMA \cite{wang2025drama} | 7M trainable parameters | |
@@ -37,7 +37,7 @@ The screening notes warn several times against mixing these. TWM's 653 frames pe
 | GameNGen \cite{valevski2025diffusion} | 20 FPS interactive (50 FPS distilled); trained on 128 TPU-v5e | one TPU-v5 |
 | Genie \cite{bruce2024genie} | 11B parameters; about 1 FPS | |
 | The Matrix \cite{feng2025matrix} | 2.7B parameters; 16 FPS | eight A100 |
-| Generated Reality \cite{anon2026generated} | 11 FPS; 1.4 s latency | remote H100 |
+| Generated Reality \cite{xie2026generated} | 11 FPS; 1.4 s latency | remote H100 |
 | AnimeGamer \cite{jcheng2025animegamer} | 24 s per turn | |
 | EMERALD \cite{burchi2025accurate} | 27 FPS data collection | RTX 3090 |
 | Delta-IRIS \cite{micheli2024efficient} | 20 vs 2 FPS data collection (IRIS, 64 tokens) | |
@@ -61,7 +61,7 @@ Human judgement appears in only 6 of the 155 studies:
 - UNBOUNDED and AnimeGamer were rated against other LLM game engines and generators \cite{li2025unbounded,jcheng2025animegamer}.
 - 20 participants ranked revisit consistency \cite{wu2025video}.
 - Experts rated generated text games \cite{wang2023bytesized32}.
-- An 11-person VR study measured task accuracy \cite{anon2026generated}.
+- An 11-person VR study measured task accuracy \cite{xie2026generated}.
 
 No study measured whether players enjoy a generated game or play it longer, so playability in the usual game-design sense is not yet tested.
 
@@ -288,9 +288,9 @@ Studies with another main category that the screener also marked as useful here.
 | `savov2025exploration` | 2025 | C2 Interaction | AutoExplore uses the world model’s uncertainty to guide what gameplay it collects. On Adventure Island II, a model trained with those examples predicts the next frame more accurately than one trained with randomly collected gameplay. |
 | `wang2025decentralized` | 2025 | C2 Interaction | MARO trains StarCraft agents on a shared world model, then lets each act using only its local observations. On the SMAC Corridor map, it reports an 86.8% win rate at 400,000 steps versus 71.0% for MARIE. One timing test also finds faster decisions than centralized MARO. |
 | `xu2025enhanced` | 2025 | C2 Interaction | EIFB combines predicted outcomes with the current game state to help agents learn to cooperate. Across Predator-Prey and six StarCraft scenarios, gains vary. With QPLEX, median win rates rise from 25% to 92% on one map and fall from 41% to 5% on another. |
-| `anon2026generated` | 2026 | C2 Interaction | Generated Reality uses a video model to update a virtual scene in response to head and hand movements. In an 11-person VR study, participants complete tasks with 71.2% accuracy versus 3.0% for the baseline. The system generates 11 frames per second with 1.4 seconds of latency. |
 | `kazantzidis2026safe` | 2026 | C2 Interaction | DROPJ: learns a World-Models-style VAE + MDN-RNN world model from reward-free trajectories; a human then plays the game inside this 'dream world' to produce trajectories, gives preferences and safety justifications over segment pairs, and the learned reward drives MPC in the model. Tested on Gym Car Racing; user-played dream trajectories cut the compute for generating queries and improve deployment return, and justifications give safer policies than preferences alone. |
 | `lmo2026dual` | 2026 | C2 Interaction | Dual Process Dreamer uses a model of Sokoban to decide when to trust a fast policy and when to search more carefully. On 250 generated puzzles, it matches search-only success at 92% and reduces the reported trimmed average decision time from 0.344 to 0.243 seconds. |
+| `xie2026generated` | 2026 | C2 Interaction | Generated Reality uses a video model to update a virtual scene in response to head and hand movements. In an 11-person VR study, participants complete tasks with 71.2% accuracy versus 3.0% for the baseline. The system generates 11 frames per second with 1.4 seconds of latency. |
 | `samsami2024mastering` | 2024 | C3 State and persistence | In Memory Maze, an agent has to find objects it saw earlier while moving through a 3D maze. Recall to Imagine gives its world model a way to keep information for longer and use it when predicting the effects of later moves. After 400 million steps, it beat the reported human reference on the 9×9, 11×11 and 13×13 mazes. |
 | `cao2025mamba` | 2025 | C3 State and persistence | Mamba World Model (MWM): replaces the RNN or Transformer in a Dreamer-style world model with Mamba, giving long histories at O(1) inference cost, plus a new entropy term for sample efficiency. Beats DreamerV3, STORM and DRAMA on large MiniGrid Memory tasks and matches them on Atari 100k with a 19.7M-parameter model and shorter training time than other PyTorch MBRL methods. |
 | `feng2025matrix` | 2025 | C3 State and persistence | The Matrix generates video as a player steers through a scene. The authors showed runs lasting about an hour at 720p, with settings learned from games including Forza Horizon 5 and Cyberpunk 2077. The fastest version reached 16 frames per second on eight A100 GPUs. In the Forza Horizon 5 test, the speedup reduced the visual quality of the generated video. |

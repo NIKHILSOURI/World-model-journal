@@ -109,3 +109,27 @@ S359,cost_compared,Y,fewer parameters and shorter training than IRIS (Appendix H
 I086,human_n,20,20 participants with image or video generation experience
 S359,cost_speed,Y,CS:GO model runs at 10 Hz on an RTX 3090
 S147,human_n,10,10 raters judged 130 clips of 1.6 and 3.2 s
+S054,cost_hardware,Y,ICML version: all models trained on A100 GPUs
+S425,cost_params,N,parameter comparison is with other models only
+S425,cost_compared,N,qualitative comparison of model size
+S004,cost_speed,Y,collected frames per second on an RTX 3090 (found in the spot-check)
+S052,cost_train_time,Y,about 5 days of wall-clock training on consumer hardware
+S066,cost_train_time,Y,about 28 hours on eight GPUs for 26 games
+S066,cost_hardware,Y,eight RTX 6000 Ada GPUs
+S066,cost_compute,Y,8.6 GPU-hours per game
+S066,cost_compared,Y,training time set against baseline times
+S095,cost_memory,Y,peak GPU memory per map
+S095,cost_compared,Y,world-model update time and memory against MARIE
+S179,cost_compared,Y,runtime and resource table for distributed and centralised setups
+S213,cost_hardware,Y,single RTX Titan
+S225,cost_train_time,Y,training speed of all algorithms in Table V
+S225,cost_hardware,Y,i9-12900H CPU and RTX 3080 GPU
+S225,cost_compared,Y,training speed compared across algorithms
+S360,cost_params,Y,1.5M parameters
+S360,cost_compared,Y,1.5M parameters against 20M for DreamerV2 and 11.4M for DrQ-v2
+S391,cost_train_time,Y,45 h per model
+S421,cost_hardware,Y,i7 8700K CPU and RTX 3090 GPU
+S421,cost_speed,Y,0.002 s and 0.34 s per step
+S421,cost_compared,Y,time per step against the slow system alone
+S449,cost_compared,N,comparison concerns accuracy not cost
+S488,cost_hardware,N,mentions GPUs in general only

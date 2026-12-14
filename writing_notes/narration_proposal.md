@@ -15,18 +15,19 @@ In both groups the benefit is counted in one currency and the cost is paid in an
 
 Agreed by the team: the paper opens with the Atari case, and the Conclusion returns to it. It has the same three-step shape as the heritage example in the XR review (4 to 6 h by hand, 3 to 4 min generated, then 4 to 5 h of post-processing).
 
-1. **The old cost.** Model-free agents such as Rainbow and IQN were trained on 200M Atari frames per game \cite{hafner2021mastering}. At 60 frames per second, that is about 926 hours, or 38.6 days, of continuous play.
+1. **The old cost.** Model-free agents such as Rainbow and IQN were trained on 200M Atari frames per game \cite{hafner2021mastering}. At 60 frames per second, that is about 926 hours, or 38.6 days, of continuous play. These are game frames: the protocol repeats each action for 4 frames, so 200M frames give the agent 50M inputs.
 2. **What the world model saves.** SimPLe learned 26 Atari games from 100k interactions, about two hours of play \cite{kaiser2020model}. Later world-model agents passed the human reference on mean score at the same budget: IRIS reached a mean human-normalized score (HNS) of 1.046 and STORM 1.223 \cite{micheli2023transformers,zhang2023storm}. Play time fell from weeks to hours.
-3. **Where the cost went.** The saved play time comes back as training compute. DIAMOND trains for about 2.9 days per game and seed on an RTX 4090 \cite{alonso2024diffusion}, and IRIS for about seven days \cite{micheli2023transformers}. A full 26-game evaluation with five seeds therefore needs months of GPU time. The benefit was counted in game interactions, and the cost appeared in GPU time. Only 29 of the 128 papers we have coded so far report their own training time, and 27 report both training time and hardware.
+3. **Where the cost went.** The saved play time comes back as training compute. DIAMOND trains for about 2.9 days per game and seed on one RTX 4090 \cite{alonso2024diffusion}. IRIS takes about 3.5 days of an A100 per game and seed, running two games on each of eight A100 GPUs for about seven days \cite{micheli2023transformers}. Both papers use 26 games and five seeds, so a full evaluation takes about 377 GPU-days for DIAMOND and about 455 for IRIS, which is more than a year of single-GPU time each. The benefit was counted in game interactions, and the cost appeared in GPU time. Only 34 of the 154 papers we coded from full text report their own training time, and 31 report both training time and hardware.
 
 The mismatch motivates the review. Section 7 turns it into a finding, and the Conclusion closes on it.
 
-Facts to check before writing:
+Facts checked on 14 December 2026:
 
-- **Frames or steps.** Confirm in the DreamerV2 paper that 200M counts frames, not agent steps. Atari agents usually repeat each action for four frames, so 100k interactions are 400k frames, about 1.85 h at 60 FPS.
-- **IRIS hardware.** Fill in the hardware behind "about seven days".
-- **Seed count.** Check the seed count before writing "months".
-- **The training-time count.** The figures 29 of 128 and 27 of 128 come from `coding/coding.csv`. They are lower bounds until the 27 papers without full text are coded and the team has spot-checked the calls.
+- **Frames or steps.** DreamerV2 follows the protocol of Machado et al.: 200M environment steps, an action repeat of 4, and 108,000 steps per 30-minute episode. These steps are game frames at 60 per second, and the agent receives 50M inputs. For the 100k budget, 100k interactions are 400k frames; SimPLe gives 409,600 frames, or 114 minutes at 60 FPS.
+- **IRIS hardware.** 8 A100 40GB GPUs, two games per GPU, about seven days, which the authors give as an average of 3.5 days per game.
+- **Seed count.** DIAMOND and IRIS both train five seeds per game on 26 games. The totals in step 3 are 26 × 5 × 2.9 days and 26 × 5 × 3.5 days.
+- **STORM.** 1.223 is the mean without the Freeway demonstration trajectory; the paper's headline 1.267 includes it.
+- **The training-time count.** The figures 34 of 154 and 31 of 154 come from `coding/coding.csv`. They are lower bounds, because a cost given only in a table or figure can be missed, and the team still has to spot-check the calls.
 
 Use GameNGen in the Introduction only as the named example of a player-facing model, not as a second hook.
 
@@ -147,7 +148,7 @@ Return to the Atari case: weeks of play cut to two hours, paid back in days of G
 
 ## 7. Coding needed to support this narration
 
-Status, 14 December 2026: started. 128 of the 155 papers are coded in `coding/coding.csv`, and 27 still need a PDF; `coding/README.md` lists them, with the method and first counts. Several claims above need these fields before we draft Sections 5 to 7. The XR review used 18 fields, and these are the ones this arc needs:
+Status, 14 December 2026: 154 of the 155 papers are coded in `coding/coding.csv`, and only S141 still needs a PDF; `coding/README.md` gives the method and the counts. Several claims above need these fields before we draft Sections 5 to 7. The XR review used 18 fields, and these are the ones this arc needs:
 
 - Audience: agent or player. A draft list exists in C2.
 - Role: engine or helper.
@@ -167,24 +168,25 @@ Status, 14 December 2026: started. 128 of the 155 papers are coded in `coding/co
 
 ## 9. Remaining steps (status on 14 December 2026)
 
-Done: the narration and the Atari opening case are agreed, and 128 of the 155 included studies are coded in `coding/coding.csv`.
+Done: the narration and the Atari opening case are agreed, and 154 of the 155 included studies are coded in `coding/coding.csv`.
 
 **Decisions for the team.** These are items 1, 3 and 4 in Section 8: the venue filter, the title and the reviews table.
 
 **Finish the coding.**
 
-- 27 studies still need a PDF, 16 screened by Sameen and 11 by Tarun. `coding/README.md` lists them with DOIs.
+- One study still needs a PDF: S141 (Sameen; Xu and Kaneko, ICONIP 2024, DOI 10.1007/978-981-96-6954-7_11). The file `Extra papers/2505.05262v1.pdf` is a different paper.
 - Each reviewer spot-checks five to ten rows of `coding/coding.csv` against the papers before any count goes into the paper.
+  - A first check of 10 random rows found 1 wrong value among their 80 cost fields: S004's frame rate was coded N and is now Y.
 
-**Check these facts.**
+**Facts checked on 14 December 2026.**
 
-- S489: Tarun adds the headline result.
-- I230: add the missing authors.
-- IRIS: record the hardware behind "about seven days".
-- S054: take the numbers from the ICML version.
-- DreamerV2: confirm whether 200M counts frames or agent steps.
-- Seed count: confirm it before we write "months of GPU time".
-- S193: the PDF we received is S342. The correct paper is Li et al. 2022, JIFS, DOI 10.3233/JIFS-211935, and S193 stays not retrieved unless we find it.
+- **S489:** headline result added to Tarun's decision file. The model-based credit assignment beats multi-agent PPO and the model-free Q-Shapley on reward and learning speed. The results appear only as curves over five seeds.
+- **I230:** authors added to the corpus (Xie, Sun, Neall, Wu, Cai and Wetzstein, Stanford), so the cite key is now `xie2026generated`.
+- **IRIS:** 8 A100 40GB GPUs, about 3.5 GPU-days per game and seed. This is now in the C4 cost table.
+- **S054:** checked against the published ICML version, now saved in Full Papers. Its results appear only in figures, and its summary now states them.
+- **DreamerV2:** 200M counts game frames, with an action repeat of 4.
+- **Seed count:** five seeds on 26 games for both DIAMOND and IRIS. A full evaluation takes about 377 and 455 GPU-days, so the hook now says "more than a year of single-GPU time".
+- **S193:** still not retrieved. Li et al. 2022 (JIFS, DOI 10.3233/JIFS-211935) is closed access, and the institutional repository record has no PDF.
 
 **Drafting order.** Once the items above are settled:
 

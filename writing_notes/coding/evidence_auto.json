@@ -42,6 +42,38 @@
 "human": [],
 "n_part": []
 },
+"I011": {
+"metric": {
+"agent_score": true,
+"frame_quality": false,
+"prediction_accuracy": true,
+"controllability": true,
+"human_judgement": false
+},
+"base": {
+"model_free": [
+"A3C",
+"D4PG",
+"DDPG",
+"DQN",
+"PPO",
+"SAC"
+],
+"world_model": [
+"Dreamer",
+"MBPO",
+"MuZero",
+"PETS",
+"PlaNet"
+],
+"video_generator": [],
+"llm": [],
+"human_reference": []
+},
+"persist": [],
+"human": [],
+"n_part": []
+},
 "I017": {
 "metric": {
 "agent_score": false,
@@ -99,6 +131,27 @@
 "base": {
 "model_free": [
 "A2C"
+],
+"world_model": [],
+"video_generator": [],
+"llm": [],
+"human_reference": []
+},
+"persist": [],
+"human": [],
+"n_part": []
+},
+"I083": {
+"metric": {
+"agent_score": true,
+"frame_quality": false,
+"prediction_accuracy": true,
+"controllability": false,
+"human_judgement": false
+},
+"base": {
+"model_free": [
+"DQN"
 ],
 "world_model": [],
 "video_generator": [],
@@ -463,6 +516,27 @@
 "human": [],
 "n_part": []
 },
+"S023": {
+"metric": {
+"agent_score": false,
+"frame_quality": false,
+"prediction_accuracy": false,
+"controllability": false,
+"human_judgement": false
+},
+"base": {
+"model_free": [],
+"world_model": [],
+"video_generator": [],
+"llm": [
+"GPT-4o"
+],
+"human_reference": []
+},
+"persist": [],
+"human": [],
+"n_part": []
+},
 "S027": {
 "metric": {
 "agent_score": false,
@@ -601,6 +675,35 @@
 "human": [],
 "n_part": []
 },
+"S052": {
+"metric": {
+"agent_score": true,
+"frame_quality": false,
+"prediction_accuracy": false,
+"controllability": false,
+"human_judgement": false
+},
+"base": {
+"model_free": [
+"A3C",
+"DQN",
+"PPO",
+"SAC"
+],
+"world_model": [
+"Dreamer",
+"DreamerV2",
+"PETS",
+"PlaNet"
+],
+"video_generator": [],
+"llm": [],
+"human_reference": []
+},
+"persist": [],
+"human": [],
+"n_part": []
+},
 "S054": {
 "metric": {
 "agent_score": true,
@@ -620,8 +723,6 @@
 ],
 "video_generator": [],
 "llm": [
-"BERT",
-"GPT-3",
 "GPT-4",
 "T5"
 ],
@@ -705,6 +806,39 @@
 ]
 },
 "persist": [],
+"human": [],
+"n_part": []
+},
+"S066": {
+"metric": {
+"agent_score": true,
+"frame_quality": false,
+"prediction_accuracy": true,
+"controllability": false,
+"human_judgement": false
+},
+"base": {
+"model_free": [],
+"world_model": [
+"Dreamer",
+"DreamerV2",
+"DreamerV3",
+"IRIS",
+"STORM",
+"SimPLe",
+"TWM",
+"World Models"
+],
+"video_generator": [],
+"llm": [],
+"human_reference": [
+"human reference",
+"superhuman"
+]
+},
+"persist": [
+"imaginations. Transformers provide an alternative to recurrent world models by capturing long-range dependencies through attention [7]. TransDreamer [33] intro"
+],
 "human": [],
 "n_part": []
 },
@@ -813,6 +947,34 @@
 "persist": [
 "ershadowing critical decision-relevant features. More speciﬁcally, in these environments, persistent largescale scene scrolling is tightly entangled with local",
 "s at all three horizons, conﬁrming the successful integration of short-term precision and long-term consistency. Fig. 7. Comparison of ﬁnal episodic returns using diﬀerent"
+],
+"human": [],
+"n_part": []
+},
+"S095": {
+"metric": {
+"agent_score": true,
+"frame_quality": false,
+"prediction_accuracy": true,
+"controllability": false,
+"human_judgement": false
+},
+"base": {
+"model_free": [
+"MAPPO",
+"PPO",
+"QMIX"
+],
+"world_model": [
+"MAMBA"
+],
+"video_generator": [],
+"llm": [],
+"human_reference": []
+},
+"persist": [
+"port the representation-learning motivation behind AC-CPC: MACT’s observation predictions drift more slowly over longer imagined horizons. Acknowledgments",
+"the shared world-model training setup fixed wherever applicable. To minimize environment drift, we 13  Published in Transactions on Machine Learning Resea"
 ],
 "human": [],
 "n_part": []
@@ -1000,6 +1162,27 @@
 "human": [],
 "n_part": []
 },
+"S133": {
+"metric": {
+"agent_score": true,
+"frame_quality": false,
+"prediction_accuracy": false,
+"controllability": false,
+"human_judgement": false
+},
+"base": {
+"model_free": [
+"PPO"
+],
+"world_model": [],
+"video_generator": [],
+"llm": [],
+"human_reference": []
+},
+"persist": [],
+"human": [],
+"n_part": []
+},
 "S135": {
 "metric": {
 "agent_score": true,
@@ -1041,6 +1224,29 @@
 "world_model": [
 "SimPLe"
 ],
+"video_generator": [],
+"llm": [],
+"human_reference": []
+},
+"persist": [],
+"human": [],
+"n_part": []
+},
+"S145": {
+"metric": {
+"agent_score": true,
+"frame_quality": false,
+"prediction_accuracy": false,
+"controllability": false,
+"human_judgement": false
+},
+"base": {
+"model_free": [
+"MAPPO",
+"PPO",
+"SAC"
+],
+"world_model": [],
 "video_generator": [],
 "llm": [],
 "human_reference": []
@@ -1214,6 +1420,32 @@
 "human": [],
 "n_part": []
 },
+"S162": {
+"metric": {
+"agent_score": true,
+"frame_quality": false,
+"prediction_accuracy": true,
+"controllability": true,
+"human_judgement": false
+},
+"base": {
+"model_free": [
+"IQL",
+"MADDPG",
+"QMIX",
+"QPLEX"
+],
+"world_model": [
+"MAG"
+],
+"video_generator": [],
+"llm": [],
+"human_reference": []
+},
+"persist": [],
+"human": [],
+"n_part": []
+},
 "S166": {
 "metric": {
 "agent_score": false,
@@ -1288,6 +1520,30 @@
 "human_reference": [
 "superhuman"
 ]
+},
+"persist": [],
+"human": [],
+"n_part": []
+},
+"S179": {
+"metric": {
+"agent_score": true,
+"frame_quality": false,
+"prediction_accuracy": true,
+"controllability": false,
+"human_judgement": false
+},
+"base": {
+"model_free": [
+"MAPPO",
+"QMIX"
+],
+"world_model": [
+"MAMBA"
+],
+"video_generator": [],
+"llm": [],
+"human_reference": []
 },
 "persist": [],
 "human": [],
@@ -1489,6 +1745,25 @@
 "human": [],
 "n_part": []
 },
+"S213": {
+"metric": {
+"agent_score": true,
+"frame_quality": false,
+"prediction_accuracy": false,
+"controllability": false,
+"human_judgement": false
+},
+"base": {
+"model_free": [],
+"world_model": [],
+"video_generator": [],
+"llm": [],
+"human_reference": []
+},
+"persist": [],
+"human": [],
+"n_part": []
+},
 "S215": {
 "metric": {
 "agent_score": false,
@@ -1567,6 +1842,34 @@
 "persist": [
 "at when a world model  has been learned, it contains stable dynamics with no collapse  or drifting.  In a context of a simulated autonomous driving, our mo"
 ],
+"human": [],
+"n_part": []
+},
+"S225": {
+"metric": {
+"agent_score": false,
+"frame_quality": false,
+"prediction_accuracy": true,
+"controllability": false,
+"human_judgement": false
+},
+"base": {
+"model_free": [
+"CURL",
+"Rainbow",
+"SAC"
+],
+"world_model": [
+"MuZero",
+"SimPLe"
+],
+"video_generator": [],
+"llm": [],
+"human_reference": [
+"human performance"
+]
+},
+"persist": [],
 "human": [],
 "n_part": []
 },
@@ -1740,6 +2043,55 @@
 "SimPLe",
 "TWM",
 "World Models"
+],
+"video_generator": [],
+"llm": [],
+"human_reference": []
+},
+"persist": [],
+"human": [],
+"n_part": []
+},
+"S245": {
+"metric": {
+"agent_score": true,
+"frame_quality": false,
+"prediction_accuracy": true,
+"controllability": false,
+"human_judgement": false
+},
+"base": {
+"model_free": [
+"DQN",
+"PPO",
+"Rainbow"
+],
+"world_model": [],
+"video_generator": [],
+"llm": [],
+"human_reference": []
+},
+"persist": [],
+"human": [],
+"n_part": []
+},
+"S252": {
+"metric": {
+"agent_score": true,
+"frame_quality": false,
+"prediction_accuracy": false,
+"controllability": false,
+"human_judgement": false
+},
+"base": {
+"model_free": [],
+"world_model": [
+"DreamerV3",
+"Genie",
+"IRIS",
+"STORM",
+"SimPLe",
+"TWM"
 ],
 "video_generator": [],
 "llm": [],
@@ -2095,6 +2447,32 @@
 "human_reference": []
 },
 "persist": [],
+"human": [],
+"n_part": []
+},
+"S311": {
+"metric": {
+"agent_score": true,
+"frame_quality": false,
+"prediction_accuracy": true,
+"controllability": false,
+"human_judgement": false
+},
+"base": {
+"model_free": [],
+"world_model": [
+"Dreamer",
+"IRIS",
+"TD-MPC2",
+"TWISTER"
+],
+"video_generator": [],
+"llm": [],
+"human_reference": []
+},
+"persist": [
+"s. Second, the original TWISTER paper argues that transformer world-models better capture long-range temporal structure than recurrent variants, yet such high-c"
+],
 "human": [],
 "n_part": []
 },
@@ -2505,6 +2883,33 @@
 "human": [],
 "n_part": []
 },
+"S360": {
+"metric": {
+"agent_score": true,
+"frame_quality": false,
+"prediction_accuracy": false,
+"controllability": false,
+"human_judgement": false
+},
+"base": {
+"model_free": [
+"CURL",
+"DrQ",
+"SAC"
+],
+"world_model": [
+"Dreamer",
+"PlaNet",
+"TD-MPC"
+],
+"video_generator": [],
+"llm": [],
+"human_reference": []
+},
+"persist": [],
+"human": [],
+"n_part": []
+},
 "S363": {
 "metric": {
 "agent_score": false,
@@ -2519,6 +2924,30 @@
 "video_generator": [],
 "llm": [],
 "human_reference": []
+},
+"persist": [],
+"human": [],
+"n_part": []
+},
+"S366": {
+"metric": {
+"agent_score": false,
+"frame_quality": false,
+"prediction_accuracy": false,
+"controllability": false,
+"human_judgement": false
+},
+"base": {
+"model_free": [],
+"world_model": [
+"MuZero"
+],
+"video_generator": [],
+"llm": [],
+"human_reference": [
+"human performance",
+"superhuman"
+]
 },
 "persist": [],
 "human": [],
@@ -2702,6 +3131,39 @@
 "human": [],
 "n_part": []
 },
+"S389": {
+"metric": {
+"agent_score": true,
+"frame_quality": false,
+"prediction_accuracy": true,
+"controllability": false,
+"human_judgement": false
+},
+"base": {
+"model_free": [
+"PPO"
+],
+"world_model": [
+"DreamerV2",
+"DreamerV3",
+"IRIS",
+"TWM",
+"World Models"
+],
+"video_generator": [],
+"llm": [],
+"human_reference": [
+"Human Expert",
+"human expert",
+"superhuman"
+]
+},
+"persist": [
+"nt’s motion. All models can struggle to use the history to generate a consistent map when revisiting locations, however only M1 makes simple map errors in succe"
+],
+"human": [],
+"n_part": []
+},
 "S390": {
 "metric": {
 "agent_score": true,
@@ -2741,6 +3203,27 @@
 "and TWM41 integrate transformers, whereas R2I employs structured  state-space models for long-term memory50. TD-MPC243 learns deterministic dynamics to combine a pol",
 "s in Neural Information Processing Systems 29 (NeurIPS, 2016). 55.\t Machado, M. C. et al. Revisiting the arcade learning environment: evaluation protocols  and"
 ],
+"human": [],
+"n_part": []
+},
+"S391": {
+"metric": {
+"agent_score": false,
+"frame_quality": false,
+"prediction_accuracy": false,
+"controllability": false,
+"human_judgement": false
+},
+"base": {
+"model_free": [],
+"world_model": [
+"MuZero"
+],
+"video_generator": [],
+"llm": [],
+"human_reference": []
+},
+"persist": [],
 "human": [],
 "n_part": []
 },
@@ -2837,6 +3320,33 @@
 "human": [],
 "n_part": []
 },
+"S405": {
+"metric": {
+"agent_score": true,
+"frame_quality": false,
+"prediction_accuracy": false,
+"controllability": false,
+"human_judgement": false
+},
+"base": {
+"model_free": [
+"CURL",
+"DrQ"
+],
+"world_model": [
+"Dreamer",
+"DreamerV3",
+"IRIS",
+"TWISTER"
+],
+"video_generator": [],
+"llm": [],
+"human_reference": []
+},
+"persist": [],
+"human": [],
+"n_part": []
+},
 "S412": {
 "metric": {
 "agent_score": true,
@@ -2882,6 +3392,59 @@
 },
 "persist": [],
 "human": [],
+"n_part": []
+},
+"S421": {
+"metric": {
+"agent_score": true,
+"frame_quality": false,
+"prediction_accuracy": false,
+"controllability": false,
+"human_judgement": false
+},
+"base": {
+"model_free": [],
+"world_model": [
+"Dreamer",
+"DreamerV2",
+"DreamerV3",
+"MuZero",
+"PlaNet",
+"World Models"
+],
+"video_generator": [],
+"llm": [],
+"human_reference": []
+},
+"persist": [],
+"human": [],
+"n_part": []
+},
+"S425": {
+"metric": {
+"agent_score": true,
+"frame_quality": false,
+"prediction_accuracy": true,
+"controllability": false,
+"human_judgement": true
+},
+"base": {
+"model_free": [
+"A3C",
+"DQN",
+"PPO",
+"SAC",
+"TRPO"
+],
+"world_model": [],
+"video_generator": [],
+"llm": [],
+"human_reference": []
+},
+"persist": [],
+"human": [
+"al., 2014) represents a widely accepted paradigm in human decision-making research, where participants execute sequential actions to obtain color-coded tokens tha"
+],
 "n_part": []
 },
 "S431": {
@@ -3010,6 +3573,28 @@
 "human": [],
 "n_part": []
 },
+"S449": {
+"metric": {
+"agent_score": true,
+"frame_quality": false,
+"prediction_accuracy": true,
+"controllability": false,
+"human_judgement": false
+},
+"base": {
+"model_free": [],
+"world_model": [],
+"video_generator": [],
+"llm": [
+"Qwen",
+"Qwen3"
+],
+"human_reference": []
+},
+"persist": [],
+"human": [],
+"n_part": []
+},
 "S453": {
 "metric": {
 "agent_score": false,
@@ -3026,6 +3611,48 @@
 "video_generator": [],
 "llm": [],
 "human_reference": []
+},
+"persist": [],
+"human": [],
+"n_part": []
+},
+"S454": {
+"metric": {
+"agent_score": false,
+"frame_quality": true,
+"prediction_accuracy": false,
+"controllability": false,
+"human_judgement": false
+},
+"base": {
+"model_free": [],
+"world_model": [],
+"video_generator": [],
+"llm": [],
+"human_reference": []
+},
+"persist": [],
+"human": [],
+"n_part": []
+},
+"S455": {
+"metric": {
+"agent_score": true,
+"frame_quality": false,
+"prediction_accuracy": false,
+"controllability": false,
+"human_judgement": false
+},
+"base": {
+"model_free": [],
+"world_model": [
+"EfficientZero"
+],
+"video_generator": [],
+"llm": [],
+"human_reference": [
+"human level"
+]
 },
 "persist": [],
 "human": [],
@@ -3245,6 +3872,30 @@
 ],
 "world_model": [
 "DreamerV3"
+],
+"video_generator": [],
+"llm": [],
+"human_reference": []
+},
+"persist": [],
+"human": [],
+"n_part": []
+},
+"S488": {
+"metric": {
+"agent_score": false,
+"frame_quality": false,
+"prediction_accuracy": false,
+"controllability": false,
+"human_judgement": false
+},
+"base": {
+"model_free": [
+"A2C",
+"DQN"
+],
+"world_model": [
+"TreeQN"
 ],
 "video_generator": [],
 "llm": [],
