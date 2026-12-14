@@ -1,0 +1,156 @@
+corpus_id,model_family,prediction_space,domain,environments
+S138,CNN,P,ATARI,Atari (26 games)
+I036,CNN,P,ATARI,Atari
+I118,CNN,P,NAV3D,"Pac-Man, VizDoom"
+S394,CNN,P,BOARD,GVGAI games incl. Sokoban
+S338,MLP,S,TEXT,Home World text game
+S433,TRF,S,TEXT,Jericho text games
+S467,CNN,P,BOARD,"Deep Maze, Deep Line Wars"
+S478,RSSM,L,ATARI,Atari (55 games)
+S052,CNN,L,CTRL,"CartPole, DeepRTS, HalfCheetah"
+S260,MUZ,L,CTRL,"CartPole, LunarLander"
+S006,LLM,S,TEXT,Jericho text games
+S453,OTH,S,CTRL,colour-change causal simulator
+S366,MUZ,L,BOARD,"backgammon, 2048, Go"
+S027,MLP,S,NAV3D,"gridworlds, ViZDoom"
+S343,RSSM,L,CTRL,"BringBackShapes, DMC"
+I184,OTH,3D,REAL,"tennis video, Minecraft"
+S371,RSSM,L,CTRL,"DMC, Atari"
+S182,MLP,S,MULTI,SMAC
+S135,LAT,L,MULTI,"SMAC, toy MMDP"
+S470,PROG,C,TEXT,generated text games
+S460,LAT,L,CTRL,four-particle physics simulator
+S207,TRF,L,ATARI,Atari 100k
+S156,MUZ,L,BOARD,"MiniPacman, Chaser"
+S455,MUZ,L,ATARI,Atari 100k
+S111,TRF,L,ATARI,Atari 100k
+S226,TRF,P,ATARI,Atari 100k
+S346,TRF,P,PROC,"2D platformer videos, CoinRun"
+S075,RSSM,L,OPEN,"Crafter, RoboDesk, Shadow Hand, Earthmoving, DMC, Atari"
+S007,TRF,P,OPEN,Crafter
+S149,TRF,S,TEXT,MESSENGER
+S307,TRF,L,MULTI,"SMAC, MAMuJoCo"
+S359,DIF,P,ATARI,"Atari 100k, CS:GO"
+S038,MLP,S,CTRL,"DMC, Atari (MBPO, DreamerV2)"
+S225,TRF,L,ATARI,"Atari 100k, DMC"
+S239,SSM,L,PROC,Procgen
+S004,TRF,L,OPEN,Crafter
+S490,LLM,S,OTHER,character life-simulation game
+S150,SSM,L,ATARI,Atari 100k
+S299,PROG,C,ATARI,"Pong, Montezuma's Revenge"
+S390,RSSM,L,OPEN,"Atari, ProcGen, DMLab, DMC, Crafter, Minecraft (150+ tasks)"
+S224,CNN,L,DRIVE,"CARLA, DMC, 2D maze"
+I086,LLM,P,OTHER,anime life simulation
+S454,LLM,P,BOARD,2048
+S160,LLM,S,TEXT,"Game24, BlocksWorld, BabyAI"
+S328,RSSM,L,ATARI,"Atari 100k, DMC, Crafter"
+S298,LLM,S,TEXT,text games
+S162,CNN,L,MULTI,"SMAC, LBF, MAMuJoCo"
+S431,LLM,S,OPEN,"Mars, ALFWorld"
+S381,MUZ,L,ATARI,"Atari, DMC, VisualMatch"
+S147,DIF,P,NAV3D,"DOOM, Chrome Dino"
+S329,TRF,L,ATARI,"Atari 100k, DMC"
+S049,TRF,L,ATARI,Atari offline (15 games)
+S389,TRF,P,OPEN,Craftax-classic
+I195,OTH,3D,REAL,"Replica, UAV-Recon (NeRF scenes)"
+S444,RSSM,L,DRIVE,"MetaDrive, CARLA"
+A006,PROG,C,ATARI,"Pac-Man, River Raid"
+S092,SSM,L,ATARI,Atari 100k
+I019,MLP,S,CTRL,MuJoCo
+S095,TRF,L,MULTI,SMAC
+S066,TRF,L,ATARI,"Atari 100k, Pushblock 3D"
+S449,LLM,S,MULTI,StarCraft II
+S405,RSSM,L,DRIVE,"CARLA, DMC, Atari"
+S327,CNN,P,NAV3D,Unity room with objects
+S488,MUZ,L,ATARI,"Atari, Box Pushing"
+S342,CNN,P,ATARI,Atari (49 games)
+S306,MLP,S,CTRL,"Gym classic control, Atari"
+S037,MLP,S,CTRL,"MuJoCo (Reacher, pen, DClaw, DKitty)"
+I017,MLP,S,BOARD,MiniPacman
+S245,CNN,L,OTHER,"grid warehouse, Atari, DeepRTS, DeepLineWars"
+I097,CNN,L,DRIVE,CARLA
+S022,MLP,S,CTRL,MuJoCo HalfCheetah
+S107,MUZ,L,ATARI,"Atari, 9x9 Go, DMC"
+S396,MUZ,L,ATARI,Atari offline (RL Unplugged)
+S383,OTH,3D,NAV3D,ViZDoom
+S489,MLP,S,CTRL,"MuJoCo HalfCheetah, Ant"
+S320,TRF,S,DRIVE,"toy braking, CARLA"
+I011,RSSM,L,CTRL,DMC
+S439,RSSM,L,CTRL,"Ant maze, Pin Pad, DMC, Atari"
+S133,MLP,S,CTRL,"Frozen Lake, CartPole, Pendulum"
+S412,RSSM,L,ATARI,Atari (55 games)
+I010,MLP,S,DRIVE,CARLA
+S353,MUZ,P,BOARD,"Sokoban, Atari"
+S109,LLM,S,OPEN,Minecraft
+S354,RSSM,L,OPEN,"Crafter, DMC"
+S417,CNN,P,ATARI,Atari
+S029,DIF,S,REAL,"Minecraft, tennis broadcast video"
+S233,TRF,P,MULTI,SMAC
+S054,RSSM,L,TEXT,"HomeGrid, Messenger, VLN-CE, LangRoom"
+S023,LLM,S,MULTI,Overcooked
+S243,SSM,L,ATARI,Atari 100k
+S059,OTH,S,ATARI,"simplified Pong, Boxing"
+S273,MLP,S,MULTI,"MAMuJoCo, MPE"
+S242,CNN,P,PROC,Procgen
+S186,RSSM,L,OPEN,"HomeGrid, Crafter, Minecraft"
+S184,RSSM,L,MULTI,Gym-JSBSim air combat
+S473,LAT,L,PROC,"Procgen, grid navigation"
+S368,DIF,P,PROC,Procgen
+S479,RSSM,L,OPEN,"Crafter, MiniGrid"
+S360,LAT,L,CTRL,DMC
+S279,CNN,S,DRIVE,"highway-env, Pendulum"
+S213,LAT,L,MULTI,"matrix games, SMAC"
+S378,DIF,P,DRIVE,"CARLA, NAVSIM"
+S468,RSSM,L,OPEN,MineDojo
+S387,RSSM,L,OPEN,"MineDojo, CARLA"
+S363,MLP,L,CTRL,"Safety Gym, pole swing-up"
+S425,MLP,S,ATARI,"stochastic Pong, GridWorldLoCA"
+S145,LAT,S,DRIVE,Argoverse-based traffic simulation
+S166,TRF,P,PROC,RetroAct platformers
+S141,LAT,L,MULTI,"SMAC, Predator-Prey"
+S185,PROG,C,BOARD,Sokoban and three other grid games
+S106,MLP,S,CTRL,"Atari, MuJoCo"
+S179,RSSM,L,MULTI,SMAC
+S055,LAT,L,MULTI,"MPE, predator-prey, pursuit-evasion grid"
+S240,CNN,L,MULTI,"SMAC, SMACv2, MAMuJoCo, LBF"
+S392,CNN,L,DRIVE,Car Racing
+I100,LLM,S,BOARD,MiniGrid
+S254,MLP,L,DRIVE,"CARLA, DMC, Atari, Memory Maze"
+S082,DIF,P,PROC,"CoinRun, Ninja, Breakout, Battle Zone"
+S421,RSSM,S,BOARD,Sokoban
+I230,DIF,P,REAL,VR with hand and head tracking
+S356,LAT,S,NAV3D,VizDoom
+S466,CNN,P,NAV3D,DeepMind Lab mazes
+S158,SSM,L,NAV3D,"Memory Maze, BSuite, POPGym"
+S358,DIF,P,NAV3D,"Memory Maze, Minecraft"
+S261,DIF,P,ATARI,"Atari 100k, Crafter, ViZDoom"
+S071,SSM,L,BOARD,"MiniGrid Memory, Atari 100k"
+S400,DIF,P,OPEN,"Minecraft, RealEstate10K"
+S005,DIF,P,REAL,MiraData walkthroughs incl. game-style clips
+I196,LAT,L,NAV3D,Habitat VLN-CE
+S230,DIF,P,COMM,"Forza Horizon 5, Cyberpunk 2077"
+S131,DIF,P,REAL,"RealEstate10K, Tanks and Temples, Unreal Engine set"
+S171,DIF,P,NAV3D,"Memory Maze, Minecraft"
+S252,RSSM,L,ATARI,Atari 100k
+S124,MUZ,L,ATARI,Atari 100k
+S464,CNN,L,ATARI,Atari (36 games)
+S291,TRF,P,ATARI,Atari 100k
+S391,MUZ,L,BOARD,Einstein Wurfelt Nicht
+S308,TRF,P,COMM,Bleeding Edge gameplay
+S215,SSM,L,ATARI,Atari 100k
+S349,LAT,L,ATARI,Atari 100k
+S196,RSSM,L,CTRL,KnotGym rope simulator
+S341,OTH,S,ATARI,simplified Pong on neuromorphic chip
+S443,TRF,P,ATARI,Atari 100k offline
+S276,DIF,P,COMM,"CS:GO, DeepMind Lab"
+S216,CNN,L,OTHER,"Deep Warehouse, DeepRTS, Deep Line Wars, CartPole"
+I083,MLP,S,CTRL,"Gym control (CartPole, Lunar Lander)"
+S294,RSSM,L,ATARI,"Atari 100k, DMC"
+S176,RSSM,L,MULTI,"DeepRTS, MiniRTS, MicroRTS, StarCraft II"
+S046,OTH,S,DRIVE,SUMO/Flow mixed traffic
+S020,RSSM,L,CTRL,"MiniGrid, Atari, DMC"
+S061,RSSM,L,ATARI,MsPacman
+S311,TRF,L,ATARI,"Atari (20 games), DMC"
+S105,RSSM,L,ATARI,"Atari, Procgen CoinRun"
+S206,LAT,L,CTRL,"PointMaze, Wall"
+S319,PROG,C,BOARD,ARC-AGI-3 games
