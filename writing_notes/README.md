@@ -17,6 +17,8 @@ Notes for writing the review "Interactive World Models for Games and Virtual Env
 | `references.bib` | BibTeX for all 178 assessed studies; keys match the `\cite{}` keys in the notes |
 | `study_tags.csv` | Hand-assigned model family, prediction space, primary domain and environments for each included study |
 | `build_notes.py` | Rebuilds the generated parts |
+| `narration_proposal.md` / `.docx` | Proposed narration, opening case and section structure for the paper |
+| `coding/` | Extra coding for the narration (audience, model use, costs reported and compared, metrics, baselines, memory tests, human studies). See `coding/README.md` |
 
 ## How each category file is laid out
 

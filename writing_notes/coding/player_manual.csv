@@ -1,0 +1,21 @@
+corpus_id,persistence_test,longest_horizon,human_study,human_n,human_role,source
+S359,N,"1,000-step drift test (Atari); 4-frame history",N,,,screening note
+I230,N,visual drift after a few seconds; 12-frame chunks,Y,11,players,screening note
+S346,N,16-s training clips at 10 FPS,N,,,screening note and full text
+S171,Y,beyond the attention window on Memory Maze and Minecraft (length to check),N,,,screening note
+S230,N,about one hour of 720p generation,N,,,screening note
+I086,N,multi-turn episodes; 24 s per turn,Y,,raters,screening note (count to check)
+S392,N,15-step planning horizon,Y,,players,full text says real users (count to check)
+I195,N,,N,,,screening note
+S276,Y,move-and-return camera test (CS:GO and DeepMind Lab),N,,,screening note
+S490,N,open-ended turns; about 1 s per scene,Y,4,raters,full text: four annotators on 50 paired examples
+S029,N,,N,,,screening note
+S308,N,,N,,,screening note
+S358,Y,400-frame retrieval test; 192-frame baseline context,N,,,full text
+S166,N,short-horizon next-frame (delta-PSNR),N,,,screening note
+I118,Y,returns to visited places (Pac-Man and VizDoom),N,,,screening note (human study to check)
+S147,N,3-s clips after 5 to 10 min of generation; 64-frame (3.2 s) memory,Y,,raters,screening note (count to check)
+I184,N,,N,,,screening note
+S005,Y,forward and reversed camera paths,Y,20,raters,screening note
+S400,Y,100 frames generated from a 600-frame memory bank,N,,,full text
+S131,Y,561-frame clip-by-clip generation with revisits,N,,,full text

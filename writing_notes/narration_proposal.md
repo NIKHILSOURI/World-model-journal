@@ -1,0 +1,166 @@
+# Narration and structure proposal
+
+This is a proposal for discussion before we write any section. It borrows the arc of our XR review ("What Generative AI Brings to Extended Reality, and at What Cost"). That arc runs: a vision, one concrete case where the benefit and the cost appear at different points, a question that weighs the two, findings sections with claim-style titles, a Discussion that scores the vision, and a Conclusion that returns to the opening case. From the cybersickness review (Biswas et al., ACM CSUR 2024) it borrows a taxonomy figure per contribution and practical guidelines at the end. All numbers below come from our screening notes and need checking against the PDFs.
+
+## 1. The story in one paragraph
+
+Game worlds are built by hand, and agents that learn to play them need vast amounts of play. Learned world models promise to cut both. A model that has watched the game being played can predict what happens after any action. An agent can then practise inside the model instead of the game, and a person could in principle play the model itself. Our corpus shows that this promise splits in two:
+
+- **Training ground.** Most studies (135 of 155) use the world model as a training ground for an AI agent and judge it by the agent's score.
+- **Game engine.** A small group (20 of 155) uses it as an engine that a person plays and judges it by how the frames look over a few seconds.
+
+In both groups the benefit is counted in one currency and the cost is paid in another. The saving is counted in game time, and the cost is paid in compute, memory and waiting, which papers report far less often. Our review asks how close learned world models are to delivering what they promise, once what they simulate is weighed against what they cost.
+
+## 2. Opening case (the hook): two hours of play, days of GPU time
+
+Agreed by the team: the paper opens with the Atari case, and the Conclusion returns to it. It has the same three-step shape as the heritage example in the XR review (4 to 6 h by hand, 3 to 4 min generated, then 4 to 5 h of post-processing).
+
+1. **The old cost.** Model-free agents such as Rainbow and IQN were trained on 200M Atari frames per game \cite{hafner2021mastering}. At 60 frames per second, that is about 926 hours, or 38.6 days, of continuous play.
+2. **What the world model saves.** SimPLe learned 26 Atari games from 100k interactions, about two hours of play \cite{kaiser2020model}. Later world-model agents passed the human reference on mean score at the same budget: IRIS reached a mean human-normalized score (HNS) of 1.046 and STORM 1.223 \cite{micheli2023transformers,zhang2023storm}. Play time fell from weeks to hours.
+3. **Where the cost went.** The saved play time comes back as training compute. DIAMOND trains for about 2.9 days per game and seed on an RTX 4090 \cite{alonso2024diffusion}, and IRIS for about seven days \cite{micheli2023transformers}. A full 26-game evaluation with five seeds therefore needs months of GPU time. The benefit was counted in game interactions, and the cost appeared in GPU time. Only 29 of the 128 papers we have coded so far report their own training time, and 27 report both training time and hardware.
+
+The mismatch motivates the review. Section 7 turns it into a finding, and the Conclusion closes on it.
+
+Facts to check before writing:
+
+- **Frames or steps.** Confirm in the DreamerV2 paper that 200M counts frames, not agent steps. Atari agents usually repeat each action for four frames, so 100k interactions are 400k frames, about 1.85 h at 60 FPS.
+- **IRIS hardware.** Fill in the hardware behind "about seven days".
+- **Seed count.** Check the seed count before writing "months".
+- **The training-time count.** The figures 29 of 128 and 27 of 128 come from `coding/coding.csv`. They are lower bounds until the 27 papers without full text are coded and the team has spot-checked the calls.
+
+Use GameNGen in the Introduction only as the named example of a player-facing model, not as a second hook.
+
+## 3. The vision and what games demand of it
+
+Introduction, paragraph 3. The vision is a generative game engine: a learned model that responds to any player action, runs at play speed, remembers the world and keeps its rules. Games add demands beyond those of a video generator:
+
+- **Frame rate.** The output must keep pace with play (tens of frames per second, not seconds per frame).
+- **Responsiveness.** Every action must have a visible, correct effect.
+- **Persistence.** Changes the player makes must still be there later.
+- **Rules.** Physics and game logic must hold, not only look right.
+
+These four demands, plus "built with less manual work", become the rows of the vision table in the Discussion.
+
+## 4. Title and central question
+
+Working title options, in the style of the XR review:
+
+1. "What Learned World Models Simulate for Games, and at What Cost: A Systematic Review"
+2. "How Close Are World Models to Being Game Engines? A Systematic Review of Interactive World Models"
+3. "Interactive World Models for Games and Virtual Environments: What They Simulate, What They Remember, and What They Cost"
+
+Central question: how close are learned world models to delivering what they promise, a cheaper way to train game-playing agents and a learned engine that people can play, once what they simulate is weighed against what they cost?
+
+Group our existing RQs under the two halves, as in the XR review. This needs no new RQs.
+
+- **What world models simulate:** RQ1 (techniques), RQ2 (what is generated and how state persists), RQ3 (how they respond to actions).
+- **At what cost:** RQ4 (computational costs and performance), RQ5 (benefits: quality, controllability, realism, persistence, generalization).
+
+## 5. Section structure
+
+Each findings section opens with one framing paragraph, uses claim-style subsection titles, and ends with a Summary that answers its RQs and hands over to the next section.
+
+**1 Introduction**
+
+1. Manual game building and its cost, then procedural generation, then learned models.
+2. World models, with two named examples: GameNGen (player) and DreamerV3 (agent).
+3. The vision and its four demands.
+4. Reviews table: existing surveys grouped by lens, plus this review's angle.
+5. Opening case: two hours of play, days of GPU time (Atari).
+6. Central question.
+7. RQs in two groups.
+8. Roadmap and overview figure.
+
+**2 Review Method**
+
+PRISMA flow, criteria, search, screening and agreement, data extraction and coding, and the team rulings on borderline cases (`screening_bundle/fulltext_screening/README.md`).
+
+**3 Background and Corpus Overview**
+
+- **3.1 The interactive world model as a loop.** State and action go into the model, which predicts the next state. That prediction goes to an agent or a player, who chooses the next action. Define three codes used throughout:
+  - Audience: agent or player.
+  - Role: engine (the model produces what the actor sees) or helper (the real game still produces observations, and the model adds training data, plans or exploration signals). This plays the part of constituting versus enhancing in the XR review.
+  - Timing: during training, at decision time, or during play.
+- **3.2 Corpus overview.** Years (53 papers from 2025 and 25 from 2026), venues and domains.
+
+**4 How Learned Models Generate Worlds (RQ1, RQ2 content)**
+
+- 4.1 From frames to latents and back to frames: CNN and GAN predictors, then recurrent and transformer latents, then diffusion pixels.
+- 4.2 What is predicted: latents for agents, pixels for players, states and code for rules.
+- 4.3 Generated during training, rarely during play.
+- 4.4 Atari leads, and commercial games are rare (40 of 155 against 3 of 155).
+- 4.5 Summary.
+
+**5 How Worlds Respond to Actions (RQ3)**
+
+- 5.1 Agents act, players rarely do (135 against 20).
+- 5.2 From key presses to camera paths, text and latent actions.
+- 5.3 The model as engine or as helper: imagined training, search, exploration, hierarchy and language guidance.
+- 5.4 Responsive enough to play? Frame rate, latency and controllability.
+- 5.5 Summary.
+
+**6 How Worlds Remember (RQ2 state and persistence)**
+
+- 6.1 Where state lives: recurrent latents, long-context models, memory banks and maps, symbolic state.
+- 6.2 Seconds, not sessions: the horizons reported.
+- 6.3 What is tested as persistence: revisits, long-range reconstruction, memory benchmarks.
+- 6.4 Player changes rarely persist (WORLDMEM alone tests placed objects).
+- 6.5 Summary.
+
+**7 What It Costs and What It Returns (RQ4, RQ5)**
+
+- 7.1 Where the cost lies: data, training, inference and decision time. Include a table of what is reported against what is measured.
+- 7.2 Play time saved, GPU time spent: the opening case measured across the corpus. How many papers report training time and hardware, and how the saving in interactions compares with the compute spent.
+- 7.3 Benefits measured on the agent against benefits measured on the world, with the Atari 100k ledger.
+- 7.4 Players are rarely asked: 6 human studies and no playability study.
+- 7.5 Summary.
+
+**8 Discussion**
+
+- 8.1 Vision table (see Section 6 below): each demand scored as largely met, partly met, not yet met or unknown.
+- 8.2 Evidence centres on agents more than on players. Test explanations for this: benchmark culture, compute, data with action labels, venue mix.
+- 8.3 World models move cost from play time to GPU time. This echoes the opening case. Cost moves from interactions with the game to compute, and, for player-facing models, from hand-written engines and assets to gameplay data and accelerators.
+- 8.4 When a world model is worth its cost. Give decision questions for researchers and game developers, in the style of the cybersickness review's guidelines.
+- 8.5 Studies that would settle the open questions:
+  - persistence tests of player-made changes;
+  - interactive latency with its endpoints stated;
+  - costs reported with hardware;
+  - playability studies;
+  - comparison with the real engine.
+- 8.6 Risks: games built from scraped gameplay, hallucinated rules, and safety counted as negative rewards.
+- 8.7 Limitations and the choices behind this review.
+
+**9 Conclusion**
+
+Return to the Atari case: weeks of play cut to two hours, paid back in days of GPU time. Give the answer to the central question, and one suggestion for the field: report the compute alongside the interactions saved.
+
+## 6. Vision table skeleton (Section 8.1)
+
+| Part of the vision | Our first reading | Evidence so far | What would settle it |
+|---|---|---|---|
+| Responds to any player action | Partly met | Keyboard control of DOOM; camera paths; text; only 8 latent actions in Genie | Large action sets tested for correct effects |
+| Runs at play speed | Partly met | 20 FPS on one TPU (GameNGen); 16 FPS on eight A100s (The Matrix); 11 FPS with 1.4 s latency (VR); about 1 FPS (Genie) | FPS and latency on consumer hardware |
+| Remembers the world | Not yet met | 64-frame history (about 3.2 s) in GameNGen; one study tests placed objects | Revisit and change-persistence tests over minutes |
+| Keeps the game's rules | Partly met | Perfect 500-step Sokoban (Neural Game Engine); 2048 rule score 0.612; stochastic entities hard | Rule-violation rates over long play |
+| Less manual work to build | Unknown | Genie trained on 30k hours of video; no study compares effort with authoring | Data and effort to build against a hand-made engine |
+| Fun to play | Unknown | No playability study among the 155 | Player studies over full sessions |
+
+## 7. Coding needed to support this narration
+
+Status, 14 December 2026: started. 128 of the 155 papers are coded in `coding/coding.csv`, and 27 still need a PDF; `coding/README.md` lists them, with the method and first counts. Several claims above need these fields before we draft Sections 5 to 7. The XR review used 18 fields, and these are the ones this arc needs:
+
+- Audience: agent or player. A draft list exists in C2.
+- Role: engine or helper.
+- Timing: training, decision time or play time.
+- Costs reported, and costs measured: training time, parameters, data size, FPS or latency, hardware. Kept as two fields, reported and measured, because the XR review's main finding (145 papers reported costs against 21 that measured them) came from that split.
+- Benefit metric type: agent score, frame quality, controllability, consistency, human judgement.
+- Baseline type: model-free agent, other world model, the real game engine, or a human.
+- Longest horizon tested, and whether it is a persistence test.
+- Human study: yes or no, with the number of participants.
+
+## 8. Decisions for the team
+
+1. **Venue filter.** The XR review analysed only CORE A*/A/B and SJR Q1/Q2 venues (criterion I7). We have not applied one. Either add it, for consistency and stricter evidence, or state in the limitations why we kept all 155.
+2. **Opening case.** Decided: the Atari case (two hours of play, days of GPU time).
+3. **Title.** One of the options in Section 4.
+4. **Reviews table.** List the existing surveys by lens: model-based RL, video world models, generative game engines, machine-learned procedural content generation, and world models for driving or embodied AI. This needs a related-work search; the screening data does not cover it.

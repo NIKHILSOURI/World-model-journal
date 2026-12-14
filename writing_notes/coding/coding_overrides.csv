@@ -1,0 +1,111 @@
+corpus_id,field,value,reason
+I010,cost_hardware,Y,own simulations on RTX 2080S
+I097,cost_train_time,N,200 GPU-days figure belongs to Codevilla et al.
+I097,cost_hardware,N,hardware sentence is about prior work
+I097,cost_compute,N,GPU-days figure belongs to prior work
+S006,cost_params,Y,own models have 320M and 322M parameters
+S046,cost_hardware,Y,two RTX 4090 GPUs
+S046,cost_memory,Y,128 GB RAM
+S061,cost_train_time,Y,10M frames took about 57 to 60 hours
+S061,cost_hardware,Y,RTX 5090
+S061,cost_memory,Y,32 GB VRAM
+S061,cost_compared,Y,training time 4 to 6 percent above the baseline
+S071,cost_hardware,Y,single RTX 4090
+S092,cost_hardware,Y,training details state the hardware
+S092,cost_compute,Y,per-step FLOPs table
+S092,cost_compared,Y,13 percent of DreamerV3 parameters and 38 percent of its FLOPs
+S105,cost_train_time,Y,wall-clock table per method
+S105,cost_hardware,Y,single A40 or A100
+S105,cost_compared,Y,wall-clock time per method
+S124,cost_compared,Y,14.5x wall-clock speed-up over EfficientZero
+S138,cost_speed,N,60 FPS describes the data budget not model speed
+S171,cost_hardware,Y,8 L40 GPUs
+S171,cost_compute,Y,theoretical FLOPs per block
+S184,cost_hardware,Y,two RTX A4500
+S184,cost_memory,Y,128 GB RAM
+S216,cost_train_time,Y,model trains in 5 min on small problems
+S216,cost_compared,N,claims lower training time without numbers
+S224,cost_hardware,Y,RTX 3090
+S224,cost_memory,Y,GPU memory usage compared between models
+S224,cost_compared,Y,training time per epoch and GPU memory across models
+S261,cost_compute,Y,inference FLOPs comparison
+S299,cost_train_time,N,100 hours figure belongs to DIAMOND
+S306,cost_train_time,N,time figure belongs to prior work
+S346,cost_compute,Y,FLOPs scaling curves
+S390,cost_train_time,Y,1 GPU for 9 days on Minecraft diamonds
+S433,cost_params,Y,about 380M trainable parameters
+S443,cost_hardware,N,GPU-like is an architecture name
+S443,cost_params,Y,6M to 300M parameter sweep
+S444,cost_compared,N,comparison is about robustness not cost
+S466,cost_params,Y,13.8M parameters
+S490,cost_speed,Y,about one second latency per new scene
+S358,cost_speed,Y,inference time per frame measured against attention baselines
+S230,cost_speed,Y,16 FPS on eight A100 GPUs
+S147,cost_speed,Y,20 FPS on one TPU-v5
+I230,cost_speed,Y,11 FPS with 1.4 s latency
+I086,cost_speed,Y,24 s per turn
+S346,cost_hardware,Y,256 TPUv5p for the dynamics model
+S308,primary_benefit,loss scaling,scaling-law study judged by pre-training loss
+I196,cost_hardware,Y,single RTX 3090
+S059,cost_hardware,Y,dual-socket Xeon server
+S082,cost_hardware,N,TPU figures belong to Genie and GameNGen
+S111,cost_train_time,Y,4.3 hours per game on one RTX 3090
+S111,cost_hardware,Y,single RTX 3090
+S111,cost_compared,Y,training time set against earlier Atari 100k agents
+S158,cost_speed,Y,about 350 FPS throughput
+S158,cost_memory,Y,two 40 GB A100 GPUs
+S160,cost_compared,N,comparison concerns fine-tuning method not measured cost
+S196,cost_hardware,N,mentions CPUs for vectorised environments only
+S196,cost_compared,N,comparison concerns control loops not cost
+S206,cost_train_time,Y,training minutes per epoch table
+S206,cost_hardware,Y,16 H100 GPUs
+S207,cost_speed,Y,policy throughput in frames per second
+S215,cost_compared,Y,training time compared across sequence models
+S226,cost_train_time,N,2 hours refers to the interaction budget
+S230,cost_train_time,N,10 minutes refers to source clip length
+S230,cost_params,Y,2.7B parameters
+S243,cost_train_time,Y,about 14 hours per Atari game
+S243,cost_hardware,Y,A100 GPU
+S243,cost_compared,Y,training days set against TWM DreamerV3 and IRIS
+S260,cost_hardware,Y,GTX 1080 and RTX 2080 Ti
+S291,cost_train_time,Y,trains in under 12 hours
+S291,cost_compared,Y,15.4x imagination speed-up
+S298,cost_hardware,Y,8 A100 GPUs over 22.5 hours
+S320,cost_hardware,N,generic statement about GPU hardware
+S338,cost_compared,N,qualitative parameter claim
+S341,cost_train_time,Y,1.02 and 3.07 hours for 2000 games
+S341,cost_hardware,Y,server and DYNAP-SE1 boards listed
+S341,cost_speed,Y,18.4 ms per step
+S341,cost_energy,N,energy discussed as motivation and not measured
+S349,cost_train_time,Y,1.5 hours on one A100
+S378,cost_train_time,Y,about 14 days on 40 A100 GPUs
+S378,cost_hardware,Y,40 A100 GPUs
+S378,cost_speed,Y,two minutes to simulate a 4-second clip on one A100
+S439,cost_train_time,Y,under 24 hours per run
+S439,cost_hardware,Y,single V100
+S478,cost_params,Y,20M trainable parameters
+S489,cost_energy,N,energy appears only as a reward term
+S147,cost_train_time,N,95 hours refers to recorded gameplay of other work
+S147,cost_hardware,Y,128 TPU-v5e for training and one TPU-v5 for play
+S346,cost_train_time,N,hours refer to video data not compute
+S363,cost_train_time,N,matched an equation not a time
+S071,persistence_test,Y,long-range memory task against STORM and DreamerV3
+S071,longest_horizon,memory task with long-range dependency,full text
+S254,persistence_test,Y,MemoryMaze long-term memory and self-localisation
+S261,persistence_test,Y,ViZDoom revisit consistency test
+S381,persistence_test,Y,VisualMatch long-term memory tasks
+S215,persistence_test,Y,long-range sequence test of geometric consistency
+S378,human_study,Y,human preference study
+S378,human_n,15,15 participants
+S378,human_role,raters,preference judgements on generated samples
+S470,human_study,Y,two expert raters validated the automatic metric
+S470,human_n,2,two expert raters
+S470,human_role,raters,gold labels for 200 judgements
+S196,primary_benefit,agent score,benchmark judged by the success of agents using the world models
+I118,primary_benefit,agent score,agent trained in generated VizDoom scored 765 against the 750 solve threshold
+S242,cost_params,Y,about 8M parameters for the forward dynamics model
+S276,cost_compared,Y,refinement sampling doubles inference time
+S359,cost_compared,Y,fewer parameters and shorter training than IRIS (Appendix H)
+I086,human_n,20,20 participants with image or video generation experience
+S359,cost_speed,Y,CS:GO model runs at 10 Hz on an RTX 3090
+S147,human_n,10,10 raters judged 130 clips of 1.6 and 3.2 s

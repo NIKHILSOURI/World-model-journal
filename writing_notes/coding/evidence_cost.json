@@ -1,0 +1,1950 @@
+{
+"A006": {
+"T": [],
+"H": [],
+"P": [],
+"F": [],
+"M": [],
+"C": [],
+"E": [],
+"X": []
+},
+"I010": {
+"T": [],
+"H": [
+"Simulations are conducted on a computer with a CPU of intel i9-9900 K and a graphic card of Nvidia RTX 2080S."
+],
+"P": [],
+"F": [],
+"M": [],
+"C": [],
+"E": [],
+"X": [
+"In this regard, the comparable results shown in this section demonstrated the superiority of our algorithm, since it provides a considerable improvement in training speed compared to Vanilla-SAC without compromising the ultimate performance."
+]
+},
+"I017": {
+"T": [],
+"H": [],
+"P": [],
+"F": [],
+"M": [],
+"C": [],
+"E": [],
+"X": []
+},
+"I019": {
+"T": [],
+"H": [],
+"P": [],
+"F": [],
+"M": [],
+"C": [],
+"E": [],
+"X": []
+},
+"I036": {
+"T": [],
+"H": [],
+"P": [],
+"F": [],
+"M": [],
+"C": [],
+"E": [],
+"X": []
+},
+"I086": {
+"T": [],
+"H": [],
+"P": [],
+"F": [],
+"M": [],
+"C": [],
+"E": [],
+"X": []
+},
+"I097": {
+"T": [
+"For example, Codevilla et al. [38] collected more than 400 h of driving demonstrations from CARLA environment [28] using more than 200 GPU-days."
+],
+"H": [
+"For example, Codevilla et al. [38] collected more than 400 h of driving demonstrations from CARLA environment [28] using more than 200 GPU-days."
+],
+"P": [],
+"F": [],
+"M": [],
+"C": [
+"For example, Codevilla et al. [38] collected more than 400 h of driving demonstrations from CARLA environment [28] using more than 200 GPU-days."
+],
+"E": [],
+"X": []
+},
+"I100": {
+"T": [],
+"H": [],
+"P": [],
+"F": [],
+"M": [],
+"C": [],
+"E": [],
+"X": []
+},
+"I118": {
+"T": [],
+"H": [],
+"P": [],
+"F": [],
+"M": [],
+"C": [],
+"E": [],
+"X": []
+},
+"I184": {
+"T": [],
+"H": [],
+"P": [],
+"F": [],
+"M": [],
+"C": [],
+"E": [],
+"X": []
+},
+"I195": {
+"T": [],
+"H": [],
+"P": [],
+"F": [],
+"M": [],
+"C": [],
+"E": [],
+"X": []
+},
+"I196": {
+"T": [],
+"H": [
+"All experiments were conducted using PyTorch framework [58] on a single NVIDIA RTX 3090 GPU."
+],
+"P": [
+"In terms of parameter overhead, our CEM introduces only a marginal increase—adding 2.30M parameters compared to the base model’s 228.96M, accounting for merely 1.0% of the total model size."
+],
+"F": [],
+"M": [],
+"C": [],
+"E": [],
+"X": [
+"In terms of parameter overhead, our CEM introduces only a marginal increase—adding 2.30M parameters compared to the base model’s 228.96M, accounting for merely 1.0% of the total model size."
+]
+},
+"I230": {
+"T": [],
+"H": [
+"Finally, we distill our head- and handconditioned video generation model into a causal, real-time architecture, achieving 11 frames per second with a latency of 1.4 seconds on a remotely streamed H100.",
+"We achieve 11 FPS in real-time with 1.4 seconds of latency on a single H100 GPU.",
+"However, this latency is not fundamental to our approach and can be improved with better hardware, alternative distillation methods, and system optimization (e.g., we communicate with a remote GPU server rather than a local one)."
+],
+"P": [],
+"F": [
+"Finally, we distill our head- and handconditioned video generation model into a causal, real-time architecture, achieving 11 frames per second with a latency of 1.4 seconds on a remotely streamed H100.",
+"We achieve 11 FPS in real-time with 1.4 seconds of latency on a single H100 GPU."
+],
+"M": [],
+"C": [],
+"E": [],
+"X": []
+},
+"S004": {
+"T": [],
+"H": [
+"DreamerV3 M DreamerV3 XL -IRIS (ICML 2024) Human Experts EMERALD (Ours) 0% 20% 40% 60% 80% 34.9 39.6 42.5 50.5 58.1 Crafter Achievements Score (10M environment steps) Learn agent from reconstructed images Spatial and temporal world model state Temporal-only wo",
+"(2024), we also compare the number of collected Frames Per Second (FPS) using a single RTX 3090 GPU for training."
+],
+"P": [],
+"F": [],
+"M": [],
+"C": [],
+"E": [],
+"X": [
+"Concurrent approaches have proposed to use a Transformerbased world model to improve the hidden representations and memory capabilities compared to RNNs.",
+"Our method also benefits from reduced training time compared to ∆-IRIS and DreamerV3 XL."
+]
+},
+"S005": {
+"T": [],
+"H": [
+"We trained for 6,000 iterations with a learning rate of 2 × 10−5, using a mini-batch size of 8 and are conducted on eight NVIDIA-A100 GPUs."
+],
+"P": [],
+"F": [],
+"M": [],
+"C": [],
+"E": [],
+"X": [
+"The episodic memory is crucial in helping remember visual details from the past, including previously seen characters or objects. terms of PSNR, SSIM, and LPIPS compared to all baselines, owing to our memory mechanisms.",
+"Compared with the baselines, our results exhibit significantly higher consistency in static regions during scene revisits, thanks to the static memory mechanism."
+]
+},
+"S006": {
+"T": [
+"Our models are trained using a single NVIDIA GeForce RTX 3090 Ti GPU, taking between 3 and 5 hours per epoch."
+],
+"H": [
+"Our models are trained using a single NVIDIA GeForce RTX 3090 Ti GPU, taking between 3 and 5 hours per epoch."
+],
+"P": [
+"The overall parameters counts of the models are 320 million and 322 million, respectively, indicating a roughly ~15% reduction relative to Worldformer, which has 380 million parameters."
+],
+"F": [],
+"M": [],
+"C": [],
+"E": [],
+"X": []
+},
+"S007": {
+"T": [],
+"H": [
+"Our experiments run on a Nvidia A100 40GB GPU, with 5 seeds for all methods and ablations."
+],
+"P": [],
+"F": [],
+"M": [],
+"C": [],
+"E": [],
+"X": [
+"We compute FPS as the total number of environment frames collected divided by the training duration. ∆-IRIS outperforms DreamerV3 for larger frame budgets, and is 10x faster than IRIS (64 tokens)."
+]
+},
+"S020": {
+"T": [],
+"H": [],
+"P": [],
+"F": [],
+"M": [],
+"C": [],
+"E": [],
+"X": []
+},
+"S022": {
+"T": [],
+"H": [],
+"P": [],
+"F": [],
+"M": [],
+"C": [],
+"E": [],
+"X": []
+},
+"S027": {
+"T": [],
+"H": [
+"For the 3D environment, we use n = 5 iterations, k = 400 rollout trajectories and T = 60 time steps due to technical limitations regarding the capacity and of the used GPUs (the algorithm is running on a single Tesla v100 with 16 GB of VRAM)."
+],
+"P": [],
+"F": [],
+"M": [
+"For the 3D environment, we use n = 5 iterations, k = 400 rollout trajectories and T = 60 time steps due to technical limitations regarding the capacity and of the used GPUs (the algorithm is running on a single Tesla v100 with 16 GB of VRAM)."
+],
+"C": [],
+"E": [],
+"X": []
+},
+"S029": {
+"T": [],
+"H": [],
+"P": [],
+"F": [
+"We collect 7,112 video sequences in 1920 × 1080 px resolution and 25 fps starting from the videos in Menapace et al. [2022] for a total duration of 15.5 h.",
+"A total of 61 videos are collected in 1024 × 576 px resolution and 20 fps for a total duration of 1.21 h.",
+"We divide the test dataset into non-overlapping sequences of 16 frames sampled at 5 fps and 4 fps, respectively, for the Minecraft and Tennis datasets and make use of the synthesis or animation model to reconstruct them."
+],
+"M": [],
+"C": [],
+"E": [],
+"X": []
+},
+"S037": {
+"T": [],
+"H": [],
+"P": [],
+"F": [],
+"M": [],
+"C": [],
+"E": [],
+"X": []
+},
+"S038": {
+"T": [],
+"H": [
+"Table 8: Compute infrastructure CPU GPU Memory AMD EPYC 7452 RTX3090 ×8 288GB C Experimental results In this section, we will supplement more detailed experimental results not presented in the main text due to space limitation."
+],
+"P": [],
+"F": [],
+"M": [],
+"C": [],
+"E": [],
+"X": []
+},
+"S046": {
+"T": [],
+"H": [
+"All the experiments were conducted on a highperformance desktop computer running Ubuntu 20.04 equipped with an Intel Core i9-10980XE CPU, two NVIDIA GeForce RTX 4090 GPUs, and 128 GB of RAM."
+],
+"P": [],
+"F": [],
+"M": [
+"All the experiments were conducted on a highperformance desktop computer running Ubuntu 20.04 equipped with an Intel Core i9-10980XE CPU, two NVIDIA GeForce RTX 4090 GPUs, and 128 GB of RAM."
+],
+"C": [],
+"E": [],
+"X": [
+"Fig. 8a shows the training time required for our proposed method compared with several baseline methods."
+]
+},
+"S049": {
+"T": [
+"The whole training process took around 12 days on A100 GPUs. 1FICC only open-sourced the world model pretraining code without the agent fine-tuning code. 2Scaled-QL released the preliminary code which is not run-able out-of-the-box. 3  Published as a conferenc",
+"For this ablation study, we enable synthetic data in pretraining for JOWA-40M and train on 6 games for 1M steps, which takes 31 days."
+],
+"H": [
+"The whole training process took around 12 days on A100 GPUs. 1FICC only open-sourced the world model pretraining code without the agent fine-tuning code. 2Scaled-QL released the preliminary code which is not run-able out-of-the-box. 3  Published as a conferenc",
+"We pretrain all JOWA models on A100 GPUs for 1.75M steps."
+],
+"P": [
+"Experimental results indicate that our largest agent, with 150 million parameters, achieves 78.9% human-level performance on pretrained games using only 10% subsampled offline data, outperforming existing state-of-the-art large-scale offline RL baselines by 71",
+"We train three JOWA variants: JOWA-150M (150M parameters), JOWA-70M, and JOWA- 40M.",
+"We train MTBC models at 3 scales: 34M, 65M, 120M parameters.",
+"We train MGDT models at 2 scales: 40M and 200M parameters.",
+"We reproduce the largest Scaled-QL with 80M parameters using ResNet-101 network.",
+"For comparison of scaling trends, we establish 2 baselines: (i) MTBC scaled to 34M, 65M and 120M parameters.",
+"(ii) MGDT with 40M and 200M parameters.",
+"We scale JOWA by increasing the size of the transformer backbone and Q-values heads, resulting in 3 variants with 40M, 70M, and 150M parameters."
+],
+"F": [],
+"M": [],
+"C": [],
+"E": [],
+"X": [
+"Despite the constraints on the amount of data, JOWA achieves superior performance with comparable or fewer parameters than baselines.",
+"By default, we do not employ planning or synthetic data during pretraining due to the significant increase in training time (approximately 10× slower, extending training to months)."
+]
+},
+"S054": {
+"T": [],
+"H": [],
+"P": [
+"In Messenger and VLN- CE, where agents must generalize to synonyms and linguistic variations, we embed each sentence with T5-small (60M parameters) and use the last hidden layer representation for each token.",
+"Both baseline models are ∼10M parameters, and we did not find that these models benefit from scaling parameter count. 6  Under review as a conference paper at ICLR 2024 0 250K 500K Env Steps 0.5 0.0 0.5 1.0 Score Alternative Architectures Dynalang Sentence Emb"
+],
+"F": [],
+"M": [],
+"C": [],
+"E": [],
+"X": []
+},
+"S055": {
+"T": [],
+"H": [
+"General Training Protocol: To ensure the stability and reproducibility of training, all experiments are conducted on a unified computational setup featuring AMD Ryzen 7 5700G CPUs and NVIDIA  GeForce RTX 4090 GPUs."
+],
+"P": [],
+"F": [],
+"M": [],
+"C": [],
+"E": [],
+"X": []
+},
+"S059": {
+"T": [
+"To reproduce each training curve the computation time is 1 −2hours per realizations (10 realizations). 3 Results We considered a classical benchmark task for learning intelligent behavior from rewards [23]: winning Atari video games provided by the OpenAI Gym "
+],
+"H": [
+"Simulations were executed on a dual-socket server with eight-core Intel(R) Xeon(R) E5-2620 v4 CPU per socket."
+],
+"P": [],
+"F": [],
+"M": [],
+"C": [],
+"E": [],
+"X": []
+},
+"S061": {
+"T": [
+"Under this setup, training for 10 million frames took approximately 57–60 hours, providing a concrete benchmark for reproducibility."
+],
+"H": [
+"Both steps are computationally lightweight, involving only memory copy operations of small 64×64 binary matrices and occurring outside the GPU-critical path.",
+"All experiments were conducted on a desktop workstation equipped with an Intel Core i9 CPU (24 cores) and an NVIDIA RTX 5090 GPU with 32 GB of VRAM."
+],
+"P": [],
+"F": [],
+"M": [
+"All experiments were conducted on a desktop workstation equipped with an Intel Core i9 CPU (24 cores) and an NVIDIA RTX 5090 GPU with 32 GB of VRAM."
+],
+"C": [],
+"E": [],
+"X": [
+"Compared to the baseline, training time increased by only 4–6%, confirming that memory address reading is an efficient strategy for incorporating semantic information without significantly extending training duration.",
+"For example, adding the pellet channel—the one with the highest performance gain—only extended total training time by approximately two hours compared to the baseline, which is well within the bounds of a multi-day experiment."
+]
+},
+"S071": {
+"T": [],
+"H": [
+"Additionally, Mamba-2 exploits matrix multiplication during training for improved GPU efficiency.",
+"Evaluations are performed on a system wa single Nvidia RTX 4090 GPU and AMD EPYC 7742 CPU.",
+"Evaluations on a single Nvidia RTX 4090 GPU with an AMD EPYC 7742 CPU show that MWM runs 1.6× faster than STORM and 1.7× faster than DRAMA."
+],
+"P": [
+"For training efficiency, we use a compact 6.7M-parameter MWM model, the XS version of DreamerV3 with 8M parameters, 20M STORM model, and 7M DRAMA model.",
+"Then the normalized mean is computed as: normalized score = evaluated score −random score human score −random score We train a two-layer MWM model with 19.6M parameters, closely matching the 20M parameter size of STORM and significantly smaller than DreamerV3,"
+],
+"F": [],
+"M": [],
+"C": [],
+"E": [],
+"X": [
+"Restrictions apply.   the agent’s input, to provide meaningful information required for making the correct decision (turn). b) Discussion of the Results: We evaluate the performance of the proposed MWM compared to DRAMA, STORM, and DreamerV3 on the Minigrid me",
+"Then the normalized mean is computed as: normalized score = evaluated score −random score human score −random score We train a two-layer MWM model with 19.6M parameters, closely matching the 20M parameter size of STORM and significantly smaller than DreamerV3,"
+]
+},
+"S075": {
+"T": [],
+"H": [],
+"P": [],
+"F": [],
+"M": [],
+"C": [],
+"E": [],
+"X": []
+},
+"S082": {
+"T": [],
+"H": [
+"(2024) required 125k training steps on 256 TPUv5p cores (roughly equivalent to 226 NVIDIA A100 GPUs) to learn a relatively simple Platformer game simulator.",
+"(2024) consumed 700k steps with 128 TPU-v5e cores."
+],
+"P": [
+"For computationally efficiency, we utilize a compressed version of Open-Sora with 12 layers (approximately 280M parameters) instead of the original 1.1B model.",
+"Given that the original Open-Sora model comprises 1.1 billion parameters, which poses significant computational constraints for inference and downstream applications, we strategically initialized our model using only the first 12 layers of the Open-Sora archit"
+],
+"F": [],
+"M": [],
+"C": [],
+"E": [],
+"X": []
+},
+"S092": {
+"T": [],
+"H": [
+"Restrictions apply.   8 IEEE TRANSACTIONS ON SYSTEMS, MAN, AND CYBERNETICS: SYSTEMS TABLE I HYPERPARAMETERS SETTING 3) Training Details: All experiments were conducted using the PyTorch framework on a single NVIDIA RTX 4090D GPU.",
+"THE HIGHEST RETURNS AND THOSE WITHIN 5% OF THE HIGHEST RETURN ARE HIGHLIGHTED IN BOLD TABLE IV COMPARISON OF COMPUTATIONAL EFFICIENCY METRICS 2) Computational Eﬃciency Analysis: To verify that the performance gains of MF-TWM do not compromise eﬃciency, a compr"
+],
+"P": [],
+"F": [],
+"M": [],
+"C": [
+"MF-TWM maintains comparable parameter counts and total FLOPs to the single-architecture variants, occupying a balanced position.",
+"Compared with the single-branch architecture, the overall perstep FLOPs increase by merely 17%, wherein the ﬁltering operations account for a negligible ∼12.59 M.",
+"Compared with DreamerV3, MF-TWM demonstrates a distinct proﬁle, utilizing only ∼13% of the baseline parameters and ∼38% of the per-step FLOPs.",
+"Although DreamerV3’s massive size necessitates a lower training frequency, resulting in slightly lower total FLOPs, the advantage of MF-TWM remains clear: it leverages an extremely compact model to achieve superior training speeds and results through high-dens"
+],
+"E": [],
+"X": [
+"Compared with the single-branch architecture, the overall perstep FLOPs increase by merely 17%, wherein the ﬁltering operations account for a negligible ∼12.59 M.",
+"Compared with DreamerV3, MF-TWM demonstrates a distinct proﬁle, utilizing only ∼13% of the baseline parameters and ∼38% of the per-step FLOPs."
+]
+},
+"S105": {
+"T": [
+"Atari CL: ∼50 hours) TES-SAC 3 hours 17 hours Table C.5: Wall-clock time per method and setting. 36"
+],
+"H": [
+"Off-policy replay buffers can be used to train World Models and improve sample efficiency, often yielding substantially better data efficiency than purely model-free optimization. 3 Augmented Replay for RObust World models (ARROW) ARROW extends DreamerV3, whic",
+"All experiments were executed on a single NVIDIA A40 or A100 GPU (depending on availability)."
+],
+"P": [],
+"F": [],
+"M": [],
+"C": [],
+"E": [],
+"X": [
+"ARROW does not scale up the buffer when compared to DreamerV3, but instead splits the available memory and intelligently uses past experience."
+]
+},
+"S106": {
+"T": [],
+"H": [
+"Implementation details  In training Procedure Training Procedure, all  models were trained for 1 million environment steps  using  an  NVIDIA  RTX  3090  GPU."
+],
+"P": [],
+"F": [],
+"M": [],
+"C": [],
+"E": [],
+"X": []
+},
+"S107": {
+"T": [],
+"H": [],
+"P": [],
+"F": [],
+"M": [],
+"C": [],
+"E": [],
+"X": []
+},
+"S109": {
+"T": [],
+"H": [],
+"P": [
+"In our agent, each subgoal module corresponds to one set of adapters and only contains 9.5 million trainable parameters, approximately 2% of the 0.5 billion parameter VPT model."
+],
+"F": [],
+"M": [],
+"C": [],
+"E": [],
+"X": []
+},
+"S111": {
+"T": [
+"Moreover, training an agent with 1.85 hours of real-time interaction experience on a single NVIDIA GeForce RTX 3090 graphics card requires only 4.3 hours, showcasing improved efficiency compared to previous methodologies.",
+"Furthermore, training an agent with 1.85 hours of real-time interaction experience on a single NVIDIA GeForce RTX 3090 graphics card requires only 4.3 hours, demonstrating superior efficiency compared to previous methodologies.",
+"This constraint corresponds to 6  approximately 1.85 hours of real-time gameplay."
+],
+"H": [
+"Moreover, training an agent with 1.85 hours of real-time interaction experience on a single NVIDIA GeForce RTX 3090 graphics card requires only 4.3 hours, showcasing improved efficiency compared to previous methodologies.",
+"SimPLe TWM IRIS DreamerV3 STORM (ours) 0% 50% 100% 150% 33% 96% 104% 112% 127% Mean human normalized score SimPLe TWM IRIS DreamerV3 STORM (ours) 0% 20% 40% 60% 13% 51% 29% 49% 58% Median human normalized score SimPLe TWM IRIS DreamerV3 STORM (ours) 0 5 10 0.5",
+"The training frames per second (FPS) results on a single NVIDIA V100 GPU are extrapolated from other graphics cards for SimPLe, TWM, and IRIS, while DreamerV3 and STORM are directly evaluated.",
+"Furthermore, training an agent with 1.85 hours of real-time interaction experience on a single NVIDIA GeForce RTX 3090 graphics card requires only 4.3 hours, demonstrating superior efficiency compared to previous methodologies."
+],
+"P": [],
+"F": [],
+"M": [],
+"C": [],
+"E": [],
+"X": [
+"Moreover, training an agent with 1.85 hours of real-time interaction experience on a single NVIDIA GeForce RTX 3090 graphics card requires only 4.3 hours, showcasing improved efficiency compared to previous methodologies.",
+"Furthermore, training an agent with 1.85 hours of real-time interaction experience on a single NVIDIA GeForce RTX 3090 graphics card requires only 4.3 hours, demonstrating superior efficiency compared to previous methodologies."
+]
+},
+"S124": {
+"T": [
+"SpeedyZero maintains on-par sample efficiency compared with EfficientZero while achieving a 14.5× speedup in wall-clock time, leading to human-level performances on the Atari benchmark within 35 minutes using only 300k samples.",
+"We evaluate SpeedyZero on the Atari 100k benchmark (Kaiser et al., 2019), SpeedyZero achieves human-level performance with only 35 minutes of training and 300k samples.",
+"Compared with EfficientZero, which requires 8.5 hours of training, SpeedyZero retains a comparable sample efficiency while achieving a 14.5× speedup in wall-clock time.",
+"SpeedyZero masters Atari in 35 minutes with 300k samples, achieving 14.5× speed up and on-par sample efficiency compared with the state-of-the-art EfficientZero algorithm. • SpeedyZero adopts three system optimization techniques that significantly reduce train",
+"As a reference, EfficientZero uses a batch size of 256 and 120k training steps, taking over 8.5 hours to finish training under the same machine configuration used by the 35min experiments of SpeedyZero.",
+"Additionally, We perform experiments with 300k environment steps on two different clusters which allow SpeedyZero to finish training in 35 and 50 minutes.",
+"The 35min results of SpeedyZero with 300k environment steps are evaluated with 3 training seeds.",
+"The 50min results of SpeedyZero are evaluated with 16 training seeds.",
+"The training time of EfficientZero is evaluated under the same machine configuration of the 300k, 35 minutes experiment of SpeedyZero.",
+"With the highly optimized system design and algorithmic improvements combined, SpeedyZero achieves human-level performance on the Atari 100k benchmark with only 300k samples and 35 minutes of training.",
+"For the 35min experiments, the trainer node and the data node are both machines with 8 A100 80G GPUs (with NV-Switch), 128 CPU cores, and 1TB of RAM.",
+"For the 50min experiments, the trainer node and the data node both contain 8 A100 80G GPUs (without NV-Switch), 128 CPU cores, and 512GB of RAM and the 15 reanalysis nodes all contain 1 NVIDIA RTX 3090 GPUs, 128 CPU cores, and 512GB of RAM.",
+"The 0.5 hour and 1 hour results of SpeedyZero with 300k environment steps are evaluated with 3 training seeds.",
+"The training time of EfficientZero is evaluated under the same machine configuration of the 300k, 30 minutes experiment of SpeedyZero. 16"
+],
+"H": [
+"From the system perspective, SpeedyZero contains three major innovations for a much faster per-iteration training speed, including (1) a non-trivial partition over computation workload to reduce network communications, (2) applying shared memory queues for hig",
+"Data parallelism partitions an enormous dataset into small chunks computationally tractable on single machines (or GPUs) and assigns the chunks to different machines (or GPUs) in the training cluster.",
+"In our case, the model is small enough to fit onto a single GPU, while the sample batch is too large for efficient single GPU training.",
+"Therefore, we use distributed data parallel provided by PyTorch (Li et al., 2020) for multi-GPU training in SpeedyZero. 2  Published as a conference paper at ICLR 2023 (a) EfficientZero System Architecture (b) SpeedyZero System Architecture Figure 1: System Ar",
+"SpeedyZero has three main novelties in its architecture (Sec. 4.2): (1) modular design with non-trivial workload partition, (2) efficient on-node communication with shared memory, (3) data transfer optimizations that reduce CPU-GPU communication and overlap da",
+"Its successor MuZero (Schrittwieser et al., 2020) achieves astonishing results in the game of Go with thousands of TPUs.",
+"We also notice that a considerable amount of time is spent on CPU-GPU data transfer in the two components.",
+"Therefore, we reduce the CPU-GPU data transfer during batch reanalysis by storing all MCTS latent states on GPU.",
+"For priority refresh (Sec. 4.3), we store the observations in the replay buffer on GPU to avoid loading them every time the priorities are re-computed.",
+"These two optimizations help SpeedyZero better utilize GPU VRAM to reduce the latency on critical components.",
+"Moreover, on the trainer node, we also overlap batch loading with training by preloading the next batch into GPU. 4.3 ALGORITHM IMPROVEMENTS Unstable Model-Based Training: We empirically find that the predicted values may behave unstably, especially during the",
+"Distributed Data Parallel: We use Distributed Data Parallel provided by PyTorch (Li et al., 2020) to amortize batch size on multiple GPUs for faster training.",
+"(See A.6 for more details.) The main reason for the performance gap is the non-uniform speedup of different components on machines with faster GPUs.",
+"For the 35min experiments, the trainer node and the data node are both machines with 8 A100 80G GPUs (with NV-Switch), 128 CPU cores, and 1TB of RAM.",
+"There are 9 reanalysis nodes, each of which contains 4 A100 80G GPUs (with NV-Switch), 64 CPU cores, and 512GB of RAM.",
+"For the 50min experiments, the trainer node and the data node both contain 8 A100 80G GPUs (without NV-Switch), 128 CPU cores, and 512GB of RAM and the 15 reanalysis nodes all contain 1 NVIDIA RTX 3090 GPUs, 128 CPU cores, and 512GB of RAM.",
+"On the reanalysis node, data loaders sample batches based on previously computed priorities and reformat the batches for ease of GPU reanalysis.",
+"The separation of data loading and reanalyzing decouples CPU workload with GPU workload, improving resource utilization.",
+"The main reason for the performance gap between these experiments is the non-uniform speedup of different components on machines with faster GPUs."
+],
+"P": [],
+"F": [],
+"M": [
+"There are 9 reanalysis nodes, each of which contains 4 A100 80G GPUs (with NV-Switch), 64 CPU cores, and 512GB of RAM.",
+"For the 50min experiments, the trainer node and the data node both contain 8 A100 80G GPUs (without NV-Switch), 128 CPU cores, and 512GB of RAM and the 15 reanalysis nodes all contain 1 NVIDIA RTX 3090 GPUs, 128 CPU cores, and 512GB of RAM."
+],
+"C": [],
+"E": [],
+"X": [
+"SpeedyZero maintains on-par sample efficiency compared with EfficientZero while achieving a 14.5× speedup in wall-clock time, leading to human-level performances on the Atari benchmark within 35 minutes using only 300k samples.",
+"Compared with EfficientZero, which requires 8.5 hours of training, SpeedyZero retains a comparable sample efficiency while achieving a 14.5× speedup in wall-clock time.",
+"SpeedyZero masters Atari in 35 minutes with 300k samples, achieving 14.5× speed up and on-par sample efficiency compared with the state-of-the-art EfficientZero algorithm. • SpeedyZero adopts three system optimization techniques that significantly reduce train",
+"Compared with EfficientZero, which uses 8.5 hours on each game, SpeedyZero achieves 10× speedup.",
+"Compared with previous RL methods, SpeedyZero achieves human-level performance and performs best on 9 out of 26 games with 10× shorter training time.",
+"Compared with previous RL methods, SpeedyZero achieves human-level performance and performs best on 12 out of 26 games with 10× shorter training time."
+]
+},
+"S131": {
+"T": [
+"UCM is trained with AdamW [Loshchilov and Hutter 2017] (learning rate 3 × 10−6) for 30K iterations on 8 NVIDIA-A100 GPUs (batch size 8, ∼4 days)."
+],
+"H": [
+"UCM is trained with AdamW [Loshchilov and Hutter 2017] (learning rate 3 × 10−6) for 30K iterations on 8 NVIDIA-A100 GPUs (batch size 8, ∼4 days)."
+],
+"P": [],
+"F": [],
+"M": [],
+"C": [],
+"E": [],
+"X": []
+},
+"S135": {
+"T": [],
+"H": [
+"We use a single Nvidia A100 GPU and 256 CPU cores for each training run."
+],
+"P": [],
+"F": [],
+"M": [],
+"C": [],
+"E": [],
+"X": []
+},
+"S138": {
+"T": [],
+"H": [],
+"P": [],
+"F": [
+"This is equivalent to 409, 600 frames from the Atari game (114 minutes at 60 FPS)."
+],
+"M": [],
+"C": [],
+"E": [],
+"X": []
+},
+"S147": {
+"T": [
+"More recent version of their work also included a high-res simulation of Counter-Strike, trained on 95 hours of human game play recording."
+],
+"H": [
+"GameNGen runs at 20 frames per second on a single TPU and remains stable over extended multi-minute play sessions.",
+"Our key contribution is a demonstration that a complex video game (DOOM) can be simulated by a neural network in real time with high quality on a single TPU.",
+"On our hardware configuration (a single TPU-v5), a single denoiser step and an evaluation of the auto-encoder both takes 10ms.",
+"It is trained on CPU using the Stable Baselines 3 infras- 5  Published as a conference paper at ICLR 2025 tructure (Raffin et al., 2021).",
+"We train using 128 TPU-v5e devices with data parallelization.",
+"GameNGen runs at 20 or 50 FPS2 on a TPUv5.",
+"While film productions uses computationally intensive ray tracing (Shirley & Morley, 2008), game engines prioritize speed (30-60 FPS) with optimized polygon rasterization via GPUs."
+],
+"P": [],
+"F": [
+"GameNGen runs at 20 frames per second on a single TPU and remains stable over extended multi-minute play sessions.",
+"Figure 1: A human player is playing DOOM on GameNGen at 20 FPS.",
+"If we ran our model with a single denoiser step, the minimum total latency possible in our setup would therefore be 20ms per frame, or 50 frames per second.",
+"Steps PSNR ↑ LPIPS ↓ D 31.10 ± 0.098 0.208 ± 0.002 1 25.47 ± 0.098 0.255 ± 0.002 2 31.91 ± 0.104 0.205 ± 0.002 4 32.58 ± 0.108 0.198 ± 0.002 8 32.55 ± 0.110 0.196 ± 0.002 16 32.44 ± 0.110 0.196 ± 0.002 32 32.32 ± 0.110 0.196 ± 0.002 64 32.19 ± 0.110 0.197 ± 0.",
+"Distillation does help substantially there (allowing us to reach 50 FPS as above), but still comes at a some cost to simulation quality, so we opt to use the 4-step version without distillation for our method (see Appendix A.6). 4 EXPERIMENTAL SETUP 4.1 AGENT ",
+"We introduced GameNGen, and demonstrated that high-quality real-time gameplay at 20 frames per second is possible on a neural model.",
+"A.6 REDUCING INFERENCE STEPS We evaluated the performance of a GameNGen model with varying amounts of sampling steps when generating 2048 frames using teacher-forced trajectories on 35FPS data (the maximal sampling rate allowed by ViZDoom, lower than the maxim",
+"With distillation we are able to significantly improve the quality of a 1-step model (see “D” in Table 1), enabling running the game at 50FPS, albeit with a small impact to quality. 21  Published as a conference paper at ICLR 2025 A.7 AGENT VS RANDOM POLICY Fi",
+"While film productions uses computationally intensive ray tracing (Shirley & Morley, 2008), game engines prioritize speed (30-60 FPS) with optimized polygon rasterization via GPUs."
+],
+"M": [],
+"C": [],
+"E": [],
+"X": [
+"Other advantages of this new paradigm 2Faster than the original game DOOM ran on the some of the authors’ 80386 machines at the time! 10  Published as a conference paper at ICLR 2025 include strong guarantees on frame rates and memory footprints.",
+"With distillation we are able to significantly improve the quality of a 1-step model (see “D” in Table 1), enabling running the game at 50FPS, albeit with a small impact to quality. 21  Published as a conference paper at ICLR 2025 A.7 AGENT VS RANDOM POLICY Fi"
+]
+},
+"S149": {
+"T": [],
+"H": [],
+"P": [],
+"F": [],
+"M": [],
+"C": [],
+"E": [],
+"X": []
+},
+"S150": {
+"T": [],
+"H": [],
+"P": [],
+"F": [],
+"M": [],
+"C": [],
+"E": [],
+"X": []
+},
+"S156": {
+"T": [],
+"H": [],
+"P": [],
+"F": [],
+"M": [],
+"C": [],
+"E": [],
+"X": []
+},
+"S158": {
+"T": [],
+"H": [
+"Please note that due to S4D’s reliance on convolution mode, it is incapable of managing multiple episodes within a sequence. 36  Published as a conference paper at ICLR 2024 T DETAILED RESULTS IN MEMORY MAZE Env Score Human Normalized Oracle Normalized Steps W",
+"The system achieves a total throughput of approximately 350 frames per second (FPS), leveraging two NVIDIA A100 GPUs with 40GB of memory, along with 40 environment workers.",
+"Additionally, we interleave training with environment sampling where the rollout worker lives on one of the two training GPUs. 0 5 10 Wall time, days 0 10 20 30 Return MemoryMaze-9x9 0 5 10 Wall time, days 0 20 40 MemoryMaze-11x11 0 5 10 15 Wall time, days 0 2",
+"Throughout the training period, Dreamer consistently requires equal or greater wall time compared to R2I, as its superior speed allows it to accumulate more environment steps within the same timeframe, as depicted in Fig 5. 0 10 20 A100 days 0 10 20 30 Return "
+],
+"P": [],
+"F": [
+"The system achieves a total throughput of approximately 350 frames per second (FPS), leveraging two NVIDIA A100 GPUs with 40GB of memory, along with 40 environment workers."
+],
+"M": [
+"The system achieves a total throughput of approximately 350 frames per second (FPS), leveraging two NVIDIA A100 GPUs with 40GB of memory, along with 40 environment workers."
+],
+"C": [],
+"E": [],
+"X": [
+"Due to its enhanced computational efficiency, R2I was trained during a fewer number of days compared to Dreamer, as illustrated in Figure 26. 8  Published as a conference paper at ICLR 2024 4.3 ASSESSING THE GENERALITY OF R2I IN NON-MEMORY DOMAINS 0 200k 400k ",
+"Throughout the training period, Dreamer consistently requires equal or greater wall time compared to R2I, as its superior speed allows it to accumulate more environment steps within the same timeframe, as depicted in Fig 5. 0 10 20 A100 days 0 10 20 30 Return "
+]
+},
+"S160": {
+"T": [],
+"H": [],
+"P": [],
+"F": [],
+"M": [],
+"C": [],
+"E": [],
+"X": [
+"Compared with the full parameter fine-tuning and the LoRA, this method only requires the pre-trained embedding to encode the data in the query dataset and the memory once, and the number of trainable parameters is even significantly less than LoRA."
+]
+},
+"S166": {
+"T": [],
+"H": [
+"Optimizer Hyperparameters We train the Tokenizer on 8 A100 GPUs for 72k iterations, with batch size 112 and patch size 4, on a dataset of all 483 environments (50 sessions per environment obtained with a random agent).",
+"Dynamics module is trained with batch size 80 on 8 A100 GPUs for 185k iterations on Platformers-200 (GenieRedux-G-200), and fine-tuned for 80k iterations on Platformers-50 (GenieRedux-G-50), batch size 160."
+],
+"P": [
+"Meanwhile, GenieRedux-G has \\sim 180M total parameters: Tokenizer (100M) and Dynamics (80M).",
+"Three configurations were tested: (1) a small U-Net with feature channel dimensions [64,128,256,512] and approximately 31 million parameters, trained on 16,000 images (12,000 for training and 4,000 for testing), achieving a test loss of 0.0081;",
+"(2) the same small U-Net trained on a larger dataset of 50,000 images (45,000 for training and 5,000 for testing), achieving a test loss of 0.0047; and (3) a larger U-Net with feature channel dimensions [128,256,512,1024] and 124 million parameters, trained on"
+],
+"F": [],
+"M": [],
+"C": [],
+"E": [],
+"X": []
+},
+"S171": {
+"T": [],
+"H": [
+"Comparison of computational  resource requirements among diﬀerent RNN  block types. “Time” denotes the duration  of a single training step for an RAD model  (same DiT) with the sp eciﬁed RNN type,  while “Params” indicates the total number  of parameters in th",
+"All reported results are obtained from experiments on the Minecraft dataset, conducted using 8 NVIDIA L40 GPUs and a batch size of 3."
+],
+"P": [],
+"F": [],
+"M": [],
+"C": [
+"Aspect LSTM Mamba (SSM) TTT  Computation (FLOPs)O(BHWL(dh + h^2))O(BHWL(dh + h2))O(BHWL\\,dn)O(BHWL dn) O(BHWL(d^2 + C))O(BHWL(d2 + C)) Parameter count O(h(d+h))O(h(d + h)) O(dn) + O(d^2)O(dn) + O(d2) (if projected)O(d^2)O(d2) Training Memory O(BHWLh)O(BHWLh) O",
+"Theoretical FLOPs analysis of one forward pass in the prop osed two-stage pipeline.",
+"Component Formula FLOPs Fraction  Stage 1 (RNN) L(BN)Tn_{\\rm layers}\\,8D^2L(BN)T nlayers 8D2 5.1\\times10^{13}5.1 × 1013 35.7%  Stage 1 (Attention)L\\!\\left(4(BT)ND^2+2(BT)N^2D\\right)L 4(BT )ND2 + 2(BT )N2D 2.5\\times10^{13}2.5 × 1013 17.5%  Stage 2 (Diﬀusion) \\b"
+],
+"E": [],
+"X": [
+"Although the performance advantage is veriﬁed, we found that there are still limits of the current method: the additional RNN blocks introduce noticeable computational overhead compared to standard diﬀusion models, which leads to increased training and inferen"
+]
+},
+"S176": {
+"T": [
+"Additionally, we limit the training of model-based approaches to run on 2080 TI for a maximum of 16 hours  to highlight eﬃciency.",
+"Note that the model-based approaches  have a training budget of 16 hours, and model-free algorithms have 24 hours."
+],
+"H": [
+"The columns  describe the following from left to right: (1) Number of experiments performed, (2) Average hours of CPU time  per experiment, (3) Average hours of GPU time per experiment, (4) Total CPU time for all experiments, (5) Total  CPU time for all experi",
+"The reason for better utilization  is that model-based RL algorithms better saturate the GPUs when training using the dynamics model. 6."
+],
+"P": [],
+"F": [],
+"M": [],
+"C": [],
+"E": [
+"This also raises sustainability concerns due to increased  CO2 emissions.",
+"Machine Learning,  particularly RL, is known for its high computational costs, which can lead to signiﬁcant climate impact due to carbon emissions from  extensive computational resources [40].",
+"Key challenges include safe learning without a priori knowledge [17,9], achieving sample eﬃciency [36], and managing  the high carbon emission footprint associated with extensive computational demands [18].",
+"Challenge Real World RTS Game Reward Sparsity Climate actions rewarded years later [18] Actions rewarded at game end [34] Partial Observability Uncertainty in autonomous driving [35] “Fog of War” in games [26] High Dimensionality High-resolution data in medica",
+"This evaluation includes baseline performance  metrics and an extensive assessment of the carbon emissions associated with each algorithm. 3.",
+"This evaluation focuses on both  performance and safety in complex environments and examines S-ORACLE’s adaptability and environmental footprint, measured in  energy consumption and carbon emissions, following Henderson et al.’s guidelines [18].",
+"Granmo Table 10 This work contributed 55.08 kg of CO2eq to the atmosphere, and used 1377.0 kWh of electricity.",
+"The columns  describe the following from left to right: (1) Number of experiments performed, (2) Average hours of CPU time  per experiment, (3) Average hours of GPU time per experiment, (4) Total CPU time for all experiments, (5) Total  CPU time for all experi",
+"Tot. kWh 𝐶𝑂2 𝑘𝑔 A2C 41 13.53 21.41 554.73 877.81 233.04 9.32 DQN 41 11.71 20.22 480.11 829.02 219.02 8.76 RAINBOW 41 19.24 15.74 788.84 645.34 180.66 7.23 IMPALA 41 15.55 14.55 637.55 596.55 164.76 6.59 PPO 45 16.22 19.22 729.90 864.90 234.11 9.36 DVAE 45 14.3",
+"For this reason, we have thoroughly evaluated  our model through the lens of sustainability, that is, how much power draw our model takes to train.",
+"Unfortunately, we  could not ﬁnd any model that reports CO2 emissions, but we hope that our work serves as a good baseline for future work in safe  model-based RL."
+],
+"X": []
+},
+"S182": {
+"T": [],
+"H": [],
+"P": [],
+"F": [],
+"M": [],
+"C": [],
+"E": [],
+"X": []
+},
+"S184": {
+"T": [],
+"H": [
+"Simulations were conducted using 36 parallel environments, with  each of the 18 CPUs running two environments, on a computer workstation equipped with dual Intel® Xeon® 40-core processors, 128 GB of  RAM, and two NVIDIA RTX A4500 graphics processing units (GPU"
+],
+"P": [],
+"F": [],
+"M": [
+"Simulations were conducted using 36 parallel environments, with  each of the 18 CPUs running two environments, on a computer workstation equipped with dual Intel® Xeon® 40-core processors, 128 GB of  RAM, and two NVIDIA RTX A4500 graphics processing units (GPU"
+],
+"C": [],
+"E": [],
+"X": [
+"When compared with state-of-the-art (SOTA) methods, our  method demonstrates a 40-fold improvement in training speed, and the  reward has increased to 50."
+]
+},
+"S185": {
+"T": [],
+"H": [],
+"P": [],
+"F": [],
+"M": [],
+"C": [],
+"E": [],
+"X": []
+},
+"S186": {
+"T": [],
+"H": [],
+"P": [],
+"F": [],
+"M": [],
+"C": [],
+"E": [],
+"X": []
+},
+"S196": {
+"T": [],
+"H": [
+"This includes following the standard Gymnasium API [Towers et al., 2024] and supporting vectorized environments on multiple CPUs.",
+"The first is simulator capacity, including improving simulation fidelity (e.g., to improve scaling to a high number of crossings and longer ropes), and throughput (e.g., currently 20 environment steps per second on a single CPU after applying frame skip) by mo"
+],
+"P": [],
+"F": [],
+"M": [],
+"C": [],
+"E": [],
+"X": [
+"They differ in the control loop (open versus closed) and whether memory is retained for future queries: (a) open mode: the VLM produces a sequence of actions in one shot, given the initial observation o0, including images of both current cm 0 and goal cg confi"
+]
+},
+"S206": {
+"T": [],
+"H": [
+"Hyperparameter WM WM-L WM-V data W 3 3 3 f 5 - resolution 224 224 256 optimization lr 5e-4 - start_weight_decay 1e-7 - final_weight_decay 1e-6 - - AdamW β1 0.9 - - AdamW β2 0.995 - clip_grad 1 - architecture patch_size 14 - 16 pred_depth 6 - pred_embed_dim 384",
+"This means that the model, when 27  Published in Transactions on Machine Learning Research (05/2026) Table 6: Model-specific training times in minutes per epoch on 16 H100 80 GB GPUs for Maze and Wall, on 32 H100 GPUs for Push-T and Metaworld."
+],
+"P": [],
+"F": [
+"Moreover, we sample the DROID dataset (natively at 30 fps) at 4 fps, so a training slice of W + 1 = 8 frames already spans over 2 seconds of video, covering most occlusion events in the dataset.",
+"To allow for zero-shot transfer from DROID to Robocasa, we perform 5 times action repeat of the actions outputted by our DROID model, since we trained on DROID sampled at 4 fps and the control frequency of Robocasa is 20 Hz."
+],
+"M": [],
+"C": [],
+"E": [],
+"X": []
+},
+"S207": {
+"T": [
+"An NVIDIA GeForce RTX 3090 requires 12-13 hours for the same amount of training and evaluation.",
+"When using a vanilla transformer, which does not use the memory mechanism of the Transformer-XL architecture (Dai et al., 2019), the runtime is roughly 15.5 hours on an NVIDIA A100 GPU, i.e., 1.5 times higher.",
+"This suggests that our method could potentially outperform previous methods with shorter training, which would take less than 23.3 hours."
+],
+"H": [
+"An NVIDIA GeForce RTX 3090 requires 12-13 hours for the same amount of training and evaluation.",
+"When using a vanilla transformer, which does not use the memory mechanism of the Transformer-XL architecture (Dai et al., 2019), the runtime is roughly 15.5 hours on an NVIDIA A100 GPU, i.e., 1.5 times higher.",
+"All runtimes are measured on a single NVIDIA P100 GPU.",
+"The throughputs were measured on an NVIDIA A100 GPU and are given in (approximate) samples per second: • World model training: 16,800 samples/s • World model imagination (Transformer-XL): 39,000 samples/s • World model imagination (vanilla): 19,900 samples/s •",
+"We measured the (approximate) frames per second on a CPU (since the batch size is 1)."
+],
+"P": [],
+"F": [
+"Conditioning the policy on [z, h] is about 3 times slower than z, since the transformer is required: • Policy conditioned on z: 653 frames/s • Policy conditioned on [z, h]: 213 frames/s A.2 DERIVATION OF BALANCED CROSS-ENTROPY LOSS Hafner et al."
+],
+"M": [],
+"C": [],
+"E": [],
+"X": [
+"In Table 2 we have shown that our method 15  Published as a conference paper at ICLR 2023 Table 3: Approximate runtime (i.e., training and evaluation time for a single run) of our method compared with previous methods that also evaluate on the Atari 100k bench"
+]
+},
+"S215": {
+"T": [],
+"H": [
+"Unlike Mamba, which computes SSMs as a recurrence, Mamba-2 approaches the sequence transformation problem through matrix multiplication, which is more GPU-efficient: yt = C⊺ t Ht yt = t X i=0 C⊺ t At:iBixi (2) where At:i is AtAt−1 . . .",
+"Specialised blocks handle causal attention over short ranges and hidden state transformations, enabling efficient GPU computation. 2.3 Behaviour Policy Learning The behaviour policy is trained within the ‘imagination’, an autoregressive process driven by the s",
+"Experiments were conducted on a consumer-grade laptop with an NVIDIA RTX 2000 Ada Mobile GPU, ensuring practical relevance to resource-constrained settings."
+],
+"P": [
+"Despite utilising an extra-small world model (7M parameters, referred to as the XS model), Drama achieves performance comparable to IRIS and TWM.",
+"Furthermore, our novel sampling method effectively mitigates suboptimality during the early stages of training, contributing to a lightweight world model (only 7 million trainable parameters) that is accessible and trainable on standard hardware.",
+"This figure compares the performance of DramaXS (10 million parameters) and DreamerV3XS (12 million parameters) on the Atari100k benchmark."
+],
+"F": [],
+"M": [],
+"C": [],
+"E": [],
+"X": [
+"Results show that, Mamba and Mamba-2 achieve equivalent low error and short training time in both sequence lengths compared to other methods.",
+"Notably, R2I leverages advanced SSMs to enhance long-term memory and credit assignment in MBRL, achieving SOTA performance in memory-intensive tasks, though it exhibits slightly weaker overall performance compared to DreamerV3 [Samsami et al., 2024]. 5 Conclus"
+]
+},
+"S216": {
+"T": [
+"For simpler problems, such as grid-warehouses of size 5 × 5 and CartPole, the compute was enough to train the model in 5 min, but for larger environments, this time grew exponentially."
+],
+"H": [
+"Andersen et al. two NVIDIA 2080 RTX TI GPU cards that, if tuned properly, can operate at approximately 26.9 TFLOPS."
+],
+"P": [],
+"F": [],
+"M": [],
+"C": [],
+"E": [],
+"X": [
+"Our algorithm reduces training time and depends less on data sampled from the real environment compared to model-free methods.  48 P.-A."
+]
+},
+"S224": {
+"T": [],
+"H": [
+"Hardware and Software  All the experiments are performed on the workstation with  an NVISA RTX 3090 GPU, 64GB of RAM, and an Intel Core  i9 CPU.",
+"Training Time per Epoch across Models  2) Computational  Efficiency:  The  second  graph  represents GPU Memory Usage between the models."
+],
+"P": [],
+"F": [],
+"M": [
+"Hardware and Software  All the experiments are performed on the workstation with  an NVISA RTX 3090 GPU, 64GB of RAM, and an Intel Core  i9 CPU."
+],
+"C": [],
+"E": [],
+"X": []
+},
+"S226": {
+"T": [
+"This constraint is roughly equivalent to 2 hours of human gameplay."
+],
+"H": [],
+"P": [],
+"F": [],
+"M": [],
+"C": [],
+"E": [],
+"X": []
+},
+"S230": {
+"T": [
+"Annotation Methods The original data from GameData Platform typically has a duration of around 10 minutes, which is excessively long for training The Matrix."
+],
+"H": [
+"It uses CheatEngine to capture in-game status from CPU memory and filter out unsatisfactory frames, such as those with stuck characters or irregular movements.",
+"For sequences exceeding 25,200 frames in length, we used the Deepspeed Ulysses sequence parallelism strategy [23], distributing the sequence across 8 GPUs to manage memory and computational demands effectively."
+],
+"P": [
+"The model is light and consists of 2.7B parameters. • At the core of The Matrix is a novel diffusion technique, the Shift-Window Denoising Process Model (Swin- DPM), enabling pre-trained DiT models [30] to extrapolate seamlessly for smooth, continuous, and inf"
+],
+"F": [
+"With speeds of up to 16 FPS, the system supports real-time interactivity and demonstrates zero-shot generalization, translating virtual game environments to real-world contexts where collecting continuous movement data is often infeasible.",
+"The result is an infinitehorizon, high-resolution (720p) simulation that supports real-time (8 - 16 FPS) interactive exploration across diverse landscapes, including deserts, grasslands, water terrains, and urban settings.",
+"For example, state-of-the-art 2D platformer game generator Genie [3] runs as slow as 1 FPS.",
+"Our work advances the state-of-the-art of world models in the following aspects: • Infinite Video Generation: The Matrix generates consistent, infinitely long video sequences using a streaming, auto-regressive approach. • High-Quality Rendering: The Matrix del",
+"Component Scene #Params Inference Speed FVD↓ FID↓ CLIP↑ Move-LPIPS↓ Move-PSNR↑ DiT Backbone - 2.3B 48 frames / 34 Seconds 1016.30 318.10 0.30 - - + Warmup Cyberpunk 2077 2.3B 64 frames / 34 Seconds 1429.45 183.24 0.28 0.125 27.80 DROID 2.3B 48 frames / 34 Seco",
+"This integration results in a 10 - 20× acceleration in inference speed, reaching a rendering rate of 8 - 16 FPS. 3.2.",
+"After collection, the data is segmented into 6-second clips of continuous scenes and captioned using GPT- 4o [22], resulting in a dataset of 750k labeled samples and 1.2 million unlabeled samples, all with 60 FPS.",
+"As reported in Tab. 2, this integration highlights The Matrix’s real-time rendering capability, with a slight trade-off in visual quality and minimal loss in control precision, while significantly improving rendering speed from 0.8 FPS to 8 - 16 FPS. 4.3.",
+"Operating at 8 - 16 FPS, it enables continuous, interactive simulations across diverse terrains, bridging the gap between virtual and real-world applications.",
+"During preprocessing, all video inputs were resized to a resolution of 1280 × 720 pixels and set to 16 FPS.",
+"All collected videos have a duration of approximately 6 seconds, recorded at 60 FPS."
+],
+"M": [],
+"C": [],
+"E": [],
+"X": []
+},
+"S233": {
+"T": [],
+"H": [],
+"P": [],
+"F": [],
+"M": [],
+"C": [],
+"E": [],
+"X": []
+},
+"S239": {
+"T": [],
+"H": [],
+"P": [],
+"F": [],
+"M": [],
+"C": [],
+"E": [],
+"X": []
+},
+"S240": {
+"T": [],
+"H": [],
+"P": [],
+"F": [],
+"M": [],
+"C": [],
+"E": [],
+"X": []
+},
+"S242": {
+"T": [],
+"H": [],
+"P": [
+"(2020), and U-Net (Ronneberger et al., 2015) based on a ResNet backbone (He et al., 2016) with approximately 8M parameters for the FDM."
+],
+"F": [],
+"M": [],
+"C": [],
+"E": [],
+"X": []
+},
+"S243": {
+"T": [
+"For training on a single Atari game for 100k steps, TWM takes roughly 0.8 days on a A100 GPU, while DreamerV3 takes 0.5 days and IRIS takes 7 days.",
+"Hieros takes roughly 14 hours ≈0.6 days and is thus significantly faster than IRIS while being on par with DreamerV3 and TWM."
+],
+"H": [
+"For training on a single Atari game for 100k steps, TWM takes roughly 0.8 days on a A100 GPU, while DreamerV3 takes 0.5 days and IRIS takes 7 days."
+],
+"P": [],
+"F": [],
+"M": [],
+"C": [],
+"E": [],
+"X": [
+"Hieros takes roughly 14 hours ≈0.6 days and is thus significantly faster than IRIS while being on par with DreamerV3 and TWM."
+]
+},
+"S254": {
+"T": [],
+"H": [],
+"P": [],
+"F": [],
+"M": [],
+"C": [],
+"E": [],
+"X": []
+},
+"S260": {
+"T": [],
+"H": [
+"Training took place on NVIDIA GeForce GTX 1080 and NVIDIA GeForce RTX 2080 Ti GPUs."
+],
+"P": [],
+"F": [],
+"M": [],
+"C": [],
+"E": [],
+"X": []
+},
+"S261": {
+"T": [],
+"H": [
+"We also express our sincere appreciation to NVIDIA Corporation and the NVIDIA AI Technology Center (NVAITC) for the donation of GPUs and access to the Taipei-1 supercomputer.",
+"Profiling performed using a Nvidia RTX 4090 with default hyperparameters."
+],
+"P": [],
+"F": [],
+"M": [],
+"C": [
+"REM Architecture MiniGrid-MemoryS7 MiniGrid-MemoryS9 Crafter REM Inference FLOPs Transformer 0.980 0.978 10.2 ± 0.8 263.484M Mamba 0.981 0.982 11.5 ± 0.9 213.307M D.8.4 Transformer-based Recurrent Embedding Module To investigate the efficacy of Mamba compared ",
+"From a computational perspective, the REM inference FLOPs comparison reveals that Mamba requires 213.307M FLOPs compared to Transformer’s 263.484M FLOPs, representing approximately 19% lower computational cost attributed to its linear time complexity."
+],
+"E": [],
+"X": [
+"The results reveal that EDELINE significantly outperforms all baselines with 25% higher returns than DreamerV3 XL despite the utilization of 18× fewer parameters.",
+"The solid lines represent the mean performance over three seeds, with shaded regions indicating standard deviation. 6.4 ViZDoom Experiments To evaluate EDELINE’s memory retention and imagination consistency in more challenging scenarios, we conduct experiments",
+"Furthermore, the authors extend their gratitude to the National Center for High-Performance Computing for providing the necessary computational and storage resources. 10  D.7 Training Time Profile We performed detailed training time profiling of EDELINE to eva",
+"REM Architecture MiniGrid-MemoryS7 MiniGrid-MemoryS9 Crafter REM Inference FLOPs Transformer 0.980 0.978 10.2 ± 0.8 263.484M Mamba 0.981 0.982 11.5 ± 0.9 213.307M D.8.4 Transformer-based Recurrent Embedding Module To investigate the efficacy of Mamba compared ",
+"From a computational perspective, the REM inference FLOPs comparison reveals that Mamba requires 213.307M FLOPs compared to Transformer’s 263.484M FLOPs, representing approximately 19% lower computational cost attributed to its linear time complexity."
+]
+},
+"S273": {
+"T": [],
+"H": [],
+"P": [],
+"F": [],
+"M": [],
+"C": [],
+"E": [],
+"X": []
+},
+"S276": {
+"T": [],
+"H": [],
+"P": [],
+"F": [],
+"M": [],
+"C": [],
+"E": [],
+"X": [
+"Refinement Sampling Although refinement sampling (Sec. 4.4) doubles the inference time, it consistently improves world stability across all methods, as shown in the rows of Refinement ((d)-(f), (j)-(l)) compared to Base ((a)- (c), (g)-(i))."
+]
+},
+"S279": {
+"T": [],
+"H": [
+"We test the algorithm on the consumer-grade graphics card RTX3060 and the high-speed computing card A100 and found no obvious difference.",
+"Method Highway SUMO Pendulum Lunar lander Mean Final Mean Final Mean Final Mean Final backbone+CEA (ours) 29.6 51.5 −994.3 −185.5 -667.8 -197.8 -157.1 −94.3 backbone+CEA+PER (ours) 25.7 41.5 -1090.3 -245.4 -615.2 -172.5 -239.7 -238.4 backbone+PER 22.2 9.8 -120"
+],
+"P": [],
+"F": [],
+"M": [],
+"C": [],
+"E": [],
+"X": []
+},
+"S291": {
+"T": [
+"REM attains superhuman performance on 12 out of 26 games of the Atari 100K benchmark, while training in less than 12 hours.",
+"POP leads to a 15.4x speed-up at imagination and trains in under 12 hours, while outperforming prior TBWMs. 2."
+],
+"H": [
+"For benchmarking agents run times, we used a workstation with an Nvidia RTX 4090 GPU.",
+"The rest of our experiments were conducted on Nvidia V100 GPUs."
+],
+"P": [],
+"F": [],
+"M": [],
+"C": [],
+"E": [],
+"X": [
+"POP leads to a 15.4x speed-up at imagination and trains in under 12 hours, while outperforming prior TBWMs. 2.",
+"STORM has a significantly smaller 2-layer Transformer compared to the 10-layer models of TWM and IRIS, demonstrating drastically reduced training times and improved agent performance. 5."
+]
+},
+"S294": {
+"T": [],
+"H": [],
+"P": [],
+"F": [],
+"M": [],
+"C": [],
+"E": [],
+"X": [
+"Reducing the number of model parameters can prevent overﬁtting but can decrease performance compared to the right amount of training steps with more parameters.",
+"Our experiments are designed to demonstrate the following: • The UTD ratio can be automatically adjusted using our DUTD approach • DUTD generally increases performance (up to 300% on Atari100k) by learning an improved world model compared to the default versio",
+"DUTD is compared to Dreamer with different choices for the IUTD rate. 4.2 INCREASED ROBUSTNESS WITH DUTD As DUTD dynamically adjusts the UTD ratio which allows to modify the training process online, we formed the hypothesis that with DUTD the underlying RL alg"
+]
+},
+"S298": {
+"T": [
+"Task Model RT-1 (Begin) RT-1-X RT-1 (15%) RT-1 (Converged) Open Drawer Real 0.0% 51.9% 70.4% 81.5% SIMPLER-VA 0.5% 6.9% 21.2% 27.0% SIMPLER-VM 0.0% 29.6% 46.3% 60.1% Base model 4.4% 18.8% 50.0% 48.9% RLVR-World 3.3% 33.3% 62.2% 62.2% Close Drawer Real 0.0% 74.",
+"The RLVR phase is conducted on 8× 80G A100 GPUs over 22.5 hours.",
+"Both SFT and RLVR are implemented using the verl framework8 [58]. 8https://github.com/volcengine/verl, following the Apache License. 24  Web page state prediction SFT is performed on 8× 40G A100 GPUs over 17 hours, while the RLVR training is conducted on 8× 80",
+"For single-step prediction, we pre-train the tokenizer using approximately 360 GPU hours.",
+"Transformer pre-training takes 530 GPU hours, and RLVR post-training for 200 steps requires 3.5 hours with 4× 40G A100 GPUs.",
+"For multi-step prediction, we pre-train the tokenizer with 480 GPU hours.",
+"Transformer pre-training takes 500 GPU hours, and RLVR post-training for 200 steps requires 10 hours with 4× 40G A100."
+],
+"H": [
+"Task Model RT-1 (Begin) RT-1-X RT-1 (15%) RT-1 (Converged) Open Drawer Real 0.0% 51.9% 70.4% 81.5% SIMPLER-VA 0.5% 6.9% 21.2% 27.0% SIMPLER-VM 0.0% 29.6% 46.3% 60.1% Base model 4.4% 18.8% 50.0% 48.9% RLVR-World 3.3% 33.3% 62.2% 62.2% Close Drawer Real 0.0% 74.",
+"The RLVR phase is conducted on 8× 80G A100 GPUs over 22.5 hours.",
+"Both SFT and RLVR are implemented using the verl framework8 [58]. 8https://github.com/volcengine/verl, following the Apache License. 24  Web page state prediction SFT is performed on 8× 40G A100 GPUs over 17 hours, while the RLVR training is conducted on 8× 80",
+"All experiments in this domain are conducted on a 40G A100 GPU cluster."
+],
+"P": [
+"We adopt the standard architecture of LLaMA [62], instantiated as smaller models with 138M parameters, matching GPT-2 small [50]."
+],
+"F": [],
+"M": [],
+"C": [
+"For single-step prediction, we pre-train the tokenizer using approximately 360 GPU hours.",
+"Transformer pre-training takes 530 GPU hours, and RLVR post-training for 200 steps requires 3.5 hours with 4× 40G A100 GPUs.",
+"For multi-step prediction, we pre-train the tokenizer with 480 GPU hours.",
+"Transformer pre-training takes 500 GPU hours, and RLVR post-training for 200 steps requires 10 hours with 4× 40G A100."
+],
+"E": [],
+"X": []
+},
+"S299": {
+"T": [
+"For example, Diamond [22] has failure modes such as imagining that the player can walk through a wall or teleport, even after training on almost 100 hours of observations."
+],
+"H": [],
+"P": [],
+"F": [],
+"M": [],
+"C": [],
+"E": [],
+"X": []
+},
+"S306": {
+"T": [
+"In [19], the authors presented a study to take full advantage of the scalability of distributed deep RL algorithms, which showed that by using Batch A3C algorithm [28] and 768 CPU cores, an Atari game agent can be trained in 21 min."
+],
+"H": [
+"Hence, inspired by parallel strategy, in [11], the authors proposed Asynchronous Advantage Actor-Critic (A3C), running on a single machine with a standard multi-core CPU, while achieving not only better results but also less time on Atari games, than the previ",
+"In [19], the authors presented a study to take full advantage of the scalability of distributed deep RL algorithms, which showed that by using Batch A3C algorithm [28] and 768 CPU cores, an Atari game agent can be trained in 21 min.",
+"We use the machine with 24 CPU cores to run experiments in this subsection.",
+"Since that in our proposed framework, both LDMs and LAMs are trained on GPUs, here we implement a GPUversion A3C, via moving the forward and backward process to GPU. \u0001 A3C-large."
+],
+"P": [],
+"F": [],
+"M": [],
+"C": [],
+"E": [],
+"X": []
+},
+"S307": {
+"T": [],
+"H": [],
+"P": [],
+"F": [],
+"M": [],
+"C": [],
+"E": [],
+"X": []
+},
+"S308": {
+"T": [],
+"H": [],
+"P": [
+"Our implementation tests both a ‘small’ (28M parameters, dz = 256) and ‘large’ (150M parameters, dz = 540) VQGAN – further details in Appendix A.",
+"Our implementation uses an Impalastyle (Espeholt et al., 2018) CNN with 0.6M parameters for embedding image observations. 3.3.",
+"Appendix Figure 15 visualizes the power law fits for the RT- 1 robotics dataset, confirming that this predictable scaling behavior is not specific to human behavior in video games, and also emerges on real-world robotics tasks with high-skill human operators. ",
+"Middle & right show the frontier fit estimating optimal model & dataset size respectively. 10 16 10 17 10 18 10 19 FLOPs 4 × 10 0 5 × 10 0 6 × 10 0 Loss 4M params 11M params 27M params 52M params 110M params 206M params Parametric fit 10 17 10 18 10 19 10 20 F",
+"Specifically we target three questions. • Q1: Why does BC-Token produce training curves that do not plateau, while WM-Token does, given an identical architecture and dataset? (Section 5.1) • Q2: Why does moving from BC-Token to BC-CNN resolve this issue? (Sect",
+"Models above 2M parameters do not saturate over the FLOPs range considered and coefficients can not be inferred using the frontier fit method. 10 15 10 16 10 17 10 18 FLOPs 3.6 × 10 0 3.8 × 10 0 4 × 10 0 4.2 × 10 0 Loss 3M params 10M params 26M params 51M para",
+"The power law coefficient for Noptimal also increases from 0.32 to 0.66 skewing towards scaling model size as opposed to dataset size when scaling up compute. 10 18 10 20 FLOPs 3 × 10 0 4 × 10 0 Loss 15M params 27M params 52M params 110M params 206M params 894",
+"Dense loss Sparse loss Sparse loss, super-classed Noptimal ∝C0.63, Doptimal ∝C0.37 Noptimal ∝C0.50, Doptimal ∝C0.50 Noptimal ∝C0.15, Doptimal ∝C85 10 13 10 15 FLOPs 2 × 10 0 3 × 10 0 Loss 3.81k params 8.75k params 0.06M params 0.11M params 0.28M params 1.08M p",
+"Model sizes are varied from 4k parameters to 17M parameters.",
+"BC-CNN Despite the same non-granular loss signal, why does switching architecture from BC-Token to BC-CNN makes the loss of similar model sizes plateau under a much smaller compute budget? Consider each architecture using a transformer with 1M parameters."
+],
+"F": [],
+"M": [],
+"C": [
+"(c) In BC with tokenized image observations (BC-Token), small models need a large FLOPs budget to saturate, making these scaling laws less clear cut.",
+"For WM-Token and BC- Token this is dz + da per observation & action pair, for BC-CNN this is one per observation & action pair. • Compute C, the number of floating point operations (FLOPs) used during training.",
+"For loss, this is defined as the minimal loss possible for a given FLOPs budget, Loptimal(C) = min s.t.",
+"We further define optimal model and dataset sizes as the configuration that produce this minimal loss given a FLOPs budget, Noptimal(C), Doptimal(C) = argmin N,D s.t.",
+"Coefficients can then be estimated straightforwardly through a line of best fit on a plot of FLOPs vs parameters or data for these efficient models.",
+"However, it requires training models past the point where they are the optimal configuration (seen on a loss-FLOPs plot as overlapping curves).",
+"We aim to train models until they have passed their compute efficient FLOPs budget.",
+"Appendix Figure 15 visualizes the power law fits for the RT- 1 robotics dataset, confirming that this predictable scaling behavior is not specific to human behavior in video games, and also emerges on real-world robotics tasks with high-skill human operators. ",
+"Middle & right show the frontier fit estimating optimal model & dataset size respectively. 10 16 10 17 10 18 10 19 FLOPs 4 × 10 0 5 × 10 0 6 × 10 0 Loss 4M params 11M params 27M params 52M params 110M params 206M params Parametric fit 10 17 10 18 10 19 10 20 F",
+"For a compute budget of 1018 and 1019 FLOPs we find that model sizes of 2M and 11M are compute-optimal for BC- Token-540 compared to 27M and 110M for WM-Token-540.",
+"Specifically we target three questions. • Q1: Why does BC-Token produce training curves that do not plateau, while WM-Token does, given an identical architecture and dataset? (Section 5.1) • Q2: Why does moving from BC-Token to BC-CNN resolve this issue? (Sect",
+"Models above 2M parameters do not saturate over the FLOPs range considered and coefficients can not be inferred using the frontier fit method. 10 15 10 16 10 17 10 18 FLOPs 3.6 × 10 0 3.8 × 10 0 4 × 10 0 4.2 × 10 0 Loss 3M params 10M params 26M params 51M para",
+"The power law coefficient for Noptimal also increases from 0.32 to 0.66 skewing towards scaling model size as opposed to dataset size when scaling up compute. 10 18 10 20 FLOPs 3 × 10 0 4 × 10 0 Loss 15M params 27M params 52M params 110M params 206M params 894",
+"Dense loss Sparse loss Sparse loss, super-classed Noptimal ∝C0.63, Doptimal ∝C0.37 Noptimal ∝C0.50, Doptimal ∝C0.50 Noptimal ∝C0.15, Doptimal ∝C85 10 13 10 15 FLOPs 2 × 10 0 3 × 10 0 Loss 3.81k params 8.75k params 0.06M params 0.11M params 0.28M params 1.08M p",
+"Hence, BC-Token uses around 556 times more compute in its action prediction (556×2×1M ≈1×109 FLOPs) than BC-CNN (1 × 2 × 1M ≈2 × 106 FLOPs)."
+],
+"E": [],
+"X": [
+"Coefficients can then be estimated straightforwardly through a line of best fit on a plot of FLOPs vs parameters or data for these efficient models.",
+"For a compute budget of 1018 and 1019 FLOPs we find that model sizes of 2M and 11M are compute-optimal for BC- Token-540 compared to 27M and 110M for WM-Token-540."
+]
+},
+"S319": {
+"T": [],
+"H": [],
+"P": [],
+"F": [],
+"M": [],
+"C": [],
+"E": [],
+"X": []
+},
+"S320": {
+"T": [],
+"H": [
+"Therefore, it is easy to run the candidate trajectory generation procedure previously described for all combinations of latent variables on modern GPU hardware."
+],
+"P": [],
+"F": [
+"For these experiments, we run the 0.9.11 version of CARLA at 5fps.",
+"Metric SPLT (Ours) BC DT(m) DT(t) TT IQL Autopilot Total score 68.5 ± 3.9 51.7 ± 8.7 63.4 ± 13.4 70.4 ± 4.8 55.7 ± 9.8 66.5 ± 8.5 70.1 Completion (%) 94.6 ± 7.7 95.3 ± 5.4 96.2 ± 5.4 97.5 ± 3.6 66.2 ± 12.4 100.0 ± 0.0 100.0 Collision (/km) 1.9 ± 0.5 4.6 ± 1.0 "
+],
+"M": [],
+"C": [],
+"E": [],
+"X": []
+},
+"S327": {
+"T": [],
+"H": [],
+"P": [],
+"F": [],
+"M": [],
+"C": [],
+"E": [],
+"X": []
+},
+"S328": {
+"T": [
+"Agents are restricted to 100k actions (equivalent to 400k frames or ∼1.85 hours of gameplay) for training before evaluation.",
+"Training DyMoDreamer on one Atari game for 100k steps took roughly 5.5 hours in our JAX implementation. 4 Ablation Studies Our experiments have shown incorporating dynamic modulators into the world model can greatly enhance the final outcomes."
+],
+"H": [
+"In our experiments, we use a machine with an NVIDIA 4090 graphics card with 8 CPU cores and 24 GB RAM."
+],
+"P": [],
+"F": [],
+"M": [
+"In our experiments, we use a machine with an NVIDIA 4090 graphics card with 8 CPU cores and 24 GB RAM."
+],
+"C": [],
+"E": [],
+"X": []
+},
+"S329": {
+"T": [],
+"H": [],
+"P": [],
+"F": [],
+"M": [],
+"C": [],
+"E": [],
+"X": []
+},
+"S338": {
+"T": [],
+"H": [],
+"P": [],
+"F": [],
+"M": [],
+"C": [],
+"E": [],
+"X": [
+"First, the factorized model has signiﬁcantly fewer parameters compared to a non-factorized transition model, making it highly sample efﬁcient."
+]
+},
+"S341": {
+"T": [
+"Training the agent network for 2000 games without a model network takes approximately 1.02 hours.",
+"Training the agent and model networks for 2000 games with both phases takes around 3.07 hours."
+],
+"H": [
+"The relevant specifications of the server and the DYNAP-SE1 boards are listed below: Server: • CPU: Intel(R) Core(TM) i7-6700K CPU @ 4.00GHz • RAM: 50 GB DYNAP-SE1 board: • 4 x DYNAP-SE chips (interconnectable, each has 4 cores with 256 neurons) • One single s"
+],
+"P": [],
+"F": [
+"Figure 3 (b) (top) illustrates the timing breakdown, showing a total of 18.4 ms per step to process a single frame and update the agent.",
+"No dreaming: The agent-only scenario using only awake learning takes 18.4 ms per step (8.4 ms for updating input, 10 ms for waiting), resulting in 1.84 s for one training game (100 frames)."
+],
+"M": [],
+"C": [],
+"E": [
+"Spike-driven processing, weight updates, and communication are particularly beneficial for reducing energy consumption on neuromorphic hardware [4].",
+"To minimize dynamic power consumption and achieve biophysically plausible behaviors, the analog neuron and synapse circuits in the DYNAP-SE operate in the sub-threshold domain.",
+"By combining the aforementioned sample efficiency of the MBRL approach and the compatibility with energy-efficient neuromorphic hardware implementations, we developed a hardware MBRL system that can run on-line in real-time, using an energy-efficient device wi",
+"The biologically-inspired approach we use, together with the computational advantages of our neuromorphic implementation, offers a promising direction for creating intelligent agents that can learn and adapt in real-world settings with limited data and power c",
+"By drawing inspiration from biological neural networks and leveraging the computational advantages of neuromorphic chips, we can develop intelligent agents that learn and adapt in real-world environments with limited data and power consumption."
+],
+"X": []
+},
+"S342": {
+"T": [],
+"H": [],
+"P": [],
+"F": [],
+"M": [],
+"C": [],
+"E": [],
+"X": []
+},
+"S343": {
+"T": [
+"Training time for DreamerV2, VSG and SVSG methods on the BBS environment for 2.5M environment steps are around 12, 11 and 10.5 hours, respectively.",
+"The model was implemented using Tensorﬂow Probabability (Dillon 8  et al., 2017) and trained on a single NVIDIA V100 GPU with 16GB memory in less than 6 hours.",
+"We trained the models for upto 50M environment steps which took around 2 days on a single NVIDIA A100 GPU for each seed."
+],
+"H": [
+"This also results in a lower memory footprint and enables predictions of thousands of trajectories in parallel on a single GPU.",
+"The model was implemented using Tensorﬂow Probabability (Dillon et al., 2017) and trained on a single NVIDIA V100 GPU with 16GB memory.",
+"The model was implemented using Tensorﬂow Probabability (Dillon 8  et al., 2017) and trained on a single NVIDIA V100 GPU with 16GB memory in less than 6 hours.",
+"(d) Did you include the total amount of compute and the type of resources used (e.g., type of GPUs, internal cluster, or cloud provider)? [Yes] We have mentioned about the GPUs and time taken to run on a single seed in the implementation details for each envir",
+"We trained the models for upto 50M environment steps which took around 2 days on a single NVIDIA A100 GPU for each seed."
+],
+"P": [],
+"F": [],
+"M": [
+"The model was implemented using Tensorﬂow Probabability (Dillon et al., 2017) and trained on a single NVIDIA V100 GPU with 16GB memory.",
+"The model was implemented using Tensorﬂow Probabability (Dillon 8  et al., 2017) and trained on a single NVIDIA V100 GPU with 16GB memory in less than 6 hours."
+],
+"C": [],
+"E": [],
+"X": [
+"A comprehensive empirical evaluation shows that VSG outperforms baselines on tasks requiring long-term memory. • Simple Variational Sparse Gating: We also propose Simple Variational Sparse Gating (SVSG) which has a purely stochastic state, and achieves competi",
+"In Appendix C, we mention the hyperparameters for the proposed methods- VSG and SVSG.",
+"Training time for DreamerV2, VSG and SVSG methods on the BBS environment for 2.5M environment steps are around 12, 11 and 10.5 hours, respectively.",
+"Upon observing the imagined rollouts, VSG and SVSG were demonstrated to have better memory at remembering the color and location of objects."
+]
+},
+"S346": {
+"T": [
+"Our approach, Genie, is trained from a large dataset of over 200,000 hours of publicly available Internet gaming videos and, despite training without action or text annotations, is controllable on a frame-by-frame basis via a learned latent action space (see T",
+"We train Genie on a filtered set of 30,000 hours of Internet gameplay videos from hundreds of 2D platformer games, producing a foundation world model for this setting."
+],
+"H": [
+"As a result, for our final model, we train a 10.1B dynamics model with a batch size of 512, for a total of 125k steps, using 256 TPUv5p.",
+"In order to mitigate this issue, we describe a smaller scale, fully reproducible example in Appendix F that can run on a single mid-range TPU (or GPU)."
+],
+"P": [
+"At 11B parameters, Genie can be considered a foundation world model.",
+"At 11B parameters, Genie exhibits properties typically seen in foundation models—it can take an unseen image as a prompt making it possible to create and play entirely imagined virtual worlds (e.g Figure 2).",
+"We provide a rigorous scaling analysis of our architecture with respect to both batch and model size, which we vary from 40M to 2.7B parameters.",
+"Training Details Our video tokenizer uses 200M parameters, a patch size of 4 and a codebook with embedding size 32 and 1024 unique codes, which we found to be the most effective given the trade-off between reconstruction quality of the tokenizer and downstream",
+"The latent action model has 300M parameters, a patch size of 16, and a codebook with embedding size 32 and 8 unique codes (latent actions).",
+"Scaling Model Size Given a fixed video tokenizer and action model architecture, we train a series of dynamics models ranging from 40M to 2.7B parameters.",
+"When combined with the tokenizer and action model this brings the total to 10.7B parameters, trained on 942B tokens, which we refer to as the Genie model."
+],
+"F": [
+"We construct the Platformers dataset by filtering publicly available videos for keywords relating to platformers, yielding 55M 16s video clips at 10FPS, with 160x90 resolution.",
+"Finally, Genie currently operates around 1FPS and requires future advances to achieve an efficient frame rate for interaction."
+],
+"M": [],
+"C": [
+"Hence, interpreting the mapping of latent actions is akin to learning the buttons on a new controller. 5  Genie: Generative Interactive Environments 1018 1019 1020 1021 1022 Compute (FLOPs) 2 × 10 3 3 × 10 3 4 × 10 3 Training Loss 41M 96M 192M 404M 811M 1.6B 2"
+],
+"E": [],
+"X": [
+"Table 3 | Tokenizer architecture ablation: Our ST-ViViT architecture results in the best performing tokenizer. #Params Memory FVD (↓) Δ𝑡PSNR(↑) ViT 230M 0.3GB 114.5 1.39 C-ViViT (Villegas et al., 2023) 225M 1.6GB 272.7 1.37 ST-ViViT (ours) 205M 0.9GB 81.4 1.66",
+"While C-ViViT employs a full space-time attention mechanism, resulting in significantly higher memory consumption compared to the other two architectures at the same parameter count, this does not translate to improved performance."
+]
+},
+"S349": {
+"T": [
+"Training SGF takes 1.5 hours on a single NVIDIA A100 GPU."
+],
+"H": [
+"Training SGF takes 1.5 hours on a single NVIDIA A100 GPU.",
+"Obtaining precise training times for other methods is challenging, as they depend on the GPU.",
+"(2023), we approximate runtimes for an NVIDIA V100 GPU, assuming NVIDIA P100 GPUs are twice as slow and NVIDIA A100 GPUs are twice as fast."
+],
+"P": [],
+"F": [],
+"M": [],
+"C": [],
+"E": [],
+"X": [
+"Instead, we employ simple techniques from model-free reinforcement learning, in particular data augmentation and stacking, which already have been successfully used before (Section 2.2). • We conduct several ablations and thoroughly discuss the similarities an"
+]
+},
+"S353": {
+"T": [],
+"H": [],
+"P": [],
+"F": [],
+"M": [],
+"C": [],
+"E": [],
+"X": []
+},
+"S354": {
+"T": [],
+"H": [],
+"P": [],
+"F": [],
+"M": [],
+"C": [],
+"E": [],
+"X": [
+"We found that while all tested CR hyperparameters (including our default hyperparameters α=0.7, β=0.7) yielded a higher mean score than DreamerV2, it was also possible to obtain an even higher score through hyperparameter search."
+]
+},
+"S356": {
+"T": [],
+"H": [],
+"P": [],
+"F": [],
+"M": [],
+"C": [],
+"E": [],
+"X": []
+},
+"S358": {
+"T": [],
+"H": [],
+"P": [],
+"F": [],
+"M": [],
+"C": [],
+"E": [],
+"X": [
+"This offers superior time and space complexity compared to attention (see Tab. 1), but at the cost of compressed memory representation, as inference no longer involves allto-all comparison of past inputs. 4.",
+"Evaluation of training costs (left), inference memory usage (center), and inference time (right), demonstrating how our approach maintains consistent memory and computational efﬁciency as frame count increases compared to baseline methods."
+]
+},
+"S359": {
+"T": [
+"To further demonstrate the effectiveness of our world model in isolation, we train DIAMOND’s diffusion world model on 87 hours of static Counter-Strike: Global Offensive (CSGO) gameplay (Pearce and Zhu, 2022) to produce an interactive neural game engine for th",
+"Each run utilized around 12GB of VRAM and took approximately 2.9 days on a single Nvidia RTX 4090 (1.03 GPU years in total).",
+"We randomly hold out 0.5M frames (corresponding to 500 episodes, or 8 hours) for testing, and use the remaining 5M frames (87 hours) for training.",
+"The combined model was trained for 12 days on an RTX 4090.",
+"This model was trained on 87 hours of static Counter-Strike: Global Offensive (CS:GO) gameplay (Pearce and Zhu, 2022) to produce an interactive neural game engine for the popular in-game map, Dust II."
+],
+"H": [
+"Each run utilized around 12GB of VRAM and took approximately 2.9 days on a single Nvidia RTX 4090 (1.03 GPU years in total).",
+"The combined model was trained for 12 days on an RTX 4090.",
+"This enables a reasonable tradeoff between visual quality and inference cost, with the model running at 10Hz on an RTX 3090.",
+"GameGAN (Kim et al., 2020) learns generative models of games using a GAN (Goodfellow et al., 2014) while Bamford and Lucas (2020) use a Neural GPU (Kaiser and Sutskever, 2015)."
+],
+"P": [
+"We scale the channels of the U-Net to increase the number of parameters from 4M for our Atari models to 381M for our CS:GO model (including 51M for the upsampler)."
+],
+"F": [],
+"M": [
+"Each run utilized around 12GB of VRAM and took approximately 2.9 days on a single Nvidia RTX 4090 (1.03 GPU years in total)."
+],
+"C": [],
+"E": [],
+"X": [
+"This is further reflected by the fact that DIAMOND has significantly fewer parameters and takes less time to train than IRIS, as provided in Appendix H. 6 Scaling the diffusion world model to Counter-Strike: Global Offensive4 To investigate the ability of DIAM"
+]
+},
+"S363": {
+"T": [
+"Pn(π′) + D(π, π′) ≤d} , (3) where D(π, π′) = Eτ π′ \"T −1 X t=0 min {Lc ∥π′(st) −π(st)∥, 2Cmax} + TCmax min \u001aLf ∥π′(st) −π(st)∥ σ , 1 \u001b# Interpretation of Definition 4.7 We maintain a pessimistic estimate, Pn of the constraint value function Jc w.r.t. our model"
+],
+"H": [],
+"P": [],
+"F": [],
+"M": [],
+"C": [],
+"E": [],
+"X": []
+},
+"S368": {
+"T": [
+"After data collection, we trained the world model and reward/termination predictors (requiring approximately 10 hours on an NVIDIA RTX 4090), then froze these components for generating imagined rollouts during agent training.",
+"Each agent seed’s training required approximately 4 days on a single RTX 4090, with experiments conducted across 3 random seeds for 5 million total steps each, resulting in 180 GPU days of computation."
+],
+"H": [
+"After data collection, we trained the world model and reward/termination predictors (requiring approximately 10 hours on an NVIDIA RTX 4090), then froze these components for generating imagined rollouts during agent training.",
+"Each agent seed’s training required approximately 4 days on a single RTX 4090, with experiments conducted across 3 random seeds for 5 million total steps each, resulting in 180 GPU days of computation."
+],
+"P": [],
+"F": [],
+"M": [],
+"C": [
+"Each agent seed’s training required approximately 4 days on a single RTX 4090, with experiments conducted across 3 random seeds for 5 million total steps each, resulting in 180 GPU days of computation."
+],
+"E": [],
+"X": []
+},
+"S371": {
+"T": [],
+"H": [],
+"P": [],
+"F": [],
+"M": [],
+"C": [],
+"E": [],
+"X": []
+},
+"S378": {
+"T": [
+"All training stages are conducted on 40 A100 GPUs, and the total training duration is around 14 days."
+],
+"H": [
+"All training stages are conducted on 40 A100 GPUs, and the total training duration is around 14 days.",
+"Simulating a 4-second video sequence takes two minutes on a single Nvidia A100 GPU."
+],
+"P": [],
+"F": [],
+"M": [],
+"C": [],
+"E": [],
+"X": []
+},
+"S381": {
+"T": [],
+"H": [],
+"P": [],
+"F": [],
+"M": [],
+"C": [],
+"E": [],
+"X": [
+"Through comprehensive experiments and in-depth analyses (Appendix E.1 and E.2), we aim to address the following key questions: 1 How does UniZero perform compared to MuZero on VisualMatch tasks that require long-term memory? (Section 4.2) 2 In multitask learni"
+]
+},
+"S383": {
+"T": [],
+"H": [],
+"P": [],
+"F": [
+"The overall runtime of our pipeline is 0.062s (16.1Hz) per time step, with the bulk of it occupied by the state estimator."
+],
+"M": [],
+"C": [],
+"E": [],
+"X": []
+},
+"S387": {
+"T": [],
+"H": [],
+"P": [],
+"F": [],
+"M": [],
+"C": [],
+"E": [],
+"X": [
+"While DreamerV3 (Hafner et al., 2023) achieves strong performance across diverse tasks with fixed hyperparameters, our experiment results in Table 1 demonstrate that it underperforms in offline RL settings without hyperparameter tuning compared to DreamerV2."
+]
+},
+"S390": {
+"T": [
+"It takes experienced human players about  20 minutes to obtain diamonds21.",
+"VPT21 recorded contractor gameplay  with keyboard and mouse actions for behaviour cloning followed by  reinforcement learning, obtaining diamonds using 720 GPUs for 9 days.",
+"Dreamer uses the MineRL competition  action space that includes abstract crafting actions to autonomously  learn to collect diamonds from sparse rewards using 1 GPU for 9 days,  without human data.",
+"The training time of TD-MPC2 is 1.3 days  for proprioceptive inputs and 8.0 days from pixels."
+],
+"H": [
+"All Dreamer agents are trained on a single  Nvidia A100 graphics processing unit (GPU) each, making it reproducible for many research labs.",
+"VPT21 recorded contractor gameplay  with keyboard and mouse actions for behaviour cloning followed by  reinforcement learning, obtaining diamonds using 720 GPUs for 9 days.",
+"Dreamer uses the MineRL competition  action space that includes abstract crafting actions to autonomously  learn to collect diamonds from sparse rewards using 1 GPU for 9 days,  without human data.",
+"We choose the IMPALA network architecture  that we have found performed better than alternatives38 and set the  minibatch size to the largest possible for one A100 GPU.",
+"All Dreamer and PPO agents in this paper were  trained on a single Nvidia A100 GPU each."
+],
+"P": [
+"Scaling properties To investigate whether Dreamer can scale robustly, we train 6 model  sizes ranging from 12 million to 400 million parameters, as well as  different replay ratios on Crafter48 and a DMLab task39.",
+"Training curves of  individual tasks are included in Supplementary Information. advnorm,  advantage normalization. b, The performance of Dreamer predominantly   rests on the unsupervised reconstruction loss of its world model, unlike most  previous algorithms "
+],
+"F": [],
+"M": [],
+"C": [],
+"E": [],
+"X": []
+},
+"S392": {
+"T": [
+"The world model in OCR trained for 42 hours in an HPC system."
+],
+"H": [],
+"P": [],
+"F": [],
+"M": [],
+"C": [],
+"E": [],
+"X": []
+},
+"S394": {
+"T": [],
+"H": [
+"Building upon previous work on the Neural GPU, this paper introduces the Neural Game Engine, as a way to learn models directly from pixels.",
+"This paper proposes a novel architecture, the Neural Game Engine, based on a modiﬁed Neural GPU[3] [4].",
+"Neural GPU The Neural GPU (NGPU) architecture introduced in [3] and improved upon in [4] can learn several unbounded binary operations.",
+"The Neural GPU applies the cellular automata rules to an embedded representation of the binary digits using a convolutional gated recurrent unit (CGRU) with hard nonlinearities.",
+"When dealing with binary operations, the Neural GPU takes an input of arbitrary length, containing the binary encoded digits and the operation to perform.",
+"NEURAL GAME ENGINE The Neural Game Engine is a neural network architecture with a modiﬁed Neural GPU at its core.",
+"At every time step the Neural GPU is applied to an encoded observation image Ot and iterated n times to and then decoded to give the next observation state Ot+1 and reward rt.",
+"NEURAL GPU ENHANCEMENTS A. 2D Diagonal Gating Diagonal gating, introduced in [4] is a technique used in the NGPU architecture to allow state cell values to be passed directly to neighbouring states cells.",
+"The model compared does not use pool-and-inject layers as Sokoban 2All training and testing is performed on a single Ubuntu 18.04 machine with an NVIDIA 2080ti GPU, Intel Core i7-6800K CPU and openBLAS (0.2.20) libraries installed.  0.0 0.2 0.4 0.6 0.8 1.0 Ave",
+"Additionally, because these games also run entirely on the GPU, the sample rate and parallelization ability mean that they can be used as efﬁcient environments for reinforcement learning experimentation.",
+"The Neural Game Engine architecture, which is built upon the Neural GPU, learns a set of underlying local rules that can be applied over several iterations rather than stacking layers with different parameters."
+],
+"P": [],
+"F": [],
+"M": [],
+"C": [],
+"E": [],
+"X": []
+},
+"S396": {
+"T": [],
+"H": [],
+"P": [],
+"F": [],
+"M": [],
+"C": [],
+"E": [],
+"X": []
+},
+"S400": {
+"T": [],
+"H": [
+"The model is trained for approximately 500K steps using 4 GPUs, with a batch size of 4 per GPU.",
+"The model is trained for approximately 50K steps using 4 GPUs, with a batch size of 8 per GPU. 4.1 Results on Generation Benchmark Comparisons on Minecraft Benchmark."
+],
+"P": [],
+"F": [],
+"M": [],
+"C": [],
+"E": [],
+"X": []
+},
+"S412": {
+"T": [
+"In order to guarantee a fair comparison, we chose hyperparameters that allow each algorithm to finish training for each game in under 10 hours.",
+"PSDRL takes about 9 hours per 1 million environment steps per game."
+],
+"H": [
+"Additionally, we make a comparison with the model-based algorithm DreamerV2 (Dv2, Hafner et al., 2020), which is the state-of-the-art single-GPU algorithm for the Atari benchmark.",
+"We make use of an NVIDIA A100 GPU for training.",
+"Note that this is the computational efficiency on an NVIDIA A100 GPU after tuning the baselines for data efficiency."
+],
+"P": [],
+"F": [],
+"M": [],
+"C": [],
+"E": [],
+"X": []
+},
+"S417": {
+"T": [],
+"H": [],
+"P": [],
+"F": [],
+"M": [],
+"C": [],
+"E": [],
+"X": []
+},
+"S431": {
+"T": [],
+"H": [],
+"P": [],
+"F": [],
+"M": [],
+"C": [],
+"E": [],
+"X": []
+},
+"S433": {
+"T": [],
+"H": [
+"The hyperparameters and training methodology for this model match those of the Worldformer described below. 14  A.2.1 Worldformer Following JerichoWorld [4] models were trained until validation accuracy (picked to be a random 10% subset of the training data) d"
+],
+"P": [
+"It has a total of ≈380 million trainable parameters."
+],
+"F": [],
+"M": [],
+"C": [],
+"E": [],
+"X": []
+},
+"S439": {
+"T": [
+"Each training run used a single V100 GPU with XLA and mixed precision enabled and completed in less than 24 hours."
+],
+"H": [
+"Each training run used a single V100 GPU with XLA and mixed precision enabled and completed in less than 24 hours."
+],
+"P": [
+"We kept the default hyperparameters that the 5  0 3M 6M 9M 0 800 1600 2400 3200 Ant Maze S 0 3M 6M 9M 0 800 1600 2400 Ant Maze M 0 3M 6M 9M 0 600 1200 1800 2400 Ant Maze L 0 3M 6M 9M 0 600 1200 1800 2400 Ant Maze XL Director Plan2Explore (flat) Dreamer (flat) "
+],
+"F": [],
+"M": [],
+"C": [],
+"E": [],
+"X": []
+},
+"S443": {
+"T": [],
+"H": [
+"Parameter Value Architecture GPU-like Transformer (decoder-only) Normalization LayerNorm (per layer) Input Representation VAE Latents (continuous) Vocabularies Action Space Discrete, Environment-dependent Reward Space 6 tokens (Sign {−1, 0, 1}× Termination {0,"
+],
+"P": [
+"This sweep results in a linear progression of model capacity, ranging from approximately 6 million to 300 million parameters.",
+"Figure 5 presents the learning dynamics of Wuni across five model configurations, ranging from under-parameterized baselines (L = 8, d ∈{512, 1024}; dashed lines) to over-parameterized networks (L ∈{4, 8, 24}, d = 2048; solid lines, denoted as S, M, L, respect",
+"(CNN-LSTM) Latent + hidden N/A Actions as tokens TRUE TRUE FALSE (Action mixer) TRUE Reward as tokens TRUE FALSE FALSE TRUE Sequence length 16 20 64 4 Imagination horizon 15 20 8 N/A Total # parameters 19M 8M 6M 10M, 40M, 200M 30  G Additional results on unifi"
+],
+"F": [],
+"M": [],
+"C": [],
+"E": [],
+"X": []
+},
+"S444": {
+"T": [],
+"H": [],
+"P": [],
+"F": [],
+"M": [],
+"C": [],
+"E": [],
+"X": [
+"Compared to DreamerV3, VDD (top right) demonstrates greater robustness to changes in vehicle dynamics parameters.",
+"While the VDD method generally shows higher surprise values than DreamerV3, the increase is minor in shifted environments, suggesting that VDD exhibits greater robustness to changes in vehicle dynamics parameters. 6) Visualizations: Visualizations of the propo"
+]
+},
+"S453": {
+"T": [],
+"H": [],
+"P": [],
+"F": [],
+"M": [],
+"C": [],
+"E": [],
+"X": []
+},
+"S460": {
+"T": [],
+"H": [],
+"P": [],
+"F": [],
+"M": [],
+"C": [],
+"E": [],
+"X": []
+},
+"S464": {
+"T": [],
+"H": [],
+"P": [],
+"F": [],
+"M": [],
+"C": [],
+"E": [],
+"X": [
+"Number of parameters of the world model compared with Kaiser et al.",
+"Table 2 shows the number of parameters of our model compared with the model by Kaiser et al.",
+"Instead of a convolutional LSTM, we also tried follow-up architectures like the spatio-temporal LSTM (Wang et al., 2017) or causal LSTM (Wang et al., 2018), but for our problem the performance gain was not signiﬁcant enough, compared with the imposed additiona"
+]
+},
+"S466": {
+"T": [],
+"H": [],
+"P": [
+"This led to a really small model which owns only 13.8M parameters."
+],
+"F": [],
+"M": [],
+"C": [],
+"E": [],
+"X": [
+"After removing the long-term memory as inputs, our model almost perform equally compared to RES.",
+"The small model achieves better performance compared with RES with less parameters, this proves the function of our design. state st from the inputs of the short-term memory module and test the performance.",
+"Without the long-term memory as input for optical ﬂow prediction, our model performs almost equally compared with RES."
+]
+},
+"S467": {
+"T": [],
+"H": [],
+"P": [],
+"F": [],
+"M": [],
+"C": [],
+"E": [],
+"X": []
+},
+"S468": {
+"T": [
+"Each training of LS-Imagine takes approximately 23 GB of VRAM and requires around 1.7 days to complete on a single RTX 3090 GPU. 4.1 MAIN COMPARISON We evaluate all the Minecraft agents in terms of success rate shown in Figure 4 and per-episode steps shown in ",
+"Task Language description Initial tools Initial mobs and distance Max steps Harvest log in plains “Cut a tree.” – – 1000 Harvest water with bucket “Obtain water.” bucket – 1000 Harvest sand “Obtain sand.” – – 1000 Shear sheep “Obtain wool.” shear sheep, 15 100"
+],
+"H": [
+"Each training of LS-Imagine takes approximately 23 GB of VRAM and requires around 1.7 days to complete on a single RTX 3090 GPU. 4.1 MAIN COMPARISON We evaluate all the Minecraft agents in terms of success rate shown in Figure 4 and per-episode steps shown in "
+],
+"P": [],
+"F": [],
+"M": [
+"Each training of LS-Imagine takes approximately 23 GB of VRAM and requires around 1.7 days to complete on a single RTX 3090 GPU. 4.1 MAIN COMPARISON We evaluate all the Minecraft agents in terms of success rate shown in Figure 4 and per-episode steps shown in "
+],
+"C": [],
+"E": [],
+"X": []
+},
+"S470": {
+"T": [],
+"H": [],
+"P": [],
+"F": [],
+"M": [],
+"C": [],
+"E": [],
+"X": []
+},
+"S473": {
+"T": [],
+"H": [],
+"P": [],
+"F": [],
+"M": [],
+"C": [],
+"E": [],
+"X": []
+},
+"S478": {
+"T": [
+"Our implementation of DreamerV2 reaches 200M environment steps in under 10 days, while using only a single NVIDIA V100 GPU and a single environment instance.",
+"The training time of Rainbow was reported at 10 days on a single GPU and using one environment instance. 3.1 ATARI PERFORMANCE The performance curves of DreamerV2 and four standard model-free algorithms are visualized in Figure 4.",
+"By comparison, DreamerV2 is a simple algorithm that achieves human-level performance on Atari on a single GPU in 10 days, making it reproducible for many researchers."
+],
+"H": [
+"With the same computational budget and wall-clock time, Dreamer V2 reaches 200M frames and surpasses the ﬁnal performance of the top single-GPU agents IQN and Rainbow.",
+"DreamerV2 further outperforms the top single-GPU agents Rainbow and IQN, whose scores are provided by Dopamine (Castro et al., 2018).",
+"Predicting compact representations instead of images has been hypothesized to reduce accumulating errors and their small memory footprint enables thousands of parallel predictions on a single GPU (Hafner et al., 2018; 2019).",
+"However, its implementation is not available to the public and it would require over 2 months of computation to train even one agent on a GPU, rendering it impractical for most research groups.",
+"Using a single GPU and a single environment instance, DreamerV2 outperforms top single-GPU Atari agents Rainbow (Hessel et al., 2018) and IQN (Dabney et al., 2018), which rest upon years of model-free reinforcement learning research (Van Hasselt et al., 2015;",
+"Not predicting images during behavior learning lets us efﬁciently simulate 2500 latent trajectories in parallel on a single GPU.",
+"Our implementation of DreamerV2 reaches 200M environment steps in under 10 days, while using only a single NVIDIA V100 GPU and a single environment instance.",
+"The training time of Rainbow was reported at 10 days on a single GPU and using one environment instance. 3.1 ATARI PERFORMANCE The performance curves of DreamerV2 and four standard model-free algorithms are visualized in Figure 4.",
+"DreamerV2 outperforms previous single-GPU agents across all metrics.",
+"Stopping reward gradients improved performance on a number of tasks, suggesting that the representations that are not speciﬁc to previously experienced rewards may generalize better to unseen situations. 9  Published as a conference paper at ICLR 2021 Algorith",
+"However, MuZero is not publicly available, and it would require over 2 months to train an Atari agent on one GPU.",
+"By comparison, DreamerV2 is a simple algorithm that achieves human-level performance on Atari on a single GPU in 10 days, making it reproducible for many researchers.",
+"Using a single GPU and a single environment instance, DreamerV2 outperforms top model-free single-GPU agents Rainbow and IQN using the same computational budget and training time."
+],
+"P": [
+"The world model uses a total of 20M trainable parameters.",
+"The actor and critic are both MLPs with ELU activations (Clevert et al., 2015) and use 1M trainable parameters each."
+],
+"F": [],
+"M": [],
+"C": [],
+"E": [],
+"X": []
+},
+"S479": {
+"T": [],
+"H": [],
+"P": [],
+"F": [],
+"M": [],
+"C": [],
+"E": [],
+"X": []
+},
+"S489": {
+"T": [],
+"H": [],
+"P": [],
+"F": [],
+"M": [],
+"C": [],
+"E": [
+"Upon taking the action, all agents receive a shared reward 𝑟𝑡= 𝑟(𝑠𝑡, a𝑡) which evaluates how well the robot performed (e.g., the distance travelled along a specified direction, the control energy consumption, the stability of the robot, etc), and the environme",
+"This quantity refers to the controller output (normalised between [0, 1]), and higher action values mean higher energy consumption in a practical context."
+],
+"X": []
+},
+"S490": {
+"T": [
+"We train a DreamBooth LoRA of rank 16 with batch size 1 and a constant learning rate 1e-4 for 500 steps on a single A100, which takes approximately 30 mins."
+],
+"H": [
+"We train a DreamBooth LoRA of rank 16 with batch size 1 and a constant learning rate 1e-4 for 500 steps on a single A100, which takes approximately 30 mins."
+],
+"P": [],
+"F": [],
+"M": [],
+"C": [],
+"E": [],
+"X": [
+"(4) Real-Time Generation: we pay special attention to the speed of the game and achieve 5-10x speedups over a naive implementation, serving each new scene with a latency of about one second."
+]
+}
+}

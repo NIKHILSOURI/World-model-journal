@@ -1,0 +1,3311 @@
+{
+"A006": {
+"metric": {
+"agent_score": false,
+"frame_quality": true,
+"prediction_accuracy": true,
+"controllability": false,
+"human_judgement": false
+},
+"base": {
+"model_free": [],
+"world_model": [
+"GameGAN",
+"Genie"
+],
+"video_generator": [],
+"llm": [],
+"human_reference": []
+},
+"persist": [],
+"human": [],
+"n_part": []
+},
+"I010": {
+"metric": {
+"agent_score": false,
+"frame_quality": false,
+"prediction_accuracy": true,
+"controllability": false,
+"human_judgement": false
+},
+"base": {
+"model_free": [
+"SAC"
+],
+"world_model": [],
+"video_generator": [],
+"llm": [],
+"human_reference": []
+},
+"persist": [],
+"human": [],
+"n_part": []
+},
+"I017": {
+"metric": {
+"agent_score": false,
+"frame_quality": false,
+"prediction_accuracy": false,
+"controllability": false,
+"human_judgement": false
+},
+"base": {
+"model_free": [
+"DQN"
+],
+"world_model": [],
+"video_generator": [],
+"llm": [],
+"human_reference": []
+},
+"persist": [
+"a broadcasted one-hot representation of the previous action. The CNN attempts to capture long range temporal dependencies through pool-andinject layers (we ref"
+],
+"human": [],
+"n_part": []
+},
+"I019": {
+"metric": {
+"agent_score": false,
+"frame_quality": false,
+"prediction_accuracy": false,
+"controllability": false,
+"human_judgement": false
+},
+"base": {
+"model_free": [
+"SAC"
+],
+"world_model": [
+"MBPO"
+],
+"video_generator": [],
+"llm": [],
+"human_reference": []
+},
+"persist": [],
+"human": [],
+"n_part": []
+},
+"I036": {
+"metric": {
+"agent_score": false,
+"frame_quality": false,
+"prediction_accuracy": true,
+"controllability": true,
+"human_judgement": false
+},
+"base": {
+"model_free": [
+"A2C"
+],
+"world_model": [],
+"video_generator": [],
+"llm": [],
+"human_reference": []
+},
+"persist": [],
+"human": [],
+"n_part": []
+},
+"I086": {
+"metric": {
+"agent_score": false,
+"frame_quality": false,
+"prediction_accuracy": false,
+"controllability": true,
+"human_judgement": true
+},
+"base": {
+"model_free": [],
+"world_model": [],
+"video_generator": [
+"CogVideoX"
+],
+"llm": [
+"GPT-4V",
+"GPT-4o",
+"GPT-4v",
+"Gemini",
+"T5"
+],
+"human_reference": []
+},
+"persist": [],
+"human": [
+"773 0.5872 24 Table 2. Quantitative comparison with baseline models on MLLM judgement and human evaluation. Bold indicate the best performance. Model Overall ↑ Instru",
+"arisons The performance comparison results based on automatic metrics, MLLM judgement and human evaluation are presented in Table 1 and Table 2. AnimeGamer outperform"
+],
+"n_part": [
+"20 participants"
+]
+},
+"I097": {
+"metric": {
+"agent_score": true,
+"frame_quality": false,
+"prediction_accuracy": false,
+"controllability": false,
+"human_judgement": false
+},
+"base": {
+"model_free": [
+"A3C",
+"DDPG"
+],
+"world_model": [],
+"video_generator": [],
+"llm": [],
+"human_reference": []
+},
+"persist": [],
+"human": [],
+"n_part": []
+},
+"I100": {
+"metric": {
+"agent_score": false,
+"frame_quality": false,
+"prediction_accuracy": false,
+"controllability": false,
+"human_judgement": false
+},
+"base": {
+"model_free": [],
+"world_model": [],
+"video_generator": [],
+"llm": [],
+"human_reference": []
+},
+"persist": [],
+"human": [],
+"n_part": []
+},
+"I118": {
+"metric": {
+"agent_score": true,
+"frame_quality": false,
+"prediction_accuracy": false,
+"controllability": false,
+"human_judgement": false
+},
+"base": {
+"model_free": [
+"A3C",
+"DQN"
+],
+"world_model": [
+"GameGAN"
+],
+"video_generator": [],
+"llm": [],
+"human_reference": []
+},
+"persist": [
+"to having additional complexity in training the model where the environments do not need long-term consistency for higher scores. We found that optimizing the GAN objecti",
+"environment, this often leads to premature death. In the next section, we show how having long-term consistency can help in certain scenarios. 4.3. Task 2: Come-back-home",
+"stency can help in certain scenarios. 4.3. Task 2: Come-back-home This task evaluates the long-term consistency of simulators in the Pacman-Maze environment. The Pacman st"
+],
+"human": [],
+"n_part": []
+},
+"I184": {
+"metric": {
+"agent_score": false,
+"frame_quality": true,
+"prediction_accuracy": true,
+"controllability": true,
+"human_judgement": true
+},
+"base": {
+"model_free": [],
+"world_model": [],
+"video_generator": [
+"CADDY",
+"MoCoGAN"
+],
+"llm": [],
+"human_reference": []
+},
+"persist": [],
+"human": [
+"ate an improvement in the quality of the generated reconstruction which is supported by a user study shown in the Supp. Mat.. We report qualitative results in t",
+"in movement directions. To further evaluate the quality of the action space, we perform a user study (see Supp. Mat.) on the Tennis dataset, following the proto"
+],
+"n_part": []
+},
+"I195": {
+"metric": {
+"agent_score": false,
+"frame_quality": false,
+"prediction_accuracy": false,
+"controllability": true,
+"human_judgement": false
+},
+"base": {
+"model_free": [],
+"world_model": [],
+"video_generator": [],
+"llm": [],
+"human_reference": []
+},
+"persist": [],
+"human": [],
+"n_part": []
+},
+"I196": {
+"metric": {
+"agent_score": true,
+"frame_quality": false,
+"prediction_accuracy": true,
+"controllability": false,
+"human_judgement": false
+},
+"base": {
+"model_free": [],
+"world_model": [],
+"video_generator": [],
+"llm": [
+"BERT"
+],
+"human_reference": []
+},
+"persist": [],
+"human": [],
+"n_part": []
+},
+"I230": {
+"metric": {
+"agent_score": false,
+"frame_quality": true,
+"prediction_accuracy": false,
+"controllability": true,
+"human_judgement": true
+},
+"base": {
+"model_free": [],
+"world_model": [],
+"video_generator": [
+"Wan 2.2",
+"Wan2.2"
+],
+"llm": [],
+"human_reference": []
+},
+"persist": [
+"those of modern virtual reality systems. As with all current autoregressive video models, drift significantly degrades the image quality after a few second",
+"etion measures and to isolate controllability from generation complexity and long-horizon drift; this also reduces participant discomfort given the current"
+],
+"human": [
+"code a 12-frame chunk. The added conditioning adds only an additional 0.002 s of latency. User Study Design. To evaluate our generated reality system, we conduc",
+"ruited 11 subjects (age range = 22–30 years). The cohort consisted of 4 female and 7 male participants; 6 of them wore glasses. All participants reported normal o"
+],
+"n_part": [
+"11 subjects"
+]
+},
+"S004": {
+"metric": {
+"agent_score": true,
+"frame_quality": false,
+"prediction_accuracy": true,
+"controllability": false,
+"human_judgement": false
+},
+"base": {
+"model_free": [],
+"world_model": [
+"DreamerV3",
+"IRIS"
+],
+"video_generator": [],
+"llm": [],
+"human_reference": [
+"Human Expert",
+"human expert"
+]
+},
+"persist": [
+"mong a list of 22 achievements1. The benchmark evaluates the capacity of the agent to use long-term memory and accurate visual perception to collect resources and cra",
+"ased architecture outperforms a recurrent-based approach by leveraging attention to model long-range dependencies more effectively. Based on these findings, we"
+],
+"human": [],
+"n_part": []
+},
+"S005": {
+"metric": {
+"agent_score": false,
+"frame_quality": true,
+"prediction_accuracy": false,
+"controllability": true,
+"human_judgement": true
+},
+"base": {
+"model_free": [],
+"world_model": [],
+"video_generator": [
+"CogVideoX",
+"Wan2.1"
+],
+"llm": [],
+"human_reference": []
+},
+"persist": [
+"generate significant camera pose changes while maintaining a consistent scene (top). When revisiting a previously seen camera pose, baselines fail to complete s",
+"spatial memory mechanism by maintaining high consistency and accurate camera control when revisiting previously generated parts of the world, we conduct experim",
+"ines, our results exhibit significantly higher consistency in static regions during scene revisits, thanks to the static memory mechanism. Finally, we evaluat"
+],
+"human": [
+"h [36] for the visual quality, motion smoothness, and consistency. Moreover, we conduct a user study to further validate the criteria above. 4.1 Quantitative Ev",
+"or suffer from action drifting, severe deformation, or even character disappearance. 4.3 User Study We selected 14 representative use cases, including novel-vi"
+],
+"n_part": [
+"20 subjects"
+]
+},
+"S006": {
+"metric": {
+"agent_score": false,
+"frame_quality": false,
+"prediction_accuracy": true,
+"controllability": false,
+"human_judgement": false
+},
+"base": {
+"model_free": [
+"A2C",
+"DQN"
+],
+"world_model": [],
+"video_generator": [],
+"llm": [
+"BERT",
+"GPT-2"
+],
+"human_reference": []
+},
+"persist": [],
+"human": [],
+"n_part": []
+},
+"S007": {
+"metric": {
+"agent_score": true,
+"frame_quality": false,
+"prediction_accuracy": false,
+"controllability": false,
+"human_judgement": false
+},
+"base": {
+"model_free": [],
+"world_model": [
+"Dreamer",
+"DreamerV2",
+"DreamerV3",
+"IRIS",
+"MuZero",
+"STORM",
+"World Models"
+],
+"video_generator": [],
+"llm": [],
+"human_reference": []
+},
+"persist": [],
+"human": [],
+"n_part": []
+},
+"S020": {
+"metric": {
+"agent_score": false,
+"frame_quality": false,
+"prediction_accuracy": true,
+"controllability": false,
+"human_judgement": false
+},
+"base": {
+"model_free": [],
+"world_model": [
+"DreamerV2",
+"IRIS",
+"World Models"
+],
+"video_generator": [],
+"llm": [],
+"human_reference": []
+},
+"persist": [
+"he same trajectories used by the world model. In addition, we adjust the threshold λ, and drift ∆(value listed next to method name in tables) to improve th",
+"h a novel KL bound technique, we present a reliable and efficient approach to identifying persistent distributional shifts. Our findings highlight the broader u"
+],
+"human": [],
+"n_part": []
+},
+"S022": {
+"metric": {
+"agent_score": false,
+"frame_quality": false,
+"prediction_accuracy": false,
+"controllability": false,
+"human_judgement": false
+},
+"base": {
+"model_free": [
+"PPO"
+],
+"world_model": [],
+"video_generator": [],
+"llm": [],
+"human_reference": []
+},
+"persist": [],
+"human": [],
+"n_part": []
+},
+"S027": {
+"metric": {
+"agent_score": false,
+"frame_quality": false,
+"prediction_accuracy": false,
+"controllability": false,
+"human_judgement": false
+},
+"base": {
+"model_free": [],
+"world_model": [],
+"video_generator": [],
+"llm": [],
+"human_reference": []
+},
+"persist": [],
+"human": [],
+"n_part": []
+},
+"S029": {
+"metric": {
+"agent_score": false,
+"frame_quality": true,
+"prediction_accuracy": false,
+"controllability": true,
+"human_judgement": false
+},
+"base": {
+"model_free": [],
+"world_model": [],
+"video_generator": [],
+"llm": [],
+"human_reference": []
+},
+"persist": [],
+"human": [],
+"n_part": []
+},
+"S037": {
+"metric": {
+"agent_score": true,
+"frame_quality": false,
+"prediction_accuracy": false,
+"controllability": false,
+"human_judgement": false
+},
+"base": {
+"model_free": [
+"SAC"
+],
+"world_model": [
+"MBPO",
+"PETS",
+"STEVE"
+],
+"video_generator": [],
+"llm": [],
+"human_reference": []
+},
+"persist": [
+"mary, we ﬁnd that PAL is better suited for situations where the dynamics of the world can drift over time. In contrast, MAL is better suited for situations"
+],
+"human": [],
+"n_part": []
+},
+"S038": {
+"metric": {
+"agent_score": true,
+"frame_quality": false,
+"prediction_accuracy": true,
+"controllability": false,
+"human_judgement": false
+},
+"base": {
+"model_free": [
+"SAC"
+],
+"world_model": [
+"DreamerV2",
+"MBPO"
+],
+"video_generator": [],
+"llm": [],
+"human_reference": []
+},
+"persist": [
+"dapt to new tasks. Other methods include system identification [25], curious replay [22], drifting Gaussian process [33]. Our work differs from these metho"
+],
+"human": [],
+"n_part": []
+},
+"S046": {
+"metric": {
+"agent_score": true,
+"frame_quality": false,
+"prediction_accuracy": true,
+"controllability": false,
+"human_judgement": false
+},
+"base": {
+"model_free": [
+"PPO",
+"SAC",
+"TRPO"
+],
+"world_model": [],
+"video_generator": [],
+"llm": [],
+"human_reference": []
+},
+"persist": [],
+"human": [],
+"n_part": []
+},
+"S049": {
+"metric": {
+"agent_score": true,
+"frame_quality": false,
+"prediction_accuracy": true,
+"controllability": false,
+"human_judgement": false
+},
+"base": {
+"model_free": [
+"CQL",
+"DQN"
+],
+"world_model": [],
+"video_generator": [],
+"llm": [],
+"human_reference": [
+"Superhuman"
+]
+},
+"persist": [],
+"human": [],
+"n_part": []
+},
+"S054": {
+"metric": {
+"agent_score": true,
+"frame_quality": false,
+"prediction_accuracy": false,
+"controllability": true,
+"human_judgement": false
+},
+"base": {
+"model_free": [
+"IMPALA",
+"PPO",
+"R2D2"
+],
+"world_model": [
+"DreamerV3"
+],
+"video_generator": [],
+"llm": [
+"BERT",
+"GPT-3",
+"GPT-4",
+"T5"
+],
+"human_reference": []
+},
+"persist": [],
+"human": [],
+"n_part": []
+},
+"S055": {
+"metric": {
+"agent_score": true,
+"frame_quality": false,
+"prediction_accuracy": true,
+"controllability": false,
+"human_judgement": false
+},
+"base": {
+"model_free": [
+"MADDPG",
+"MAPPO",
+"QMIX"
+],
+"world_model": [
+"MAMBA"
+],
+"video_generator": [],
+"llm": [],
+"human_reference": []
+},
+"persist": [
+"ts, the  policy is anchored to real environmental dynamics, thereby reducing  the risk of drifting into hallucinated state spaces. Second, the adaptive  dy"
+],
+"human": [],
+"n_part": []
+},
+"S059": {
+"metric": {
+"agent_score": false,
+"frame_quality": false,
+"prediction_accuracy": true,
+"controllability": false,
+"human_judgement": false
+},
+"base": {
+"model_free": [
+"A3C"
+],
+"world_model": [],
+"video_generator": [],
+"llm": [],
+"human_reference": [
+"human performance"
+]
+},
+"persist": [],
+"human": [],
+"n_part": []
+},
+"S061": {
+"metric": {
+"agent_score": true,
+"frame_quality": false,
+"prediction_accuracy": true,
+"controllability": false,
+"human_judgement": false
+},
+"base": {
+"model_free": [
+"A2C",
+"PPO"
+],
+"world_model": [
+"DreamerV2",
+"REM"
+],
+"video_generator": [],
+"llm": [],
+"human_reference": [
+"human performance"
+]
+},
+"persist": [],
+"human": [],
+"n_part": []
+},
+"S071": {
+"metric": {
+"agent_score": true,
+"frame_quality": false,
+"prediction_accuracy": false,
+"controllability": false,
+"human_judgement": false
+},
+"base": {
+"model_free": [],
+"world_model": [
+"DRAMA",
+"Dreamer",
+"DreamerV3",
+"IRIS",
+"MWM",
+"STORM",
+"SimPLe",
+"TWM"
+],
+"video_generator": [],
+"llm": [],
+"human_reference": []
+},
+"persist": [
+"n status at the end of the hallway (before the turn). This task is challenging due to the long-range memory dependency extending from a small block of pixels in",
+"nes across all evaluated grid sizes. It exhibits stronger generalization and more durable long-term memory than either STORM or DreamerV3. For example, on the 401 × 4",
+"euses hidden states during imagination for efficient training and exploits Mamba’s strong long-term memory to retain information across long sequences (exceeding 1000"
+],
+"human": [],
+"n_part": []
+},
+"S075": {
+"metric": {
+"agent_score": true,
+"frame_quality": false,
+"prediction_accuracy": true,
+"controllability": false,
+"human_judgement": false
+},
+"base": {
+"model_free": [],
+"world_model": [
+"DreamerV3",
+"MBPO",
+"TD-MPC"
+],
+"video_generator": [],
+"llm": [],
+"human_reference": []
+},
+"persist": [],
+"human": [],
+"n_part": []
+},
+"S082": {
+"metric": {
+"agent_score": true,
+"frame_quality": true,
+"prediction_accuracy": false,
+"controllability": true,
+"human_judgement": false
+},
+"base": {
+"model_free": [
+"CQL",
+"DQN",
+"IQL",
+"PPO"
+],
+"world_model": [
+"Dreamerv3",
+"MBPO"
+],
+"video_generator": [],
+"llm": [
+"T5"
+],
+"human_reference": []
+},
+"persist": [],
+"human": [],
+"n_part": []
+},
+"S092": {
+"metric": {
+"agent_score": true,
+"frame_quality": false,
+"prediction_accuracy": true,
+"controllability": false,
+"human_judgement": false
+},
+"base": {
+"model_free": [],
+"world_model": [
+"DreamerV3",
+"TWM"
+],
+"video_generator": [],
+"llm": [],
+"human_reference": []
+},
+"persist": [
+"ershadowing critical decision-relevant features. More speciﬁcally, in these environments, persistent largescale scene scrolling is tightly entangled with local",
+"s at all three horizons, conﬁrming the successful integration of short-term precision and long-term consistency. Fig. 7. Comparison of ﬁnal episodic returns using diﬀerent"
+],
+"human": [],
+"n_part": []
+},
+"S105": {
+"metric": {
+"agent_score": false,
+"frame_quality": true,
+"prediction_accuracy": false,
+"controllability": false,
+"human_judgement": false
+},
+"base": {
+"model_free": [
+"SAC"
+],
+"world_model": [
+"DreamerV3",
+"TD-MPC"
+],
+"video_generator": [],
+"llm": [],
+"human_reference": []
+},
+"persist": [
+"ning, retention, cross-cycle adaptation, and quantify performance recovery when a task is revisited. The default and reverse orderings are chosen to bracket th",
+"vided into two equal exposures: each task τi is first encountered during cycle 1 and then revisited for the remaining budget during cycle 2. Maximum forgetting",
+"ost distinctive strength: recovering and even surpassing prior performance when tasks are revisited (Fig. 3C, Fig. 4C). ARROW’s maximum forgetting (Max-F) is v"
+],
+"human": [],
+"n_part": []
+},
+"S106": {
+"metric": {
+"agent_score": true,
+"frame_quality": false,
+"prediction_accuracy": true,
+"controllability": false,
+"human_judgement": false
+},
+"base": {
+"model_free": [
+"DQN",
+"TD3"
+],
+"world_model": [
+"DreamerV2",
+"MBPO"
+],
+"video_generator": [],
+"llm": [],
+"human_reference": []
+},
+"persist": [
+"ed solver-specific tests with noisy reward  feedback, stochastic transitions, and concept drift.  Additionally, Gaussian noise with a mean of 0 and  standa",
+"Noisy Reward (Avg. Return Â±  SD)  Stochastic Transitions (Avg.  Return Â± SD)  Concept Drift (Avg. Return  Â± SD)  PSDRL  2150 Â± 180  2080 Â± 210  1980"
+],
+"human": [],
+"n_part": []
+},
+"S107": {
+"metric": {
+"agent_score": false,
+"frame_quality": false,
+"prediction_accuracy": true,
+"controllability": false,
+"human_judgement": false
+},
+"base": {
+"model_free": [],
+"world_model": [
+"MuZero"
+],
+"video_generator": [],
+"llm": [],
+"human_reference": []
+},
+"persist": [],
+"human": [],
+"n_part": []
+},
+"S109": {
+"metric": {
+"agent_score": true,
+"frame_quality": false,
+"prediction_accuracy": true,
+"controllability": false,
+"human_judgement": false
+},
+"base": {
+"model_free": [],
+"world_model": [
+"DreamerV3",
+"Dreamers"
+],
+"video_generator": [],
+"llm": [],
+"human_reference": []
+},
+"persist": [],
+"human": [],
+"n_part": []
+},
+"S111": {
+"metric": {
+"agent_score": true,
+"frame_quality": false,
+"prediction_accuracy": false,
+"controllability": false,
+"human_judgement": false
+},
+"base": {
+"model_free": [],
+"world_model": [
+"Dreamer",
+"DreamerV3",
+"EfficientZero",
+"IRIS",
+"MuZero",
+"STORM",
+"SimPLe",
+"TWM"
+],
+"video_generator": [],
+"llm": [],
+"human_reference": [
+"human player"
+]
+},
+"persist": [],
+"human": [],
+"n_part": []
+},
+"S124": {
+"metric": {
+"agent_score": false,
+"frame_quality": false,
+"prediction_accuracy": false,
+"controllability": false,
+"human_judgement": false
+},
+"base": {
+"model_free": [
+"PPO",
+"SPR"
+],
+"world_model": [
+"EfficientZero",
+"MuZero"
+],
+"video_generator": [],
+"llm": [],
+"human_reference": []
+},
+"persist": [],
+"human": [],
+"n_part": []
+},
+"S131": {
+"metric": {
+"agent_score": false,
+"frame_quality": true,
+"prediction_accuracy": true,
+"controllability": true,
+"human_judgement": false
+},
+"base": {
+"model_free": [],
+"world_model": [
+"World Models"
+],
+"video_generator": [
+"Context-as-Memory",
+"VMem",
+"Wan2.1"
+],
+"llm": [],
+"human_reference": []
+},
+"persist": [
+"s show that UCM significantly outperforms existing methods in terms of visual quality and long-term consistency upon scene revisiting, achieving state-of-the-art camera co",
+"performs existing methods in terms of visual quality and long-term consistency upon scene revisiting, achieving state-of-the-art camera controllability. Our con",
+"USA • We employ a simple yet effective data curation strategy to simulate long-term scene revisiting, which enables training on largescale monocular videos and"
+],
+"human": [],
+"n_part": []
+},
+"S135": {
+"metric": {
+"agent_score": true,
+"frame_quality": false,
+"prediction_accuracy": false,
+"controllability": false,
+"human_judgement": false
+},
+"base": {
+"model_free": [
+"MAPPO",
+"PPO",
+"QMIX"
+],
+"world_model": [
+"Dreamer"
+],
+"video_generator": [],
+"llm": [],
+"human_reference": []
+},
+"persist": [],
+"human": [],
+"n_part": []
+},
+"S138": {
+"metric": {
+"agent_score": false,
+"frame_quality": false,
+"prediction_accuracy": true,
+"controllability": false,
+"human_judgement": false
+},
+"base": {
+"model_free": [
+"PPO",
+"Rainbow"
+],
+"world_model": [
+"SimPLe"
+],
+"video_generator": [],
+"llm": [],
+"human_reference": []
+},
+"persist": [],
+"human": [],
+"n_part": []
+},
+"S147": {
+"metric": {
+"agent_score": true,
+"frame_quality": true,
+"prediction_accuracy": false,
+"controllability": false,
+"human_judgement": true
+},
+"base": {
+"model_free": [
+"DQN"
+],
+"world_model": [
+"World Models"
+],
+"video_generator": [],
+"llm": [],
+"human_reference": [
+"human player"
+]
+},
+"persist": [],
+"human": [
+"Evaluation. As another measurement of simulation quality, we provided 10 human raters with 130 random short clips (of lengths 1.6 seconds and 3.2",
+"rs still performed at chance level, identifying the real game only 50% of the time. While human raters struggled to distinguish between the simulation and real ga"
+],
+"n_part": [
+"10 human raters"
+]
+},
+"S149": {
+"metric": {
+"agent_score": true,
+"frame_quality": false,
+"prediction_accuracy": false,
+"controllability": true,
+"human_judgement": false
+},
+"base": {
+"model_free": [],
+"world_model": [
+"World Models"
+],
+"video_generator": [],
+"llm": [
+"BERT"
+],
+"human_reference": []
+},
+"persist": [],
+"human": [],
+"n_part": []
+},
+"S150": {
+"metric": {
+"agent_score": true,
+"frame_quality": false,
+"prediction_accuracy": false,
+"controllability": false,
+"human_judgement": false
+},
+"base": {
+"model_free": [],
+"world_model": [
+"DreamerV3",
+"EfficientZero",
+"Hieros",
+"IRIS",
+"MuZero",
+"STORM",
+"SimPLe",
+"TWM"
+],
+"video_generator": [],
+"llm": [],
+"human_reference": []
+},
+"persist": [
+"s Mamba provides computational efficiency and effective state representation in capturing long-range dependencies. But our model may still face challenges in ha"
+],
+"human": [],
+"n_part": []
+},
+"S156": {
+"metric": {
+"agent_score": false,
+"frame_quality": false,
+"prediction_accuracy": false,
+"controllability": false,
+"human_judgement": false
+},
+"base": {
+"model_free": [],
+"world_model": [
+"MuZero"
+],
+"video_generator": [],
+"llm": [],
+"human_reference": []
+},
+"persist": [],
+"human": [],
+"n_part": []
+},
+"S158": {
+"metric": {
+"agent_score": true,
+"frame_quality": false,
+"prediction_accuracy": true,
+"controllability": true,
+"human_judgement": false
+},
+"base": {
+"model_free": [
+"IMPALA",
+"PPO"
+],
+"world_model": [
+"Dreamer",
+"DreamerV2",
+"DreamerV3"
+],
+"video_generator": [],
+"llm": [],
+"human_reference": [
+"superhuman"
+]
+},
+"persist": [
+"Results in Memory Maze 37 15  Published as a conference paper at ICLR 2024 A RELAT",
+"o the agent. However, both of these approaches face limitations when it comes to modeling long-range dependencies, as stated earlier in Section 1. Recent resear",
+"HYPERPARAMETERS Small Memory Small Medium Memory Used in BSuite and POPgym Atari and DMC Memory Maze ht size 512 512 2048 xt size, per layer 512 192 512 SSM lay"
+],
+"human": [],
+"n_part": []
+},
+"S160": {
+"metric": {
+"agent_score": false,
+"frame_quality": false,
+"prediction_accuracy": false,
+"controllability": false,
+"human_judgement": false
+},
+"base": {
+"model_free": [
+"PPO",
+"SAC",
+"TRPO"
+],
+"world_model": [
+"World Models"
+],
+"video_generator": [],
+"llm": [
+"GPT-4o",
+"Qwen",
+"Qwen2"
+],
+"human_reference": []
+},
+"persist": [],
+"human": [],
+"n_part": []
+},
+"S166": {
+"metric": {
+"agent_score": false,
+"frame_quality": true,
+"prediction_accuracy": true,
+"controllability": true,
+"human_judgement": true
+},
+"base": {
+"model_free": [
+"PPO"
+],
+"world_model": [
+"Genie"
+],
+"video_generator": [],
+"llm": [],
+"human_reference": []
+},
+"persist": [],
+"human": [
+"n our framework. User Studies. To validate the quality of our final results, we perform a user study in which we ask people to rate from 1 to 5 the quality of s",
+"ndom Agent AutoExplore Agent 1.0 1.5 2.0 2.5 3.0 3.5 4.0 4.5 5.0 Rating Super Mario Bros. User Study Ground Truth Random Agent AutoExplore Agent 1.0 1.5 2.0 2.5"
+],
+"n_part": [
+"19 participants"
+]
+},
+"S171": {
+"metric": {
+"agent_score": false,
+"frame_quality": true,
+"prediction_accuracy": false,
+"controllability": false,
+"human_judgement": false
+},
+"base": {
+"model_free": [],
+"world_model": [],
+"video_generator": [],
+"llm": [],
+"human_reference": []
+},
+"persist": [
+"Evaluation Protocol Maze Dataset. For our small-scale experimental setting, we employ the Memory Maze dataset [33], which consists of approximately 30000 trainin",
+"valuation. This setup is speciﬁcally designed to rigorously test the model’s capacity for long-term memory and context utilization. The aerial visualization of the ma",
+"valuates perceptual similarity.  Since our evaluation datasets are specially tailored for long-term memory tasks,  these metrics that directly compare against ground-"
+],
+"human": [],
+"n_part": []
+},
+"S176": {
+"metric": {
+"agent_score": true,
+"frame_quality": false,
+"prediction_accuracy": true,
+"controllability": false,
+"human_judgement": false
+},
+"base": {
+"model_free": [
+"A2C",
+"A3C",
+"DQN",
+"IMPALA",
+"PPO",
+"TRPO"
+],
+"world_model": [],
+"video_generator": [],
+"llm": [],
+"human_reference": [
+"superhuman"
+]
+},
+"persist": [],
+"human": [],
+"n_part": []
+},
+"S182": {
+"metric": {
+"agent_score": true,
+"frame_quality": false,
+"prediction_accuracy": true,
+"controllability": false,
+"human_judgement": false
+},
+"base": {
+"model_free": [
+"PPO"
+],
+"world_model": [
+"MAG",
+"MAMBA"
+],
+"video_generator": [],
+"llm": [],
+"human_reference": []
+},
+"persist": [],
+"human": [],
+"n_part": []
+},
+"S184": {
+"metric": {
+"agent_score": true,
+"frame_quality": false,
+"prediction_accuracy": false,
+"controllability": false,
+"human_judgement": false
+},
+"base": {
+"model_free": [
+"HAPPO",
+"MADDPG",
+"MAPPO",
+"QMIX",
+"QPLEX"
+],
+"world_model": [
+"MAMBA"
+],
+"video_generator": [],
+"llm": [],
+"human_reference": []
+},
+"persist": [],
+"human": [],
+"n_part": []
+},
+"S185": {
+"metric": {
+"agent_score": true,
+"frame_quality": false,
+"prediction_accuracy": true,
+"controllability": false,
+"human_judgement": false
+},
+"base": {
+"model_free": [],
+"world_model": [],
+"video_generator": [],
+"llm": [
+"GPT-4o"
+],
+"human_reference": []
+},
+"persist": [],
+"human": [],
+"n_part": []
+},
+"S186": {
+"metric": {
+"agent_score": true,
+"frame_quality": false,
+"prediction_accuracy": false,
+"controllability": false,
+"human_judgement": false
+},
+"base": {
+"model_free": [
+"IMPALA",
+"PPO",
+"R2D2",
+"Rainbow"
+],
+"world_model": [
+"DreamerV3"
+],
+"video_generator": [],
+"llm": [
+"GPT-3",
+"GPT-4"
+],
+"human_reference": [
+"Human Expert",
+"human expert"
+]
+},
+"persist": [],
+"human": [],
+"n_part": []
+},
+"S196": {
+"metric": {
+"agent_score": true,
+"frame_quality": false,
+"prediction_accuracy": false,
+"controllability": false,
+"human_judgement": false
+},
+"base": {
+"model_free": [
+"PPO"
+],
+"world_model": [
+"Dreamer4",
+"DreamerV3",
+"TD-MPC2"
+],
+"video_generator": [],
+"llm": [
+"GPT-4"
+],
+"human_reference": []
+},
+"persist": [],
+"human": [],
+"n_part": []
+},
+"S206": {
+"metric": {
+"agent_score": true,
+"frame_quality": true,
+"prediction_accuracy": true,
+"controllability": false,
+"human_judgement": false
+},
+"base": {
+"model_free": [
+"IQL"
+],
+"world_model": [
+"Dreamer",
+"Genie",
+"MuZero",
+"PlaNet",
+"TD-MPC",
+"TD-MPC2"
+],
+"video_generator": [
+"Cosmos"
+],
+"llm": [],
+"human_reference": []
+},
+"persist": [
+"do, Jean Ponce, Xinlei Chen, Michael Rabbat, Yann LeCun, Mido Assran, and Nicolas Ballas. Revisiting feature prediction for learning visual representations from",
+"ing inputs lie near the encoder manifold; for large k, ϵ(k−1) may be large and the inputs drift off-manifold. Including large-k losses thus improves robust"
+],
+"human": [],
+"n_part": []
+},
+"S207": {
+"metric": {
+"agent_score": true,
+"frame_quality": false,
+"prediction_accuracy": false,
+"controllability": false,
+"human_judgement": false
+},
+"base": {
+"model_free": [
+"CURL",
+"DQN",
+"DrQ",
+"PPO",
+"Rainbow",
+"SPR"
+],
+"world_model": [
+"Dreamer",
+"DreamerV2",
+"MuZero",
+"SimPLe",
+"TWM"
+],
+"video_generator": [],
+"llm": [],
+"human_reference": []
+},
+"persist": [],
+"human": [],
+"n_part": []
+},
+"S215": {
+"metric": {
+"agent_score": false,
+"frame_quality": false,
+"prediction_accuracy": true,
+"controllability": true,
+"human_judgement": false
+},
+"base": {
+"model_free": [
+"PPO",
+"SPR"
+],
+"world_model": [
+"Dreamer",
+"DreamerV3",
+"DreamerV3XS",
+"IRIS",
+"STORM",
+"SimPLe",
+"TWM"
+],
+"video_generator": [],
+"llm": [],
+"human_reference": [
+"superhuman"
+]
+},
+"persist": [
+"ttened grid tokens and one action token. To assess the efficiency of Mamba and Mamba-2 in long-range modelling compared to Transformers and GRUs, which are wide",
+"ce of length lf = lg2 + 1, as depicted in Figure 3b. Since l ≫lf, the task demands strong long-range sequence modelling to ensure geometric and logical consiste",
+"Structure State space model based RL Structured SSMs were originally introduced to tackle long-range dependency challenges, complementing the transformer archit"
+],
+"human": [],
+"n_part": []
+},
+"S216": {
+"metric": {
+"agent_score": true,
+"frame_quality": false,
+"prediction_accuracy": false,
+"controllability": false,
+"human_judgement": false
+},
+"base": {
+"model_free": [
+"DQN",
+"PPO"
+],
+"world_model": [],
+"video_generator": [],
+"llm": [],
+"human_reference": []
+},
+"persist": [],
+"human": [],
+"n_part": []
+},
+"S224": {
+"metric": {
+"agent_score": false,
+"frame_quality": true,
+"prediction_accuracy": true,
+"controllability": false,
+"human_judgement": false
+},
+"base": {
+"model_free": [],
+"world_model": [
+"World Models"
+],
+"video_generator": [],
+"llm": [],
+"human_reference": []
+},
+"persist": [
+"at when a world model  has been learned, it contains stable dynamics with no collapse  or drifting.  In a context of a simulated autonomous driving, our mo"
+],
+"human": [],
+"n_part": []
+},
+"S226": {
+"metric": {
+"agent_score": true,
+"frame_quality": false,
+"prediction_accuracy": false,
+"controllability": false,
+"human_judgement": false
+},
+"base": {
+"model_free": [
+"CURL",
+"DrQ",
+"PPO",
+"SPR"
+],
+"world_model": [
+"Dreamer",
+"DreamerV2",
+"IRIS",
+"MuZero",
+"SimPLe"
+],
+"video_generator": [],
+"llm": [],
+"human_reference": [
+"Superhuman",
+"human player",
+"superhuman"
+]
+},
+"persist": [],
+"human": [],
+"n_part": []
+},
+"S230": {
+"metric": {
+"agent_score": false,
+"frame_quality": true,
+"prediction_accuracy": false,
+"controllability": false,
+"human_judgement": false
+},
+"base": {
+"model_free": [],
+"world_model": [],
+"video_generator": [],
+"llm": [
+"T5"
+],
+"human_reference": []
+},
+"persist": [],
+"human": [],
+"n_part": []
+},
+"S233": {
+"metric": {
+"agent_score": true,
+"frame_quality": false,
+"prediction_accuracy": true,
+"controllability": true,
+"human_judgement": false
+},
+"base": {
+"model_free": [
+"CQL"
+],
+"world_model": [],
+"video_generator": [],
+"llm": [],
+"human_reference": [
+"human expert"
+]
+},
+"persist": [],
+"human": [],
+"n_part": []
+},
+"S239": {
+"metric": {
+"agent_score": false,
+"frame_quality": true,
+"prediction_accuracy": true,
+"controllability": false,
+"human_judgement": false
+},
+"base": {
+"model_free": [],
+"world_model": [
+"Dreamer",
+"DreamerV3"
+],
+"video_generator": [
+"Cosmos"
+],
+"llm": [],
+"human_reference": []
+},
+"persist": [],
+"human": [],
+"n_part": []
+},
+"S240": {
+"metric": {
+"agent_score": true,
+"frame_quality": false,
+"prediction_accuracy": false,
+"controllability": false,
+"human_judgement": false
+},
+"base": {
+"model_free": [
+"QMIX",
+"QPLEX"
+],
+"world_model": [
+"MAG",
+"MAMBA"
+],
+"video_generator": [],
+"llm": [],
+"human_reference": []
+},
+"persist": [],
+"human": [],
+"n_part": []
+},
+"S242": {
+"metric": {
+"agent_score": false,
+"frame_quality": false,
+"prediction_accuracy": false,
+"controllability": false,
+"human_judgement": false
+},
+"base": {
+"model_free": [
+"IMPALA",
+"PPO"
+],
+"world_model": [],
+"video_generator": [],
+"llm": [],
+"human_reference": []
+},
+"persist": [],
+"human": [],
+"n_part": []
+},
+"S243": {
+"metric": {
+"agent_score": true,
+"frame_quality": false,
+"prediction_accuracy": true,
+"controllability": false,
+"human_judgement": false
+},
+"base": {
+"model_free": [
+"PPO",
+"SPR"
+],
+"world_model": [
+"DreamerV3",
+"EfficientZero",
+"Hieros",
+"IRIS",
+"SimPLe",
+"TWM",
+"World Models"
+],
+"video_generator": [],
+"llm": [],
+"human_reference": []
+},
+"persist": [],
+"human": [],
+"n_part": []
+},
+"S254": {
+"metric": {
+"agent_score": false,
+"frame_quality": false,
+"prediction_accuracy": false,
+"controllability": false,
+"human_judgement": false
+},
+"base": {
+"model_free": [
+"DrQ",
+"SAC"
+],
+"world_model": [
+"DreamerV3",
+"EfficientZero"
+],
+"video_generator": [],
+"llm": [],
+"human_reference": []
+},
+"persist": [
+"th procedurally generated mazes from a first-person perspective that assesses the agent’s long-term memory and self-localization (Pasukonis, Lillicrap, and Hafner 202",
+"e, making each learning step more effective. MemoryMaze. Finally, we evaluate our agent’s long-term memory and self-localization capabilities in MemoryMaze, specifica",
+"filtering mechanism must be able to distinguish between valuable exploratory behavior and persistent hallucination. Effective exploration requires the agent to"
+],
+"human": [],
+"n_part": []
+},
+"S260": {
+"metric": {
+"agent_score": false,
+"frame_quality": false,
+"prediction_accuracy": false,
+"controllability": false,
+"human_judgement": false
+},
+"base": {
+"model_free": [],
+"world_model": [
+"MuZero"
+],
+"video_generator": [],
+"llm": [],
+"human_reference": []
+},
+"persist": [],
+"human": [],
+"n_part": []
+},
+"S261": {
+"metric": {
+"agent_score": true,
+"frame_quality": false,
+"prediction_accuracy": true,
+"controllability": false,
+"human_judgement": false
+},
+"base": {
+"model_free": [],
+"world_model": [
+"DIAMOND",
+"DreamerV3",
+"IRIS",
+"MAMBA",
+"REM",
+"STORM",
+"SimPLe",
+"TWM"
+],
+"video_generator": [],
+"llm": [],
+"human_reference": [
+"Superhuman",
+"human player",
+"superhuman"
+]
+},
+"persist": [
+"achieve computational efficiency comparable to DIAMOND, while retaining the advantages of long-term memory. For reward and termination prediction, EDE- LINE utilizes",
+"ELINE’s superior ability to remember environmental features and maintain consistency when revisiting previously explored areas, a critical capability for effect",
+"imal performance (>0.97). In the more complex Crafter environment, which requires nuanced long-term memory and planning capabilities, Transformer achieves an average"
+],
+"human": [],
+"n_part": []
+},
+"S273": {
+"metric": {
+"agent_score": false,
+"frame_quality": false,
+"prediction_accuracy": false,
+"controllability": false,
+"human_judgement": false
+},
+"base": {
+"model_free": [
+"IQL",
+"MAPPO",
+"PPO",
+"SAC"
+],
+"world_model": [],
+"video_generator": [],
+"llm": [],
+"human_reference": []
+},
+"persist": [],
+"human": [],
+"n_part": []
+},
+"S276": {
+"metric": {
+"agent_score": false,
+"frame_quality": true,
+"prediction_accuracy": true,
+"controllability": true,
+"human_judgement": false
+},
+"base": {
+"model_free": [],
+"world_model": [
+"DIAMOND"
+],
+"video_generator": [
+"Diffusion Forcing"
+],
+"llm": [],
+"human_reference": []
+},
+"persist": [
+"eturn to its initial state, the generated environment often exhibits significant semantic drift. However, no prior work has quantified world stability, lim",
+"straightforward approach is to construct the training data with sequences where the agent revisits the same states multiple times while performing diverse act"
+],
+"human": [],
+"n_part": []
+},
+"S279": {
+"metric": {
+"agent_score": false,
+"frame_quality": false,
+"prediction_accuracy": false,
+"controllability": false,
+"human_judgement": false
+},
+"base": {
+"model_free": [
+"DDPG",
+"DQN",
+"PPO",
+"SAC"
+],
+"world_model": [
+"MBPO"
+],
+"video_generator": [],
+"llm": [],
+"human_reference": []
+},
+"persist": [],
+"human": [],
+"n_part": []
+},
+"S291": {
+"metric": {
+"agent_score": true,
+"frame_quality": false,
+"prediction_accuracy": false,
+"controllability": false,
+"human_judgement": false
+},
+"base": {
+"model_free": [
+"PPO"
+],
+"world_model": [
+"Dreamer",
+"DreamerV3",
+"EfficientZero",
+"IRIS",
+"MuZero",
+"REM",
+"STORM",
+"SimPLe"
+],
+"video_generator": [],
+"llm": [],
+"human_reference": [
+"superhuman"
+]
+},
+"persist": [],
+"human": [],
+"n_part": []
+},
+"S294": {
+"metric": {
+"agent_score": true,
+"frame_quality": false,
+"prediction_accuracy": false,
+"controllability": false,
+"human_judgement": false
+},
+"base": {
+"model_free": [],
+"world_model": [
+"Dreamer",
+"DreamerV2",
+"DreamerV2_IUTD1",
+"DreamerV2_IUTD10",
+"DreamerV2_IUTD16",
+"DreamerV2_IUTD2",
+"DreamerV2_IUTD4",
+"DreamerV2_IUTD7"
+],
+"video_generator": [],
+"llm": [],
+"human_reference": []
+},
+"persist": [],
+"human": [],
+"n_part": []
+},
+"S298": {
+"metric": {
+"agent_score": true,
+"frame_quality": true,
+"prediction_accuracy": true,
+"controllability": false,
+"human_judgement": true
+},
+"base": {
+"model_free": [
+"PPO"
+],
+"world_model": [
+"DreamerV3",
+"IRIS",
+"TD-MPC2",
+"World Models"
+],
+"video_generator": [],
+"llm": [
+"GPT-2",
+"GPT-4",
+"GPT-4o",
+"Gemini",
+"Qwen"
+],
+"human_reference": [
+"human expert"
+]
+},
+"persist": [],
+"human": [
+"navigates to the specific item or content, not just to a general page. Output Format with Likert Scale: Each next state will be evaluated on a fine-grained"
+],
+"n_part": []
+},
+"S299": {
+"metric": {
+"agent_score": false,
+"frame_quality": false,
+"prediction_accuracy": true,
+"controllability": false,
+"human_judgement": false
+},
+"base": {
+"model_free": [
+"PPO"
+],
+"world_model": [],
+"video_generator": [],
+"llm": [],
+"human_reference": []
+},
+"persist": [],
+"human": [],
+"n_part": []
+},
+"S306": {
+"metric": {
+"agent_score": false,
+"frame_quality": false,
+"prediction_accuracy": true,
+"controllability": false,
+"human_judgement": false
+},
+"base": {
+"model_free": [
+"A3C"
+],
+"world_model": [],
+"video_generator": [],
+"llm": [],
+"human_reference": []
+},
+"persist": [],
+"human": [],
+"n_part": []
+},
+"S307": {
+"metric": {
+"agent_score": true,
+"frame_quality": false,
+"prediction_accuracy": true,
+"controllability": false,
+"human_judgement": false
+},
+"base": {
+"model_free": [
+"MAPPO",
+"QMIX",
+"QPLEX"
+],
+"world_model": [
+"DreamerV2",
+"MAMBA"
+],
+"video_generator": [],
+"llm": [],
+"human_reference": []
+},
+"persist": [],
+"human": [],
+"n_part": []
+},
+"S308": {
+"metric": {
+"agent_score": false,
+"frame_quality": false,
+"prediction_accuracy": false,
+"controllability": false,
+"human_judgement": false
+},
+"base": {
+"model_free": [],
+"world_model": [
+"World Models"
+],
+"video_generator": [],
+"llm": [
+"GPT-2"
+],
+"human_reference": []
+},
+"persist": [],
+"human": [],
+"n_part": []
+},
+"S319": {
+"metric": {
+"agent_score": false,
+"frame_quality": false,
+"prediction_accuracy": false,
+"controllability": false,
+"human_judgement": false
+},
+"base": {
+"model_free": [],
+"world_model": [
+"World Models"
+],
+"video_generator": [],
+"llm": [
+"GPT-5"
+],
+"human_reference": []
+},
+"persist": [],
+"human": [],
+"n_part": []
+},
+"S320": {
+"metric": {
+"agent_score": true,
+"frame_quality": false,
+"prediction_accuracy": false,
+"controllability": true,
+"human_judgement": false
+},
+"base": {
+"model_free": [
+"IQL"
+],
+"world_model": [],
+"video_generator": [],
+"llm": [],
+"human_reference": []
+},
+"persist": [],
+"human": [],
+"n_part": []
+},
+"S327": {
+"metric": {
+"agent_score": false,
+"frame_quality": false,
+"prediction_accuracy": false,
+"controllability": false,
+"human_judgement": false
+},
+"base": {
+"model_free": [],
+"world_model": [],
+"video_generator": [],
+"llm": [],
+"human_reference": []
+},
+"persist": [],
+"human": [],
+"n_part": []
+},
+"S328": {
+"metric": {
+"agent_score": true,
+"frame_quality": false,
+"prediction_accuracy": true,
+"controllability": false,
+"human_judgement": false
+},
+"base": {
+"model_free": [
+"BBF"
+],
+"world_model": [
+"DIAMOND",
+"Dreamer",
+"DreamerV2",
+"DreamerV3",
+"EfficientZero",
+"IRIS",
+"STORM",
+"SimPLe"
+],
+"video_generator": [],
+"llm": [],
+"human_reference": []
+},
+"persist": [],
+"human": [],
+"n_part": []
+},
+"S329": {
+"metric": {
+"agent_score": true,
+"frame_quality": false,
+"prediction_accuracy": false,
+"controllability": false,
+"human_judgement": false
+},
+"base": {
+"model_free": [],
+"world_model": [
+"Dreamer",
+"DreamerPro",
+"DreamerPro1",
+"DreamerV3",
+"TD-MPC",
+"TD-MPC2",
+"TWISTER"
+],
+"video_generator": [],
+"llm": [],
+"human_reference": [
+"Superhuman"
+]
+},
+"persist": [],
+"human": [],
+"n_part": []
+},
+"S338": {
+"metric": {
+"agent_score": true,
+"frame_quality": false,
+"prediction_accuracy": true,
+"controllability": false,
+"human_judgement": false
+},
+"base": {
+"model_free": [],
+"world_model": [],
+"video_generator": [],
+"llm": [],
+"human_reference": []
+},
+"persist": [],
+"human": [],
+"n_part": []
+},
+"S341": {
+"metric": {
+"agent_score": true,
+"frame_quality": false,
+"prediction_accuracy": true,
+"controllability": false,
+"human_judgement": false
+},
+"base": {
+"model_free": [],
+"world_model": [],
+"video_generator": [],
+"llm": [],
+"human_reference": []
+},
+"persist": [],
+"human": [],
+"n_part": []
+},
+"S342": {
+"metric": {
+"agent_score": false,
+"frame_quality": false,
+"prediction_accuracy": false,
+"controllability": false,
+"human_judgement": false
+},
+"base": {
+"model_free": [
+"A3C",
+"PPO",
+"TRPO"
+],
+"world_model": [],
+"video_generator": [],
+"llm": [],
+"human_reference": []
+},
+"persist": [],
+"human": [],
+"n_part": []
+},
+"S343": {
+"metric": {
+"agent_score": false,
+"frame_quality": false,
+"prediction_accuracy": true,
+"controllability": true,
+"human_judgement": true
+},
+"base": {
+"model_free": [
+"A3C",
+"CURL",
+"D4PG",
+"DDPG",
+"DQN",
+"DrQ",
+"PPO",
+"Rainbow"
+],
+"world_model": [
+"Dreamer",
+"DreamerPro",
+"DreamerV1",
+"DreamerV2",
+"PlaNet",
+"SimPLe"
+],
+"video_generator": [],
+"llm": [],
+"human_reference": []
+},
+"persist": [],
+"human": [
+"esearch with human subjects... (a) Did you include the full text of instructions given to participants and screenshots, if applicable? [N/A] 14  (b) Did you descr",
+"RB) approvals, if applicable? [N/A] (c) Did you include the estimated hourly wage paid to participants and the total amount spent on participant compensation? [N/"
+],
+"n_part": []
+},
+"S346": {
+"metric": {
+"agent_score": false,
+"frame_quality": true,
+"prediction_accuracy": false,
+"controllability": true,
+"human_judgement": true
+},
+"base": {
+"model_free": [],
+"world_model": [
+"Genie",
+"World Models"
+],
+"video_generator": [],
+"llm": [],
+"human_reference": []
+},
+"persist": [],
+"human": [
+"ce (FVD), a video-level metric, which has been shown to have a high level of alignment to human evaluation on video quality (Unterthiner et al., 2019). For controllab"
+],
+"n_part": []
+},
+"S349": {
+"metric": {
+"agent_score": true,
+"frame_quality": true,
+"prediction_accuracy": true,
+"controllability": false,
+"human_judgement": false
+},
+"base": {
+"model_free": [
+"SPR"
+],
+"world_model": [
+"Dreamer",
+"DreamerV2",
+"DreamerV3",
+"EfficientZero",
+"IRIS",
+"SimPLe",
+"TWM"
+],
+"video_generator": [],
+"llm": [],
+"human_reference": []
+},
+"persist": [],
+"human": [],
+"n_part": []
+},
+"S353": {
+"metric": {
+"agent_score": true,
+"frame_quality": false,
+"prediction_accuracy": false,
+"controllability": false,
+"human_judgement": false
+},
+"base": {
+"model_free": [
+"IMPALA",
+"Rainbow"
+],
+"world_model": [
+"Dreamer",
+"MuZero"
+],
+"video_generator": [],
+"llm": [],
+"human_reference": []
+},
+"persist": [],
+"human": [],
+"n_part": []
+},
+"S354": {
+"metric": {
+"agent_score": true,
+"frame_quality": false,
+"prediction_accuracy": false,
+"controllability": false,
+"human_judgement": false
+},
+"base": {
+"model_free": [],
+"world_model": [
+"DreamerPro",
+"DreamerV2",
+"DreamerV3",
+"IRIS"
+],
+"video_generator": [],
+"llm": [],
+"human_reference": []
+},
+"persist": [
+"simply clearing the replay buffer. It achieves this by using a large buffer to store and revisit old experiences, but remains adaptable by using prioritizat"
+],
+"human": [],
+"n_part": []
+},
+"S356": {
+"metric": {
+"agent_score": true,
+"frame_quality": false,
+"prediction_accuracy": false,
+"controllability": false,
+"human_judgement": false
+},
+"base": {
+"model_free": [
+"A2C",
+"PPO"
+],
+"world_model": [],
+"video_generator": [],
+"llm": [],
+"human_reference": []
+},
+"persist": [],
+"human": [],
+"n_part": []
+},
+"S358": {
+"metric": {
+"agent_score": false,
+"frame_quality": true,
+"prediction_accuracy": false,
+"controllability": false,
+"human_judgement": false
+},
+"base": {
+"model_free": [],
+"world_model": [],
+"video_generator": [],
+"llm": [],
+"human_reference": []
+},
+"persist": [
+"periments We evaluate our method in terms of training and inference efﬁciency, as well as long-term memory capabilities. To this end, we utilize two long video datase",
+"uadratic complexity during training and linear complexity during inference. 5.1. Datasets Memory Maze. Memory Maze [51] is a 3D domain of randomized mazes, desig",
+"lexity during training and linear complexity during inference. 5.1. Datasets Memory Maze. Memory Maze [51] is a 3D domain of randomized mazes, designed for evalu"
+],
+"human": [],
+"n_part": []
+},
+"S359": {
+"metric": {
+"agent_score": true,
+"frame_quality": false,
+"prediction_accuracy": true,
+"controllability": false,
+"human_judgement": false
+},
+"base": {
+"model_free": [
+"BBF"
+],
+"world_model": [
+"DIAMOND",
+"Dreamer",
+"DreamerV2",
+"DreamerV3",
+"EfficientZero",
+"GameGAN",
+"Genie",
+"IRIS"
+],
+"video_generator": [],
+"llm": [],
+"human_reference": [
+"Superhuman",
+"human player",
+"superhuman"
+]
+},
+"persist": [
+"3a) in this regime leads to severe compounding error, causing the world model to quickly drift out of distribution. In contrast, the EDM-based diffusion w",
+"le to generate stable trajectories over hundreds of timesteps, although is more likely to drift out-of-distribution in less frequently visited areas of the"
+],
+"human": [],
+"n_part": []
+},
+"S363": {
+"metric": {
+"agent_score": false,
+"frame_quality": true,
+"prediction_accuracy": false,
+"controllability": false,
+"human_judgement": false
+},
+"base": {
+"model_free": [],
+"world_model": [],
+"video_generator": [],
+"llm": [],
+"human_reference": []
+},
+"persist": [],
+"human": [],
+"n_part": []
+},
+"S368": {
+"metric": {
+"agent_score": true,
+"frame_quality": false,
+"prediction_accuracy": false,
+"controllability": false,
+"human_judgement": false
+},
+"base": {
+"model_free": [
+"CQL",
+"IQL",
+"PPO"
+],
+"world_model": [
+"DIAMOND",
+"DreamerV2",
+"DreamerV3",
+"Genie",
+"IRIS",
+"STORM",
+"SimPLe",
+"TWM"
+],
+"video_generator": [
+"CogVideoX",
+"Cosmos"
+],
+"llm": [],
+"human_reference": []
+},
+"persist": [],
+"human": [],
+"n_part": []
+},
+"S371": {
+"metric": {
+"agent_score": false,
+"frame_quality": false,
+"prediction_accuracy": false,
+"controllability": false,
+"human_judgement": false
+},
+"base": {
+"model_free": [
+"A3C",
+"D4PG",
+"IQN",
+"PPO",
+"Rainbow"
+],
+"world_model": [
+"Dreamer",
+"DreamerV2",
+"MuZero",
+"SimPLe"
+],
+"video_generator": [],
+"llm": [],
+"human_reference": []
+},
+"persist": [],
+"human": [],
+"n_part": []
+},
+"S378": {
+"metric": {
+"agent_score": false,
+"frame_quality": true,
+"prediction_accuracy": false,
+"controllability": true,
+"human_judgement": true
+},
+"base": {
+"model_free": [],
+"world_model": [
+"Dreamer"
+],
+"video_generator": [
+"CogVideoX",
+"Vista"
+],
+"llm": [
+"T5"
+],
+"human_reference": []
+},
+"persist": [],
+"human": [
+"o validation set with 540 samples. For non-expert action conditioning, we conduct a human preference study among samples generated by different methods conditioned on",
+"valuable advice and discussions. We appreciate Huijie Wang’s assistance in conducting the user study and constructing the project webpage.  Appendix In the Appe"
+],
+"n_part": [
+"15 participants"
+]
+},
+"S381": {
+"metric": {
+"agent_score": true,
+"frame_quality": false,
+"prediction_accuracy": true,
+"controllability": false,
+"human_judgement": false
+},
+"base": {
+"model_free": [
+"DQN",
+"SAC"
+],
+"world_model": [
+"Dreamer",
+"DreamerV2",
+"DreamerV3",
+"EfficientZero",
+"IRIS",
+"MuZero",
+"STORM",
+"SimPLe"
+],
+"video_generator": [],
+"llm": [],
+"human_reference": []
+},
+"persist": [
+"ks. Inference. During the inference phase, UniZero’s latent world model uses the complete long-term memory stored in the KV cache and the information encoded in the c",
+"uestions: 1 How does UniZero perform compared to MuZero on VisualMatch tasks that require long-term memory? (Section 4.2) 2 In multitask learning on Atari, how does U",
+"ompare the performance of UniZero and MuZero on the VisualMatch benchmark, which requires long-term memory. The green horizontal dashed line represents the final succ"
+],
+"human": [],
+"n_part": []
+},
+"S383": {
+"metric": {
+"agent_score": true,
+"frame_quality": false,
+"prediction_accuracy": false,
+"controllability": false,
+"human_judgement": false
+},
+"base": {
+"model_free": [],
+"world_model": [],
+"video_generator": [],
+"llm": [],
+"human_reference": []
+},
+"persist": [],
+"human": [],
+"n_part": []
+},
+"S387": {
+"metric": {
+"agent_score": true,
+"frame_quality": false,
+"prediction_accuracy": false,
+"controllability": false,
+"human_judgement": false
+},
+"base": {
+"model_free": [
+"CQL",
+"DrQ",
+"PPO"
+],
+"world_model": [
+"DreamerV2",
+"DreamerV3"
+],
+"video_generator": [],
+"llm": [],
+"human_reference": [
+"human player"
+]
+},
+"persist": [],
+"human": [],
+"n_part": []
+},
+"S390": {
+"metric": {
+"agent_score": true,
+"frame_quality": false,
+"prediction_accuracy": false,
+"controllability": false,
+"human_judgement": false
+},
+"base": {
+"model_free": [
+"DQN",
+"DrQ",
+"IMPALA",
+"PPO",
+"R2D2",
+"Rainbow"
+],
+"world_model": [
+"Dreamer",
+"DreamerV1",
+"DreamerV2",
+"DreamerV3",
+"IRIS",
+"MuZero",
+"PlaNet",
+"SimPLe"
+],
+"video_generator": [],
+"llm": [],
+"human_reference": [
+"human performance",
+"human player",
+"human reference"
+]
+},
+"persist": [
+"and TWM41 integrate transformers, whereas R2I employs structured  state-space models for long-term memory50. TD-MPC243 learns deterministic dynamics to combine a pol",
+"s in Neural Information Processing Systems 29 (NeurIPS, 2016). 55.\t Machado, M. C. et al. Revisiting the arcade learning environment: evaluation protocols  and"
+],
+"human": [],
+"n_part": []
+},
+"S392": {
+"metric": {
+"agent_score": true,
+"frame_quality": false,
+"prediction_accuracy": true,
+"controllability": false,
+"human_judgement": false
+},
+"base": {
+"model_free": [],
+"world_model": [],
+"video_generator": [],
+"llm": [],
+"human_reference": []
+},
+"persist": [],
+"human": [],
+"n_part": []
+},
+"S394": {
+"metric": {
+"agent_score": false,
+"frame_quality": false,
+"prediction_accuracy": true,
+"controllability": false,
+"human_judgement": false
+},
+"base": {
+"model_free": [],
+"world_model": [],
+"video_generator": [],
+"llm": [],
+"human_reference": [
+"human player"
+]
+},
+"persist": [],
+"human": [],
+"n_part": []
+},
+"S396": {
+"metric": {
+"agent_score": true,
+"frame_quality": false,
+"prediction_accuracy": true,
+"controllability": false,
+"human_judgement": false
+},
+"base": {
+"model_free": [
+"CQL",
+"D4PG",
+"DQN",
+"IQN"
+],
+"world_model": [
+"MuZero",
+"REM"
+],
+"video_generator": [],
+"llm": [],
+"human_reference": []
+},
+"persist": [],
+"human": [],
+"n_part": []
+},
+"S400": {
+"metric": {
+"agent_score": false,
+"frame_quality": true,
+"prediction_accuracy": true,
+"controllability": false,
+"human_judgement": false
+},
+"base": {
+"model_free": [],
+"world_model": [],
+"video_generator": [
+"Diffusion Forcing",
+"Oasis"
+],
+"llm": [],
+"human_reference": []
+},
+"persist": [
+"crafter DFoT CameraCtrl Figure 6: Results on RealEstate (Zhou et al., 2018). We visualize loop closure consistency over a full camera rotation. The visual similar",
+"ented approach consistently outperforms others across all metrics, demonstrating superior long-term consistency and quality preservation. Figure 5 further substantiates th",
+"s. 6 Conclusion In conclusion, WORLDMEM tackles the longstanding challenge of maintaining long-term consistency in world simulation by employing a memory bank of past fram"
+],
+"human": [],
+"n_part": []
+},
+"S412": {
+"metric": {
+"agent_score": true,
+"frame_quality": false,
+"prediction_accuracy": false,
+"controllability": false,
+"human_judgement": false
+},
+"base": {
+"model_free": [
+"DQN"
+],
+"world_model": [
+"DreamerV2"
+],
+"video_generator": [],
+"llm": [],
+"human_reference": []
+},
+"persist": [],
+"human": [],
+"n_part": []
+},
+"S417": {
+"metric": {
+"agent_score": true,
+"frame_quality": false,
+"prediction_accuracy": false,
+"controllability": false,
+"human_judgement": false
+},
+"base": {
+"model_free": [
+"DQN"
+],
+"world_model": [
+"MuZero",
+"SimPLe"
+],
+"video_generator": [],
+"llm": [],
+"human_reference": []
+},
+"persist": [],
+"human": [],
+"n_part": []
+},
+"S431": {
+"metric": {
+"agent_score": true,
+"frame_quality": false,
+"prediction_accuracy": false,
+"controllability": false,
+"human_judgement": false
+},
+"base": {
+"model_free": [
+"PPO"
+],
+"world_model": [
+"DreamerV3"
+],
+"video_generator": [],
+"llm": [],
+"human_reference": [
+"HUMAN PERFORMANCE"
+]
+},
+"persist": [],
+"human": [],
+"n_part": []
+},
+"S433": {
+"metric": {
+"agent_score": false,
+"frame_quality": false,
+"prediction_accuracy": true,
+"controllability": false,
+"human_judgement": false
+},
+"base": {
+"model_free": [],
+"world_model": [],
+"video_generator": [],
+"llm": [
+"BERT",
+"GPT-2"
+],
+"human_reference": []
+},
+"persist": [],
+"human": [],
+"n_part": []
+},
+"S439": {
+"metric": {
+"agent_score": true,
+"frame_quality": false,
+"prediction_accuracy": false,
+"controllability": false,
+"human_judgement": false
+},
+"base": {
+"model_free": [],
+"world_model": [
+"Dreamer",
+"DreamerV2"
+],
+"video_generator": [],
+"llm": [],
+"human_reference": []
+},
+"persist": [
+"ermediate rewards for activating the pads. To remove the orthogonal challenge of learning long-term memory (Gregor et al., 2019), the history of previously activated"
+],
+"human": [],
+"n_part": []
+},
+"S443": {
+"metric": {
+"agent_score": false,
+"frame_quality": false,
+"prediction_accuracy": true,
+"controllability": false,
+"human_judgement": false
+},
+"base": {
+"model_free": [
+"PPO"
+],
+"world_model": [
+"Dreamer",
+"IRIS",
+"STORM",
+"TWM"
+],
+"video_generator": [],
+"llm": [],
+"human_reference": [
+"human expert"
+]
+},
+"persist": [
+"espite these monotonic improvements, scaling alone does not yet definitively overcome the persistent negative transfer inherent in multi-task learning, as indiv"
+],
+"human": [],
+"n_part": []
+},
+"S444": {
+"metric": {
+"agent_score": true,
+"frame_quality": false,
+"prediction_accuracy": false,
+"controllability": false,
+"human_judgement": false
+},
+"base": {
+"model_free": [
+"PPO",
+"SAC"
+],
+"world_model": [
+"Dreamer",
+"DreamerV3"
+],
+"video_generator": [],
+"llm": [],
+"human_reference": []
+},
+"persist": [],
+"human": [],
+"n_part": []
+},
+"S453": {
+"metric": {
+"agent_score": false,
+"frame_quality": false,
+"prediction_accuracy": true,
+"controllability": true,
+"human_judgement": false
+},
+"base": {
+"model_free": [
+"PPO"
+],
+"world_model": [],
+"video_generator": [],
+"llm": [],
+"human_reference": []
+},
+"persist": [],
+"human": [],
+"n_part": []
+},
+"S460": {
+"metric": {
+"agent_score": false,
+"frame_quality": false,
+"prediction_accuracy": true,
+"controllability": false,
+"human_judgement": false
+},
+"base": {
+"model_free": [],
+"world_model": [],
+"video_generator": [],
+"llm": [],
+"human_reference": []
+},
+"persist": [],
+"human": [],
+"n_part": []
+},
+"S464": {
+"metric": {
+"agent_score": false,
+"frame_quality": false,
+"prediction_accuracy": true,
+"controllability": false,
+"human_judgement": false
+},
+"base": {
+"model_free": [
+"PPO"
+],
+"world_model": [
+"SimPLe",
+"World Models"
+],
+"video_generator": [],
+"llm": [],
+"human_reference": []
+},
+"persist": [],
+"human": [],
+"n_part": []
+},
+"S466": {
+"metric": {
+"agent_score": true,
+"frame_quality": true,
+"prediction_accuracy": true,
+"controllability": false,
+"human_judgement": false
+},
+"base": {
+"model_free": [
+"DQN",
+"PPO"
+],
+"world_model": [],
+"video_generator": [],
+"llm": [],
+"human_reference": []
+},
+"persist": [
+"s shown in Fig. 3, our model architecture is mainly composed of three parts which are: 1) long-term memory module; 2) short-term memory module; and 3) image predictio",
+"on. We will make a detailed illustration of the sub-modules in the following sections. A. Long-Term Memory Module Because of the partial observability, a long-term me",
+"he following sections. A. Long-Term Memory Module Because of the partial observability, a long-term memory is required to integrate the history information, and thus"
+],
+"human": [],
+"n_part": []
+},
+"S467": {
+"metric": {
+"agent_score": false,
+"frame_quality": false,
+"prediction_accuracy": false,
+"controllability": true,
+"human_judgement": false
+},
+"base": {
+"model_free": [
+"DQN",
+"PPO",
+"TRPO"
+],
+"world_model": [],
+"video_generator": [],
+"llm": [],
+"human_reference": []
+},
+"persist": [],
+"human": [],
+"n_part": []
+},
+"S468": {
+"metric": {
+"agent_score": true,
+"frame_quality": false,
+"prediction_accuracy": false,
+"controllability": false,
+"human_judgement": false
+},
+"base": {
+"model_free": [],
+"world_model": [
+"DreamerV3"
+],
+"video_generator": [],
+"llm": [],
+"human_reference": []
+},
+"persist": [],
+"human": [],
+"n_part": []
+},
+"S470": {
+"metric": {
+"agent_score": true,
+"frame_quality": true,
+"prediction_accuracy": false,
+"controllability": false,
+"human_judgement": true
+},
+"base": {
+"model_free": [],
+"world_model": [],
+"video_generator": [],
+"llm": [
+"GPT-4"
+],
+"human_reference": [
+"human expert"
+]
+},
+"persist": [],
+"human": [
+"t human annotators, showing moderate-to-strong interannotator agreement between GPT-4 and human ratings (Avg. κ = 0.74; Object: κ = 0.96; Action: κ = 0.75; Distrac",
+"ll as a short text justification for that assessment. To validate this metric, two expert human raters produced gold labels for 200 physical reality alignment jud"
+],
+"n_part": [
+"4 raters"
+]
+},
+"S473": {
+"metric": {
+"agent_score": true,
+"frame_quality": false,
+"prediction_accuracy": true,
+"controllability": false,
+"human_judgement": false
+},
+"base": {
+"model_free": [
+"CQL"
+],
+"world_model": [
+"TreeQN"
+],
+"video_generator": [],
+"llm": [],
+"human_reference": []
+},
+"persist": [],
+"human": [],
+"n_part": []
+},
+"S478": {
+"metric": {
+"agent_score": false,
+"frame_quality": false,
+"prediction_accuracy": false,
+"controllability": false,
+"human_judgement": false
+},
+"base": {
+"model_free": [
+"A3C",
+"DQN",
+"IQN",
+"PPO",
+"Rainbow"
+],
+"world_model": [
+"Dreamer",
+"DreamerV1",
+"DreamerV2",
+"MuZero",
+"PlaNet",
+"SimPLe"
+],
+"video_generator": [],
+"llm": [],
+"human_reference": [
+"Human Gamer",
+"human gamer",
+"superhuman"
+]
+},
+"persist": [],
+"human": [],
+"n_part": []
+},
+"S479": {
+"metric": {
+"agent_score": false,
+"frame_quality": false,
+"prediction_accuracy": false,
+"controllability": false,
+"human_judgement": false
+},
+"base": {
+"model_free": [
+"IMPALA"
+],
+"world_model": [
+"DreamerV3"
+],
+"video_generator": [],
+"llm": [],
+"human_reference": []
+},
+"persist": [],
+"human": [],
+"n_part": []
+},
+"S489": {
+"metric": {
+"agent_score": false,
+"frame_quality": false,
+"prediction_accuracy": false,
+"controllability": false,
+"human_judgement": false
+},
+"base": {
+"model_free": [
+"IQL",
+"MAPPO",
+"PPO"
+],
+"world_model": [],
+"video_generator": [],
+"llm": [],
+"human_reference": []
+},
+"persist": [],
+"human": [],
+"n_part": []
+},
+"S490": {
+"metric": {
+"agent_score": false,
+"frame_quality": false,
+"prediction_accuracy": false,
+"controllability": true,
+"human_judgement": true
+},
+"base": {
+"model_free": [],
+"world_model": [],
+"video_generator": [],
+"llm": [
+"GPT-3",
+"GPT-4",
+"GPT-4o",
+"GPT4",
+"GPT4o",
+"Llama3"
+],
+"human_reference": []
+},
+"persist": [],
+"human": [
+"appendix, we present the following: • A qualitative example of our UNBOUNDED in Sec. A. • Human evaluation results for LLM as game engine in Sec. B. • Human evaluatio",
+"f our UNBOUNDED in Sec. A. • Human evaluation results for LLM as game engine in Sec. B. • Human evaluation results for dynamic regional IP-Adapter in Sec. C. • Evalua"
+],
+"n_part": [
+"100 users"
+]
+}
+}
