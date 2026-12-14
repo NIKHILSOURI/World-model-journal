@@ -164,3 +164,33 @@ Status, 14 December 2026: started. 128 of the 155 papers are coded in `coding/co
 2. **Opening case.** Decided: the Atari case (two hours of play, days of GPU time).
 3. **Title.** One of the options in Section 4.
 4. **Reviews table.** List the existing surveys by lens: model-based RL, video world models, generative game engines, machine-learned procedural content generation, and world models for driving or embodied AI. This needs a related-work search; the screening data does not cover it.
+
+## 9. Remaining steps (status on 14 December 2026)
+
+Done: the narration and the Atari opening case are agreed, and 128 of the 155 included studies are coded in `coding/coding.csv`.
+
+**Decisions for the team.** These are items 1, 3 and 4 in Section 8: the venue filter, the title and the reviews table.
+
+**Finish the coding.**
+
+- 27 studies still need a PDF, 16 screened by Sameen and 11 by Tarun. `coding/README.md` lists them with DOIs.
+- Each reviewer spot-checks five to ten rows of `coding/coding.csv` against the papers before any count goes into the paper.
+
+**Check these facts.**
+
+- S489: Tarun adds the headline result.
+- I230: add the missing authors.
+- IRIS: record the hardware behind "about seven days".
+- S054: take the numbers from the ICML version.
+- DreamerV2: confirm whether 200M counts frames or agent steps.
+- Seed count: confirm it before we write "months of GPU time".
+- S193: the PDF we received is S342. The correct paper is Li et al. 2022, JIFS, DOI 10.3233/JIFS-211935, and S193 stays not retrieved unless we find it.
+
+**Drafting order.** Once the items above are settled:
+
+1. Method, using the PRISMA numbers in `00_overview.md`.
+2. Results: Sections 4 to 7.
+3. Discussion, built on the vision table.
+4. Introduction and Conclusion, both built on the Atari case.
+
+**Housekeeping.** Commit or delete three untracked files in `screening_bundle/fulltext_screening/`: `FINALS/`, `fulltext_nikhil_32_screened.json` and `sameen_papers_to_download.md`. Delete the merged local branches.
