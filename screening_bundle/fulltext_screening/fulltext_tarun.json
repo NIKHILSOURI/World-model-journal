@@ -1,0 +1,1512 @@
+{
+  "tool": "fulltext-desk",
+  "schema": 3,
+  "kind": "fulltext-decisions",
+  "review": "Interactive World Models for Games and Virtual Environments",
+  "screener": "Tarun",
+  "reviewer": "Tarun",
+  "corpus_name": "fulltext_corpus.json",
+  "assigned": 62,
+  "listed": 60,
+  "criteria_version": "2026-10-29",
+  "criteria_source": "builtin",
+  "exported_at": "2026-11-30T21:32:08.479Z",
+  "note": "This screener's own work only. Papers not listed are still to do, or were settled at retrieval (see fulltext_corpus.json).",
+  "decisions": [
+    {
+      "corpus_id": "I086",
+      "title": "AnimeGamer: Infinite Anime Life Simulation with Next Game State Prediction",
+      "owner": "Tarun",
+      "decision": "include",
+      "primary": "",
+      "codes": [],
+      "checks": {
+        "I2/E2": "pass",
+        "I1/E1": "pass",
+        "I6/E6": "pass",
+        "I3/E3": "pass",
+        "I4/E4": "pass",
+        "I5/E5": "pass"
+      },
+      "category": "C1",
+      "also": [
+        "C2",
+        "C3"
+      ],
+      "summary": "The player types what an anime character should do next. AnimeGamer uses the earlier shots to generate a new clip and update the character’s state for the next turn.\n\nA turn takes 24 seconds. Human judges gave AnimeGamer 9.95 for following the player’s instructions, versus 7.37 for the best comparison on that measure.",
+      "flagged": false,
+      "note": "Anime life simulation with turn-based text control. A multimodal model uses earlier animation shots and the current instruction to predict the next shot representation and update character attributes. A video diffusion model renders the shot. Prior visual context carries events forward between turns.\n\nInference takes 24 seconds per turn. The experiment measures turn-level instruction following and consistency.",
+      "secs": 1696,
+      "ts": "2026-11-09T08:29:16.000Z"
+    },
+    {
+      "corpus_id": "S460",
+      "title": "Variational Causal Dynamics: Discovering Modular World Models from Interventions",
+      "owner": "Tarun",
+      "decision": "include",
+      "primary": "",
+      "codes": [],
+      "checks": {
+        "I2/E2": "pass",
+        "I1/E1": "pass",
+        "I6/E6": "pass",
+        "I3/E3": "pass",
+        "I4/E4": "pass",
+        "I5/E5": "pass"
+      },
+      "category": "C1",
+      "also": [
+        "C5"
+      ],
+      "summary": "The simulation has four particles that exert forces on each other. The agent applies force directly to particle 4 only. The model uses images and the applied force to predict how the four particles move.\n\nThe study measured how closely the model’s internal variables matched the particles’ actual positions. It scored 0.908 versus 0.715 for the recurrent model used for comparison. It also needed less new data to adapt when particle 1 could only move vertically.",
+      "flagged": false,
+      "note": "Interactive four-particle physics simulator. Force applied to one particle is the action. The variational latent model predicts changes to the coupled particle system through separate causal transition mechanisms. Adaptation updates the affected mechanisms after an intervention.",
+      "secs": 2521,
+      "ts": "2026-11-09T09:15:17.000Z"
+    },
+    {
+      "corpus_id": "S489",
+      "title": "Multiagent Model-based Credit Assignment for Continuous Control",
+      "owner": "Tarun",
+      "decision": "include",
+      "primary": "",
+      "codes": [],
+      "checks": {
+        "I2/E2": "pass",
+        "I1/E1": "pass",
+        "I6/E6": "pass",
+        "I3/E3": "pass",
+        "I4/E4": "pass",
+        "I5/E5": "pass"
+      },
+      "category": "C2",
+      "also": [],
+      "summary": "Each limb of a simulated MuJoCo cheetah or ant robot acts as a separate agent. A learned model of how the robot moves is used to judge how much each limb's action contributed to the shared reward.\n\nTarun to add the headline result from the paper.",
+      "flagged": false,
+      "note": "Team ruling, 14 December 2026. Include: the only tests are simulated MuJoCo cheetah and ant locomotion, and simulated MuJoCo robots pass I6 under the existing ruling. Learned dynamics model used for multi-agent credit assignment (I3, I4 pass). Summary drafted from the screening note; result figure still to add.",
+      "secs": 2794,
+      "ts": "2026-12-14T12:00:00.000Z"
+    },
+    {
+      "corpus_id": "S294",
+      "title": "DYNAMIC UPDATE-TO-DATA RATIO: MINIMIZING WORLD MODEL OVERFITTING",
+      "owner": "Tarun",
+      "decision": "include",
+      "primary": "",
+      "codes": [],
+      "checks": {
+        "I2/E2": "pass",
+        "I1/E1": "pass",
+        "I6/E6": "pass",
+        "I3/E3": "pass",
+        "I4/E4": "pass",
+        "I5/E5": "pass"
+      },
+      "category": "C5",
+      "also": [
+        "C4"
+      ],
+      "summary": "DreamerV2 learns how actions change a game. This method tests its predictions on recent gameplay kept out of training. It uses those errors to decide how often to update the model.\n\nOn Atari 100k, the average of the middle half of the normalized scores was about four times as high as with DreamerV2’s fixed update schedule.",
+      "flagged": false,
+      "note": "DreamerV2 predicts latent next states from actions and generates imagined transitions for policy training. The proposed scheduler adjusts updates using a rolling validation set of recently collected experience. The study addresses underfitting and overfitting while retaining the dynamics architecture.\n\nAtari 100k interquartile mean is roughly four times the fixed default. DeepMind Control experiments also compare dynamic scheduling against fixed update ratios. The hyperparameter sweep establishes a tuning comparison. The Atari score alone does not quantify wall-clock savings.",
+      "secs": 1326,
+      "ts": "2026-11-09T10:34:57.000Z"
+    },
+    {
+      "corpus_id": "S353",
+      "title": "Thinker: Learning to Plan and Act",
+      "owner": "Tarun",
+      "decision": "include",
+      "primary": "",
+      "codes": [],
+      "checks": {
+        "I2/E2": "pass",
+        "I1/E1": "pass",
+        "I6/E6": "pass",
+        "I3/E3": "pass",
+        "I4/E4": "pass",
+        "I5/E5": "pass"
+      },
+      "category": "C2",
+      "also": [
+        "C1"
+      ],
+      "summary": "Thinker lets an agent try a move in a learned model, reset to its current position, and try another move before acting in the game.\n\nIn Sokoban, the goal is to push boxes onto target squares. After 50 million frames of training, Thinker solved 94.5% of the puzzles. The same learning algorithm without the option to try moves in the model solved 56.7%.",
+      "flagged": false,
+      "note": "Thinker distinguishes three operations in Sokoban and Atari. An imaginary action advances the learned dynamics, a reset returns to the current real state, and a real action commits the move. A search tree stores the branches and exposes observations to the policy.\n\nSokoban success reached 94.5% at 50 million frames versus 56.7% with the same learning algorithm in the unwrapped environment. The result measures planning support for an agent acting in the original game.",
+      "secs": 2709,
+      "ts": "2026-11-09T11:28:06.000Z"
+    },
+    {
+      "corpus_id": "S479",
+      "title": "World Model Agents with Change-Based Intrinsic Motivation",
+      "owner": "Tarun",
+      "decision": "include",
+      "primary": "",
+      "codes": [],
+      "checks": {
+        "I2/E2": "pass",
+        "I1/E1": "pass",
+        "I6/E6": "pass",
+        "I3/E3": "pass",
+        "I4/E4": "pass",
+        "I5/E5": "pass"
+      },
+      "category": "C2",
+      "also": [
+        "C5"
+      ],
+      "summary": "DreamerV3 predicts the effect of each action and uses those predictions to train its policy. The authors add a reward for exploring changes in what the agent sees.\n\nIn Crafter, where the agent gathers resources and makes tools, that extra reward raised game scores slightly. In MiniGrid’s navigation puzzles, scores were lower and varied more between runs. The comparison used five runs per setup.",
+      "flagged": false,
+      "note": "In sparse-reward Crafter and MiniGrid, DreamerV3 generates action-conditioned latent rollouts for policy learning. Change-based exploration supplies intrinsic rewards that influence which parts of the environment the policy visits.\n\nFive from-scratch runs per configuration use 1M steps in Crafter and 3M in MiniGrid. The intervention modestly improves Crafter returns but lowers returns and increases variance in MiniGrid. Transfer results come from one run per configuration.",
+      "secs": 1561,
+      "ts": "2026-11-09T12:00:07.000Z"
+    },
+    {
+      "corpus_id": "S356",
+      "title": "Inferring Time-delayed Causal Relations in POMDPs from the Principle of Independence of Cause and Mechanism",
+      "owner": "Tarun",
+      "decision": "include",
+      "primary": "",
+      "codes": [],
+      "checks": {
+        "I2/E2": "pass",
+        "I1/E1": "pass",
+        "I6/E6": "pass",
+        "I3/E3": "pass",
+        "I4/E4": "pass",
+        "I5/E5": "pass"
+      },
+      "category": "C3",
+      "also": [
+        "C2"
+      ],
+      "summary": "The model learns which past events it needs to remember to predict the delayed effects of actions. A planner uses those predictions to choose a move in VizDoom, a first-person game simulator.\n\nIt earned higher episode scores than models that relied on recent observations or recurrent memory. For rare rewards, it caught 87% of the events and was correct 86% of the times it predicted one.",
+      "flagged": false,
+      "note": "VizDoom supplies an in-scope test independent of the robot tasks. The learned transition model extends the partially observed state with memory variables for earlier events whose effects are delayed. The resulting action-conditioned predictor supports tree search.\n\nThe planner exceeded recurrent and history-stacking baselines on episode scores. The memory mechanism is evaluated on delayed effects rather than on visual reconstruction.",
+      "secs": 2545,
+      "ts": "2026-11-09T12:46:32.000Z"
+    },
+    {
+      "corpus_id": "S095",
+      "title": "Action-Conditioned Transformers for Decentralized Multi-Agent World Models",
+      "owner": "Tarun",
+      "decision": "include",
+      "primary": "",
+      "codes": [],
+      "checks": {
+        "I2/E2": "pass",
+        "I1/E1": "pass",
+        "I6/E6": "pass",
+        "I3/E3": "pass",
+        "I4/E4": "pass",
+        "I5/E5": "pass"
+      },
+      "category": "C1",
+      "also": [
+        "C2"
+      ],
+      "summary": "In StarCraft, each agent controls units that need to coordinate in battle. MACT uses the agents’ planned actions and shared team information to predict how the battle state will change.\n\nAcross 12 maps with matched training budgets, its average win rate was 67.4% versus 52.0% for the strongest comparison overall. Every method failed to win on the 6h_vs_8z map.",
+      "flagged": false,
+      "note": "A Transformer with Perceiver cross-agent context predicts future team latents in cooperative StarCraft micromanagement. The prediction objective receives each agent’s action sequence. The ablation isolates the effect of action conditioning.\n\nAcross 12 maps at matched budgets, mean win rate was 67.4% versus 52.0% for the strongest aggregate baseline (Table 2). Every method scored zero on 6h_vs_8z. The results concern coordination and control in the game.",
+      "secs": 2558,
+      "ts": "2026-11-09T13:32:10.000Z"
+    },
+    {
+      "corpus_id": "S360",
+      "title": "Regularizing Model Predictive Control for pixel-based long-horizon tasks",
+      "owner": "Tarun",
+      "decision": "include",
+      "primary": "",
+      "codes": [],
+      "checks": {
+        "I2/E2": "pass",
+        "I1/E1": "pass",
+        "I6/E6": "pass",
+        "I3/E3": "pass",
+        "I4/E4": "pass",
+        "I5/E5": "pass"
+      },
+      "category": "C2",
+      "also": [
+        "C4"
+      ],
+      "summary": "The planner starts from an image and uses a learned model to try different sequences of moves. It also estimates how good the predicted situation will be at the end of each sequence.\n\nIn Cup Catch, the agent moves a cup to catch a ball. After 100,000 steps, the method scored 931 versus 635 for TD-MPC, the comparison planner.",
+      "flagged": false,
+      "note": "DeepMind Control tasks include catching, spinning and balancing. The model takes a visual state embedding and candidate controls, predicts latent successor states, and supports finite-horizon search with a learned terminal value.\n\nThe proposed configuration has 1.5M parameters. At 100,000 environment steps it scored 931 versus 635 for TD-MPC on Cup Catch. The reported 20.88% mean improvement comes from the separate six-task ablation.",
+      "secs": 1976,
+      "ts": "2026-11-09T14:08:06.000Z"
+    },
+    {
+      "corpus_id": "S420",
+      "title": "PHYSICAL WORLD GENERATION MODELS EMBEDDED IN DIGITAL TWIN FRAMEWORK: A NOVEL PARADIGM",
+      "owner": "Tarun",
+      "decision": "exclude",
+      "primary": "E5",
+      "codes": [
+        "E5"
+      ],
+      "checks": {
+        "I2/E2": "pass",
+        "I1/E1": "pass",
+        "I6/E6": "pass",
+        "I3/E3": "pass",
+        "I4/E4": "pass",
+        "I5/E5": "fail"
+      },
+      "category": "",
+      "also": [],
+      "summary": "",
+      "flagged": false,
+      "note": "Team ruling, 14 December 2026: exclude E5 confirmed. The reported numbers come from separate or cited systems, not the proposed framework.\n\nE5. The paper proposes a digital-twin framework combining learned physical annotation, environment generation and motion models. The 24 FPS figure describes Genie 3, and the annotation gain comes from a cited component. Evaluation of the integrated system is absent.",
+      "secs": 997,
+      "ts": "2026-12-14T12:30:00.000Z"
+    },
+    {
+      "corpus_id": "S320",
+      "title": "Addressing Optimism Bias in Sequence Modeling for Reinforcement Learning",
+      "owner": "Tarun",
+      "decision": "include",
+      "primary": "",
+      "codes": [],
+      "checks": {
+        "I2/E2": "pass",
+        "I1/E1": "pass",
+        "I6/E6": "pass",
+        "I3/E3": "pass",
+        "I4/E4": "pass",
+        "I5/E5": "pass"
+      },
+      "category": "C2",
+      "also": [
+        "C1",
+        "C5"
+      ],
+      "summary": "One model proposes actions for a simulated car. A second predicts several possible outcomes, such as the car ahead braking suddenly. The planner chooses a sequence of actions based on those outcomes.\n\nIn the simplified braking test, it succeeded in 100% of trials versus 91.7% for the comparison search method. IQL, a different learning algorithm, performed better on the CARLA town-driving test.",
+      "flagged": false,
+      "note": "Separate Transformers model the driving policy and environment dynamics. The world model generates several plausible trajectories for the same candidate steering and speed plan, allowing search to account for uncertain outcomes. Tests use a toy braking simulation and CARLA.\n\nToy braking success was 100% versus 91.7% for aggressive Trajectory Transformer search. On CARLA NoCrash the method exceeded the other sequence models, while IQL performed better overall.",
+      "secs": 2492,
+      "ts": "2026-11-14T09:04:32.000Z"
+    },
+    {
+      "corpus_id": "S327",
+      "title": "Learning to play with intrinsically-motivated, self-aware agents",
+      "owner": "Tarun",
+      "decision": "include",
+      "primary": "",
+      "codes": [],
+      "checks": {
+        "I2/E2": "pass",
+        "I1/E1": "pass",
+        "I6/E6": "pass",
+        "I3/E3": "pass",
+        "I4/E4": "pass",
+        "I5/E5": "pass"
+      },
+      "category": "C2",
+      "also": [
+        "C1"
+      ],
+      "summary": "An agent in a simulated room can move around and apply forces to objects. One model predicts what it will see after an action. A second estimates where those predictions are weakest and guides exploration.\n\nOn a separate test of locating objects in images, the agent trained this way had an average error of 5.94 pixels. Training with random play from random starts gave an error of 15.04 pixels.",
+      "flagged": false,
+      "note": "The Unity experiment uses a room with movable objects. Based on rendered RGB observations, the world model predicts the effects of navigation and applied forces. A separate model estimates prediction errors and guides exploration toward unfamiliar interactions.\n\nIn the single-object setup, active exploration achieved 5.94 pixels of localization error versus 15.04 with random play and random starts. The result depends on the controlled room and action setup.",
+      "secs": 1407,
+      "ts": "2026-11-14T09:31:59.000Z"
+    },
+    {
+      "corpus_id": "S453",
+      "title": "Causal Dynamics Learning for Task-Independent State Abstraction",
+      "owner": "Tarun",
+      "decision": "include",
+      "primary": "",
+      "codes": [],
+      "checks": {
+        "I2/E2": "pass",
+        "I1/E1": "pass",
+        "I6/E6": "pass",
+        "I3/E3": "pass",
+        "I4/E4": "pass",
+        "I5/E5": "pass"
+      },
+      "category": "C1",
+      "also": [
+        "C2",
+        "C5"
+      ],
+      "summary": "The agent changes the color of one object in a simulator. The model learns which other objects are affected and predicts how their colors change.\n\nOn the version with the most connected objects, it scored 99.1% for identifying which causal links were present, versus 97.7% for the comparison model.",
+      "flagged": false,
+      "note": "Team ruling, 14 December 2026: include confirmed. The colour-change simulator results stand on their own.\n\nIn the color-change simulator, choosing an object’s color affects causally connected objects. The model learns action-conditioned transitions over object features and identifies which state variables matter for downstream tasks.\n\nCausal-graph accuracy on the full-graph variant was 99.1% versus 97.7% for Reg (Table 1). Color prediction was also tested on unfamiliar states. The independent color-change experiment supports inclusion. The other evaluation is robot manipulation.",
+      "secs": 1379,
+      "ts": "2026-12-14T12:30:00.000Z"
+    },
+    {
+      "corpus_id": "S454",
+      "title": "Empowering Multimodal Large Language Model as A Small Rule-Abiding World Simulator",
+      "owner": "Tarun",
+      "decision": "include",
+      "primary": "",
+      "codes": [],
+      "checks": {
+        "I2/E2": "pass",
+        "I1/E1": "pass",
+        "I6/E6": "pass",
+        "I3/E3": "pass",
+        "I4/E4": "pass",
+        "I5/E5": "pass"
+      },
+      "category": "C1",
+      "also": [
+        "C2",
+        "C4"
+      ],
+      "summary": "The model gets an image of a 2048 board and a written move, such as sliding the tiles left. It generates an image of the board after that move.\n\nAdding descriptions of what changed during training raised the rule-following score from 0.112 to 0.612. The generated images were also closer to the reference images. The image difference score, FID, fell from 516 to 92.",
+      "flagged": false,
+      "note": "A multimodal language model takes a puzzle-board image and a requested move in text and predicts the next board image. The resulting board can be checked against the rules of the game.\n\nIn the 2048 experiment, integrated transition text increases the rule-following score from 0.112 to 0.612 and improves FID from 516 to 92 (Table I). The two metrics capture rule compliance and visual fidelity separately.",
+      "secs": 2850,
+      "ts": "2026-11-14T10:51:28.000Z"
+    },
+    {
+      "corpus_id": "S215",
+      "title": "DRAMA: MAMBA-ENABLED MODEL-BASED REINFORCEMENT LEARNING IS SAMPLE AND PARAMETER EFFICIENT",
+      "owner": "Tarun",
+      "decision": "include",
+      "primary": "",
+      "codes": [],
+      "checks": {
+        "I2/E2": "pass",
+        "I1/E1": "pass",
+        "I6/E6": "pass",
+        "I3/E3": "pass",
+        "I4/E4": "pass",
+        "I5/E5": "pass"
+      },
+      "category": "C4",
+      "also": [
+        "C1",
+        "C3"
+      ],
+      "summary": "DRAMA turns Atari images into a compact game state. It uses a sequence model called Mamba-2 to predict how that state changes after each action. The agent trains on those predicted situations.\n\nThe world model has 7 million trainable parameters. On Atari 100k, it scored 105 on average on a scale where 100 is the human reference. Sampling training experiences uniformly gave a score of 80.",
+      "flagged": false,
+      "note": "Mamba-2 is the sequence backbone of a latent world model that predicts future observations from Atari actions. Imagined rollouts train the policy. Grid World tests probe retention as the sequence length changes.\n\nThe world model has 7M trainable parameters. The Atari 100k mean and median human-normalized scores are 105% and 27%. Uniform sampling gives an 80% mean with a similar median, so the score also reflects the sampling method.",
+      "secs": 2111,
+      "ts": "2026-11-14T11:32:39.000Z"
+    },
+    {
+      "corpus_id": "S488",
+      "title": "Bootstrap estimated uncertainty of the environment model for model-based reinforcement learning",
+      "owner": "Tarun",
+      "decision": "include",
+      "primary": "",
+      "codes": [],
+      "checks": {
+        "I2/E2": "pass",
+        "I1/E1": "pass",
+        "I6/E6": "pass",
+        "I3/E3": "pass",
+        "I4/E4": "pass",
+        "I5/E5": "pass"
+      },
+      "category": "C2",
+      "also": [
+        "C1"
+      ],
+      "summary": "TreeQN uses a learned model to predict what happens after each move. This version makes several predictions for the same move and treats disagreement as a sign that the agent should explore it.\n\nIt predicted rewards more accurately in a box-pushing puzzle and scored higher than the original TreeQN on eight of the nine Atari games tested.",
+      "flagged": false,
+      "note": "Bootstrapped TreeQN predicts the next latent state for each candidate action and estimates disagreement between transition branches at different planning depths. That disagreement guides exploration in Box Pushing and Atari.\n\nThe method beat TreeQN on eight of nine Atari games. Figure 2 uses reward-prediction error in Box Pushing as indirect evidence of model improvement. It does not report frame accuracy.",
+      "secs": 2141,
+      "ts": "2026-11-14T12:15:20.000Z"
+    },
+    {
+      "corpus_id": "S005",
+      "title": "Video World Models with Long-term Spatial Memory",
+      "owner": "Tarun",
+      "decision": "include",
+      "primary": "",
+      "codes": [],
+      "checks": {
+        "I2/E2": "pass",
+        "I1/E1": "pass",
+        "I6/E6": "pass",
+        "I3/E3": "pass",
+        "I4/E4": "pass",
+        "I5/E5": "pass"
+      },
+      "category": "C3",
+      "also": [
+        "C1",
+        "C2"
+      ],
+      "summary": "A video model builds a 3D map as the camera moves through a generated scene. It uses the map to draw the earlier view when the camera returns to the same position.\n\nThe study compared the two images from that position. Their visual difference, measured by LPIPS, was 0.307 versus 0.588 for Wan2.1 Inpainting. Human judges also rated the generated scenes more consistent.",
+      "flagged": false,
+      "note": "Team ruling, 14 December 2026: include confirmed. Mostly real video plus game-style clips, with camera navigation as the action (ruling 7).\n\nA video diffusion model uses camera trajectories and action instructions. It maintains a fused 3D point cloud plus episodic and working memory as new frames are generated. Forward and reversed camera paths test whether the same pose still shows the same scene.\n\nRevisit LPIPS was 0.307 versus 0.588 for Wan2.1 Inpainting, and 20 participants ranked outputs. The evaluation measures revisits in generated walkthroughs, including game-style cases, initialized from real MiraData clips.",
+      "secs": 1358,
+      "ts": "2026-12-14T12:30:00.000Z"
+    },
+    {
+      "corpus_id": "S279",
+      "title": "Counterfactual experience augmented off-policy reinforcement learning",
+      "owner": "Tarun",
+      "decision": "include",
+      "primary": "",
+      "codes": [],
+      "checks": {
+        "I2/E2": "pass",
+        "I1/E1": "pass",
+        "I6/E6": "pass",
+        "I3/E3": "pass",
+        "I4/E4": "pass",
+        "I5/E5": "pass"
+      },
+      "category": "C2",
+      "also": [
+        "C1"
+      ],
+      "summary": "A learned world model predicts what happens next if an agent takes an action it did not try in that situation. For example, it can estimate what happens after a lane change in simulated traffic. The agent trains on those predictions alongside its actual experience.\n\nIn a highway simulation where the goal is to drive quickly and avoid crashes, the same driving algorithm’s end-of-training score rose from 13.5 to 51.5. The score adds up the rewards earned during a run. The extra examples made performance worse on a separate task where the agent had to swing a pendulum upright and balance it.",
+      "flagged": false,
+      "note": "A conditional variational autoencoder generates a state change for an action absent from the replay trajectory. The predicted transition is added to replay for policy learning. The action-conditioned generator serves as a data source.\n\nFinal Highway return was 51.5 versus 13.5 for the same backbone without augmentation. Pendulum performance declined. The formulation depends on whether suitable alternative actions have comparable dynamics.",
+      "secs": 1284,
+      "ts": "2026-11-14T13:08:22.000Z"
+    },
+    {
+      "corpus_id": "S213",
+      "title": "Applying opponent and environment modelling in decentralised multi-agent reinforcement learning",
+      "owner": "Tarun",
+      "decision": "include",
+      "primary": "",
+      "codes": [],
+      "checks": {
+        "I2/E2": "pass",
+        "I1/E1": "pass",
+        "I6/E6": "pass",
+        "I3/E3": "pass",
+        "I4/E4": "pass",
+        "I5/E5": "pass"
+      },
+      "category": "C2",
+      "also": [
+        "C1"
+      ],
+      "summary": "Each player learns how its moves affect the game. The method also estimates what nearby players will do and feeds that information into the predictions.\n\nPredicting the other players helped in repeated games where players had to coordinate their choices. In a StarCraft battle where two units had to work together, agents learned the basic coordinated move with the regular environment model alone.",
+      "flagged": false,
+      "note": "Decentralized agents learn latent dynamics from observations and actions. Estimates of nearby agents’ states inform imagined outcomes in repeated matrix games and StarCraft micromanagement.\n\nOpponent modelling improved coordination in some mixed-interest matrix games. In fully cooperative StarCraft, the base environment model was sufficient to learn the basic coordinated action. The experiments cover small multi-agent scenarios.",
+      "secs": 2232,
+      "ts": "2026-11-14T13:48:34.000Z"
+    },
+    {
+      "corpus_id": "S107",
+      "title": "ON THE ROLE OF PLANNING IN MODEL-BASED DEEP REINFORCEMENT LEARNING",
+      "owner": "Tarun",
+      "decision": "include",
+      "primary": "",
+      "codes": [],
+      "checks": {
+        "I2/E2": "pass",
+        "I1/E1": "pass",
+        "I6/E6": "pass",
+        "I3/E3": "pass",
+        "I4/E4": "pass",
+        "I5/E5": "pass"
+      },
+      "category": "C2",
+      "also": [
+        "C4",
+        "C5"
+      ],
+      "summary": "MuZero tries possible moves in a learned model before deciding which one to make. The study varies how far ahead it searches and whether it uses search during training or only when playing.\n\nIn Atari, Go, and simulated control tasks, search helped most during training. Searching just a few moves ahead often worked as well as searching deeper. Search alone gave little help on unfamiliar tasks.",
+      "flagged": false,
+      "note": "The study varies MuZero’s search depth, policy prior and use of planning during training or evaluation. The action-conditioned latent model supports search on Atari, 9×9 Go and simulated control.\n\nPlanning helped most during training, through policy targets and experience collection. Shallower search often matched deeper search, with difficult reasoning tasks as exceptions. Number-of-simulations curves provide a search-budget comparison. Planning alone offered limited transfer to new settings.",
+      "secs": 2829,
+      "ts": "2026-11-14T14:39:43.000Z"
+    },
+    {
+      "corpus_id": "I036",
+      "title": "Disentangling Controllable Object Through Video Prediction Improves Visual Reinforcement Learning",
+      "owner": "Tarun",
+      "decision": "include",
+      "primary": "",
+      "codes": [],
+      "checks": {
+        "I2/E2": "pass",
+        "I1/E1": "pass",
+        "I6/E6": "pass",
+        "I3/E3": "pass",
+        "I4/E4": "pass",
+        "I5/E5": "pass"
+      },
+      "category": "C1",
+      "also": [
+        "C2"
+      ],
+      "summary": "The model predicts which part of the Atari screen changes in response to the player’s action. In Seaquest, for example, it picks out the submarine. The agent gets that part of the image as an extra input and earns a bonus when the prediction is wrong.\n\nWith both changes, the score on the paper’s common scale for Atari games rose from 222.8% to 261.4%.",
+      "flagged": false,
+      "note": "An action-conditioned Atari video predictor separates the player-controlled image region from the background. Double DQN uses the learned object representation and a prediction-based exploration bonus while the original game supplies observations.\n\nThe reported normalized score increased from 222.8% to 261.4%. This evaluates whether an action-responsive prediction objective supports representation learning and policy performance.",
+      "secs": 2236,
+      "ts": "2026-11-14T15:18:59.000Z"
+    },
+    {
+      "corpus_id": "S109",
+      "title": "Do Embodied Agents Dream of Pixelated Sheep?: Embodied Decision Making using Language Guided World Modelling",
+      "owner": "Tarun",
+      "decision": "include",
+      "primary": "",
+      "codes": [],
+      "checks": {
+        "I2/E2": "pass",
+        "I1/E1": "pass",
+        "I6/E6": "pass",
+        "I3/E3": "pass",
+        "I4/E4": "pass",
+        "I5/E5": "pass"
+      },
+      "category": "C2",
+      "also": [
+        "C1"
+      ],
+      "summary": "In Minecraft, crafting a stone pickaxe requires the right materials and tools in the right order. DECKARD asks a language model what steps lead to others, then checks and revises those links as it plays.\n\nIt learned to craft the pickaxe in 2.6 million steps. The same agent without language-model guidance took 32 million steps.",
+      "flagged": false,
+      "note": "DECKARD uses a language model to propose a directed graph of Minecraft crafting subgoals. Gameplay verifies and revises the graph as the agent performs crafting actions. The transition prediction is symbolic at the subgoal level.\n\nThe stone-pickaxe task took 2.6M steps with language-model guidance versus 32M without it (Table 2). The internal comparison controls for the agent setup. External agents can differ in rewards, action spaces and demonstrations.",
+      "secs": 2451,
+      "ts": "2026-11-14T16:02:50.000Z"
+    },
+    {
+      "corpus_id": "S183",
+      "title": "Model-based multi-agent RL in zero-sum Markov games with near-optimal sample complexity",
+      "owner": "Tarun",
+      "decision": "exclude",
+      "primary": "E6",
+      "codes": [
+        "E6"
+      ],
+      "checks": {
+        "I2/E2": "pass",
+        "I1/E1": "pass",
+        "I6/E6": "fail"
+      },
+      "category": "",
+      "also": [],
+      "summary": "",
+      "flagged": false,
+      "note": "Team ruling, 14 December 2026: exclude E6 confirmed. Abstract Markov games with no game or simulator; the domain check fails before evaluation.\n\nE6. The paper gives sample-complexity bounds under abstract discounted Markov games. The empirical transition estimate is part of the theoretical analysis, with no implemented game or interactive simulator experiment.",
+      "secs": 1192,
+      "ts": "2026-12-14T12:30:00.000Z"
+    },
+    {
+      "corpus_id": "S291",
+      "title": "Improving Token-Based World Models with Parallel Observation Prediction",
+      "owner": "Tarun",
+      "decision": "include",
+      "primary": "",
+      "codes": [],
+      "checks": {
+        "I2/E2": "pass",
+        "I1/E1": "pass",
+        "I6/E6": "pass",
+        "I3/E3": "pass",
+        "I4/E4": "pass",
+        "I5/E5": "pass"
+      },
+      "category": "C4",
+      "also": [
+        "C1"
+      ],
+      "summary": "REM represents the next Atari image as a set of codes. It uses the action and recent images to predict all the codes for the next image together.\n\nThe simulated sequences used to train the agent ran 15.4 times as fast as with IRIS, which predicts one code at a time. The trained agent beat the human reference on 12 of 26 Atari 100k games.",
+      "flagged": false,
+      "note": "The Retentive Environment Model predicts all tokens of the next Atari observation in parallel from observation history and an action. This removes serial token generation within each imagined step.\n\nThe runtime comparison on an RTX 4090 reports a 15.4× rollout speedup and training in under 12 hours. REM exceeds the human reference on 12 of 26 Atari 100k games. The speed measurement is for training-time imagination.",
+      "secs": 2366,
+      "ts": "2026-11-14T17:10:08.000Z"
+    },
+    {
+      "corpus_id": "I196",
+      "title": "NavMorph: A Self-Evolving World Model for Vision-and-Language Navigation in Continuous Environments",
+      "owner": "Tarun",
+      "decision": "include",
+      "primary": "",
+      "codes": [],
+      "checks": {
+        "I2/E2": "pass",
+        "I1/E1": "pass",
+        "I6/E6": "pass",
+        "I3/E3": "pass",
+        "I4/E4": "pass",
+        "I5/E5": "pass"
+      },
+      "category": "C3",
+      "also": [
+        "C2",
+        "C1"
+      ],
+      "summary": "The agent has to follow written directions through a simulated building. NavMorph remembers what it has seen and predicts how its view will change after a move.\n\nIn the test with panoramic views, adding NavMorph to the HNR navigation system raised the share of successful routes from 58% to 60%. The agent also stopped closer to the goal on average.",
+      "flagged": false,
+      "note": "NavMorph predicts a successor visual embedding for a candidate navigation action in Habitat. Contextual memory updates as the agent follows language instructions and observes the scene.\n\nOn the panoramic R2R-CE test, NavMorph with HNR raised navigation success from 58% to 60% and reduced distance from the goal. The prediction is latent. The benchmark measures navigation outcomes.",
+      "secs": 2356,
+      "ts": "2026-11-14T17:56:24.000Z"
+    },
+    {
+      "corpus_id": "S007",
+      "title": "Efficient World Models with Context-Aware Tokenization",
+      "owner": "Tarun",
+      "decision": "include",
+      "primary": "",
+      "codes": [],
+      "checks": {
+        "I2/E2": "pass",
+        "I1/E1": "pass",
+        "I6/E6": "pass",
+        "I3/E3": "pass",
+        "I4/E4": "pass",
+        "I5/E5": "pass"
+      },
+      "category": "C1",
+      "also": [
+        "C4"
+      ],
+      "summary": "Delta-IRIS predicts what changes between game frames after the player acts. It represents those changes with codes and uses them to draw the next frame.\n\nIn Crafter, a game about gathering resources and making tools, it scored 16.1 after 10 million frames, versus 15.1 for DreamerV3 XL. It also collected game frames during training ten times as fast as the IRIS baseline that used 64 codes per frame.",
+      "flagged": false,
+      "note": "Delta-IRIS uses action history and recent observations to predict discrete codes for changes between frames. A decoder applies the predicted change to produce the next observation. The model can devote tokens to changes instead of repeatedly encoding static content.\n\nAt 10M Crafter frames, the score was 16.1 versus 15.1 for DreamerV3 XL. The training setup collected 20 frames per second versus 2 for 64-token IRIS. These figures measure training throughput.",
+      "secs": 1873,
+      "ts": "2026-11-14T18:35:37.000Z"
+    },
+    {
+      "corpus_id": "I017",
+      "title": "Bootstrapped model learning and error correction for planning with uncertainty in model-based RL",
+      "owner": "Tarun",
+      "decision": "include",
+      "primary": "",
+      "codes": [],
+      "checks": {
+        "I2/E2": "pass",
+        "I1/E1": "pass",
+        "I6/E6": "pass",
+        "I3/E3": "pass",
+        "I4/E4": "pass",
+        "I5/E5": "pass"
+      },
+      "category": "C2",
+      "also": [
+        "C1",
+        "C3"
+      ],
+      "summary": "A model predicts what the Minipacman board will look like after a move, including the player, ghost and remaining food. The planner corrects predictions that break the game’s rules before trying the next move.\n\nAt its best tested search depth, the version with multiple predictors and the rule check scored more than three times as high as the version with one predictor.",
+      "flagged": false,
+      "note": "Multiple learned heads predict the next Minipacman grid state and reward for a move. An error-correction step enforces game constraints before the planning model rolls forward. The semi-random ghost is a difficult part of the transition.\n\nThe corrected model scored over three times the single-head baseline at its best planning horizon. Predictions degrade with horizon. The perfect forward simulator reached 134.54 on average, leaving a performance gap.",
+      "secs": 1348,
+      "ts": "2026-11-14T19:05:05.000Z"
+    },
+    {
+      "corpus_id": "S349",
+      "title": "SIMPLE, GOOD, FAST: SELF-SUPERVISED WORLD MODELS FREE OF BAGGAGE",
+      "owner": "Tarun",
+      "decision": "include",
+      "primary": "",
+      "codes": [],
+      "checks": {
+        "I2/E2": "pass",
+        "I1/E1": "pass",
+        "I6/E6": "pass",
+        "I3/E3": "pass",
+        "I4/E4": "pass",
+        "I5/E5": "pass"
+      },
+      "category": "C4",
+      "also": [
+        "C1"
+      ],
+      "summary": "SGF uses recent Atari images and actions to predict the next game state in a compact form. The agent trains on those predictions without the model having to draw the screen.\n\nOn Atari 100k, its average score was 88.4 on a scale where 100 is the human reference. Training took 1.5 hours on one NVIDIA A100 GPU.",
+      "flagged": false,
+      "note": "SGF stacks recent images and actions to predict the next latent state for Atari without a pixel reconstruction objective. The lightweight design uses short context and assumes image observations.\n\nThe Atari 100k mean human-normalized score was 88.4%. Training took 1.5 hours on an A100. Hardware-adjusted estimates on a V100 were 3 hours for SGF and 12 for DreamerV3.",
+      "secs": 1966,
+      "ts": "2026-11-15T08:43:46.000Z"
+    },
+    {
+      "corpus_id": "S442",
+      "title": "Filter Before Mixing: Per-Modality Denoising for Multimodal RL with Application to Health Management †",
+      "owner": "Tarun",
+      "decision": "exclude",
+      "primary": "E3",
+      "codes": [
+        "E3"
+      ],
+      "checks": {
+        "I2/E2": "pass",
+        "I1/E1": "pass",
+        "I6/E6": "pass",
+        "I3/E3": "fail"
+      },
+      "category": "",
+      "also": [],
+      "summary": "",
+      "flagged": false,
+      "note": "Team ruling, 14 December 2026: exclude E3 confirmed. The game experiments use no learned world model of the proposed method.\n\nE3. MiniGrid and Crafter evaluate the proposed denoising, sensor fusion and episodic-memory pipeline with a PPO policy. The learned RSSM transition predictor is described for the PAMAP2 wearable-data experiment.",
+      "secs": 2023,
+      "ts": "2026-12-14T12:30:00.000Z"
+    },
+    {
+      "corpus_id": "I083",
+      "title": "Forward Model Learning for Motion Control Tasks",
+      "owner": "Tarun",
+      "decision": "include",
+      "primary": "",
+      "codes": [],
+      "checks": {
+        "I2/E2": "pass",
+        "I1/E1": "pass",
+        "I6/E6": "pass",
+        "I3/E3": "pass",
+        "I4/E4": "pass",
+        "I5/E5": "pass"
+      },
+      "category": "C5",
+      "also": [
+        "C2",
+        "C1"
+      ],
+      "summary": "A planner predicts the outcomes of several moves using a learned model. It picks the first move, observes what happens, then plans again.\n\nAfter 100,000 steps, its average score on CartPole, where a cart moves to balance a pole, was 376 versus 325 for DQN. It scored below DQN on Lunar Lander, where the agent must guide a spacecraft to a landing.",
+      "flagged": false,
+      "note": "A decomposed forward model predicts the next numeric state and reward from candidate actions. A rolling-horizon planner searches those predictions in five OpenAI Gym tasks, including CartPole and Lunar Lander.\n\nAfter 100,000 steps, average CartPole performance was 376 versus 325 for DQN in the reported trials (Table II). Lunar Lander performance was weaker, indicating sensitivity to the control task and effective planning horizon.",
+      "secs": 2515,
+      "ts": "2026-11-15T10:09:24.000Z"
+    },
+    {
+      "corpus_id": "S403",
+      "title": "WorldGrow: Generating Infinite 3D World",
+      "owner": "Tarun",
+      "decision": "exclude",
+      "primary": "E4",
+      "codes": [
+        "E4"
+      ],
+      "checks": {
+        "I2/E2": "pass",
+        "I1/E1": "pass",
+        "I6/E6": "pass",
+        "I3/E3": "pass",
+        "I4/E4": "fail"
+      },
+      "category": "",
+      "also": [],
+      "summary": "",
+      "flagged": false,
+      "note": "Team ruling, 14 December 2026: exclude E4 confirmed. Scene growth is automatic and never driven by an agent or user action.\n\nE4. A learned model adds neighbouring 3D blocks to extend a scene. Its implementation uses a fixed generic scene description and evaluates geometry and continuity. The paper demonstrates automatic generation and leaves semantic controls for future work.",
+      "secs": 2696,
+      "ts": "2026-12-14T12:30:00.000Z"
+    },
+    {
+      "corpus_id": "S378",
+      "title": "ReSim: Reliable World Simulation for Autonomous Driving",
+      "owner": "Tarun",
+      "decision": "include",
+      "primary": "",
+      "codes": [],
+      "checks": {
+        "I2/E2": "pass",
+        "I1/E1": "pass",
+        "I6/E6": "pass",
+        "I3/E3": "pass",
+        "I4/E4": "pass",
+        "I5/E5": "pass"
+      },
+      "category": "C2",
+      "also": [
+        "C1",
+        "C5"
+      ],
+      "summary": "ReSim takes a proposed driving path and generates the video a driver might see along it. A driving agent can respond to those frames. A second model estimates the reward the simulated drive would earn.\n\nIn CARLA, the study paired expert driving routes with other sampled routes. ReSim’s reward model ranked the expert route higher in 60.0% of pairs, compared with 50.4% for Vista.",
+      "flagged": false,
+      "note": "ReSim learns from real and simulated driving, renders video conditioned on a candidate ego trajectory, and can feed the generated frames back to a driving policy. Video2Reward scores those rollouts. CARLA supplies an independent simulator test.\n\nFigure 7 compares reward rankings for expert and sampled routes. On CARLA, ReSim scored 60.0% versus 50.4% for Vista. The corresponding NAVSIM values were 66.0% and 48.4%. The separate NAVSIM planning test scored 86.6 PDMS (Table 4).",
+      "secs": 2339,
+      "ts": "2026-11-15T11:40:19.000Z"
+    },
+    {
+      "corpus_id": "S396",
+      "title": "Online and Offline Reinforcement Learning by Planning with a Learned Model",
+      "owner": "Tarun",
+      "decision": "include",
+      "primary": "",
+      "codes": [],
+      "checks": {
+        "I2/E2": "pass",
+        "I1/E1": "pass",
+        "I6/E6": "pass",
+        "I3/E3": "pass",
+        "I4/E4": "pass",
+        "I5/E5": "pass"
+      },
+      "category": "C2",
+      "also": [],
+      "summary": "MuZero Unplugged goes back to positions in recorded Atari games and uses its learned model to test possible moves. It uses the search results to improve how it learns from those recordings.\n\nAcross 46 games in the offline benchmark, its median score was 265.3% on a scale where the fully trained DQN agent used to produce the data scores 100%.",
+      "flagged": false,
+      "note": "MuZero Unplugged uses action-conditioned latent dynamics in tree search. Reanalyse reruns search on stored Atari experience to refresh policy and value targets.\n\nIn the offline RL Unplugged benchmark, median score was 265.3% across 46 games on a scale where 100% is the fully trained DQN reference. An online experiment also tested the method at 200M frames. Offline benchmark performance and online interaction are distinct settings.",
+      "secs": 965,
+      "ts": "2026-11-15T12:04:24.000Z"
+    },
+    {
+      "corpus_id": "S364",
+      "title": "ManiGaussian: Dynamic Gaussian Splatting for Multi-task Robotic Manipulation",
+      "owner": "Tarun",
+      "decision": "exclude",
+      "primary": "E6",
+      "codes": [
+        "E6"
+      ],
+      "checks": {
+        "I2/E2": "pass",
+        "I1/E1": "pass",
+        "I6/E6": "fail"
+      },
+      "category": "",
+      "also": [],
+      "summary": "",
+      "flagged": false,
+      "note": "Team ruling, 14 December 2026. Kept as excluded E6: the MuJoCo ruling covers simulated control benchmarks, not robot-manipulation suites such as RLBench.\n\nE6. The learned Gaussian scene representation predicts dynamics for robotic manipulation. All ten tasks in the reported evaluation involve a robot arm in RLBench, with no separate eligible game or general simulated-control experiment.",
+      "secs": 1841,
+      "ts": "2026-12-14T12:00:00.000Z"
+    },
+    {
+      "corpus_id": "S426",
+      "title": "Learning Finite State Machines from Gameplay Video",
+      "owner": "Tarun",
+      "decision": "exclude",
+      "primary": "E1",
+      "codes": [
+        "E1"
+      ],
+      "checks": {
+        "I2/E2": "pass",
+        "I1/E1": "fail"
+      },
+      "category": "",
+      "also": [],
+      "summary": "",
+      "flagged": false,
+      "note": "E1. The available AIIDE proceedings version is a two-page report. It describes a playable Pac-Man example, but the report fails the full-paper criterion.",
+      "secs": 2621,
+      "ts": "2026-11-15T13:34:46.000Z"
+    },
+    {
+      "corpus_id": "S366",
+      "title": "PLANNING IN STOCHASTIC ENVIRONMENTS WITH A LEARNED MODEL",
+      "owner": "Tarun",
+      "decision": "include",
+      "primary": "",
+      "codes": [],
+      "checks": {
+        "I2/E2": "pass",
+        "I1/E1": "pass",
+        "I6/E6": "pass",
+        "I3/E3": "pass",
+        "I4/E4": "pass",
+        "I5/E5": "pass"
+      },
+      "category": "C1",
+      "also": [
+        "C2"
+      ],
+      "summary": "Stochastic MuZero predicts what a player’s move changes, then predicts what can happen by chance before the next move. In backgammon, that means the planner can examine several possible dice rolls.\n\nWith 1,600 search simulations, the method matched GNUbg Grandmaster, an established backgammon program. It also improved on standard MuZero in the puzzle game 2048.",
+      "flagged": false,
+      "note": "Stochastic MuZero predicts an afterstate for a chosen move and then models the possible chance outcomes. Tree search can branch over those learned outcomes in games such as 2048 and backgammon.\n\nIn backgammon, search with 1,600 simulations matched GNUbg Grandmaster. Results improved on 2048 while retaining MuZero’s superhuman Go performance. This separates state changes due to player action from those due to chance.",
+      "secs": 2202,
+      "ts": "2026-11-15T14:17:28.000Z"
+    },
+    {
+      "corpus_id": "S438",
+      "title": "A Sharp Analysis of Model-based Reinforcement Learning with Self-Play",
+      "owner": "Tarun",
+      "decision": "exclude",
+      "primary": "E6",
+      "codes": [
+        "E6"
+      ],
+      "checks": {
+        "I2/E2": "pass",
+        "I1/E1": "pass",
+        "I6/E6": "fail"
+      },
+      "category": "",
+      "also": [],
+      "summary": "",
+      "flagged": false,
+      "note": "Team ruling, 14 December 2026: exclude E6 confirmed. Abstract Markov games with no game or simulator; the domain check fails before evaluation.\n\nE6. The study derives finite-horizon self-play bounds and describes an empirical transition estimator. Results concern abstract Markov games. The paper provides no evaluation in a concrete game or simulator.",
+      "secs": 1959,
+      "ts": "2026-12-14T12:30:00.000Z"
+    },
+    {
+      "corpus_id": "I118",
+      "title": "Learning to Simulate Dynamic Environments With GameGAN",
+      "owner": "Tarun",
+      "decision": "include",
+      "primary": "",
+      "codes": [],
+      "checks": {
+        "I2/E2": "pass",
+        "I1/E1": "pass",
+        "I6/E6": "pass",
+        "I3/E3": "pass",
+        "I4/E4": "pass",
+        "I5/E5": "pass"
+      },
+      "category": "C1",
+      "also": [
+        "C2",
+        "C3"
+      ],
+      "summary": "GameGAN draws the next game frame after a key press. It stores a map of places the player has visited so the model can draw them again when the player returns.\n\nAn agent trained to dodge threats in the generated version of VizDoom scored an average of 765 on the original game. The paper used 750 as the score needed to solve that task.",
+      "flagged": false,
+      "note": "GameGAN renders the next game screen from a key press. An external spatial map and separate static and dynamic rendering paths help keep the scene consistent as the player moves. Tests use modified Pac-Man and VizDoom.\n\nThe agent trained in generated VizDoom scored 765 on the original task against a 750-point solve threshold. Scene consistency and downstream agent performance are evaluated separately.",
+      "secs": 2329,
+      "ts": "2026-11-15T15:37:56.000Z"
+    },
+    {
+      "corpus_id": "S158",
+      "title": "MASTERING MEMORY TASKS WITH WORLD MODELS",
+      "owner": "Tarun",
+      "decision": "include",
+      "primary": "",
+      "codes": [],
+      "checks": {
+        "I2/E2": "pass",
+        "I1/E1": "pass",
+        "I6/E6": "pass",
+        "I3/E3": "pass",
+        "I4/E4": "pass",
+        "I5/E5": "pass"
+      },
+      "category": "C3",
+      "also": [
+        "C1",
+        "C4"
+      ],
+      "summary": "In Memory Maze, an agent has to find objects it saw earlier while moving through a 3D maze. Recall to Imagine gives its world model a way to keep information for longer and use it when predicting the effects of later moves.\n\nAfter 400 million steps, it beat the reported human reference on the 9×9, 11×11 and 13×13 mazes.",
+      "flagged": false,
+      "note": "Recall to Imagine combines action-conditioned latent dynamics with a state-space sequence model, so the policy can use information observed long before its current action. Tests include BSuite, POPGym and a 3D Memory Maze.\n\nAfter 400M environment steps, performance exceeded the human reference on the 9×9, 11×11 and 13×13 Memory Maze variants (Figure 5). Results on the 15×15 maze exceeded the learned baselines. BSuite results indicate retention over approximately 100 steps.",
+      "secs": 1418,
+      "ts": "2026-11-15T16:05:34.000Z"
+    },
+    {
+      "corpus_id": "S468",
+      "title": "OPEN-WORLD REINFORCEMENT LEARNING OVER LONG SHORT-TERM IMAGINATION",
+      "owner": "Tarun",
+      "decision": "include",
+      "primary": "",
+      "codes": [],
+      "checks": {
+        "I2/E2": "pass",
+        "I1/E1": "pass",
+        "I6/E6": "pass",
+        "I3/E3": "pass",
+        "I4/E4": "pass",
+        "I5/E5": "pass"
+      },
+      "category": "C2",
+      "also": [
+        "C1",
+        "C3"
+      ],
+      "summary": "In the MineDojo Minecraft tasks, the model can predict what happens after one move or jump ahead to what the world might look like near a goal. This lets the agent plan toward a resource without simulating every step.\n\nCompared with DreamerV3, log gathering succeeded 80.63% of the time versus 53.33%. Sheep shearing succeeded 54.28% of the time versus 25.13%.",
+      "flagged": false,
+      "note": "In MineDojo, LS-Imagine predicts ordinary action-conditioned transitions and jumps to latent states associated with distant goals. Image affordance maps highlight potentially useful regions. Jumping avoids simulating each intermediate frame, extending the horizon available to the exploration policy.\n\nLog harvesting success rose from 53.33% to 80.63% versus DreamerV3. Sheep shearing rose from 25.13% to 54.28%. The measurements concern downstream exploration and planning.",
+      "secs": 1509,
+      "ts": "2026-11-15T16:35:43.000Z"
+    },
+    {
+      "corpus_id": "S196",
+      "title": "Knot So Simple: A Minimalistic Environment for Spatial Reasoning",
+      "owner": "Tarun",
+      "decision": "include",
+      "primary": "",
+      "codes": [],
+      "checks": {
+        "I2/E2": "pass",
+        "I1/E1": "pass",
+        "I6/E6": "pass",
+        "I3/E3": "pass",
+        "I4/E4": "pass",
+        "I5/E5": "pass"
+      },
+      "category": "C4",
+      "also": [
+        "C2",
+        "C5"
+      ],
+      "summary": "KnotGym is a rope simulator. Agents use images and apply forces to points on the rope to untie a knot, tie one from a loop, or match a different knot shown in an image.\n\nAfter one million steps, DreamerV3 untied 89.3% of knots with four crossings in the training set. It succeeded on only 4.1% of the tying tasks and 5.4% of the tasks that required changing one knot into another.",
+      "flagged": false,
+      "note": "Team ruling, 14 December 2026: include confirmed. Evaluates standard learned world models (DreamerV3, TD-MPC2) on an interactive benchmark (ruling 3).\n\nKnotGym is a physics benchmark in which agents apply forces to deform ropes. DreamerV3 and TD-MPC2 are trained and evaluated as action-responsive, learned-model agents within it.\n\nAt 1M steps on four-crossing training knots, DreamerV3 reached 89.3% for untying, 4.1% for tying and 5.4% for conversion. The gap indicates how much the task definition affects apparent competence.",
+      "secs": 2157,
+      "ts": "2026-12-14T12:30:00.000Z"
+    },
+    {
+      "corpus_id": "S122",
+      "title": "A Generative Neuro-Cognitive Architecture Using Quantum Algorithms for the Autonomous Behavior of a Smart Agent in a Simulation Environment",
+      "owner": "Tarun",
+      "decision": "exclude",
+      "primary": "E3",
+      "codes": [
+        "E3"
+      ],
+      "checks": {
+        "I2/E2": "pass",
+        "I1/E1": "pass",
+        "I6/E6": "pass",
+        "I3/E3": "fail"
+      },
+      "category": "",
+      "also": [],
+      "summary": "",
+      "flagged": false,
+      "note": "Team ruling, 14 December 2026: exclude E3 confirmed. No trained predictor of environment states.\n\nE3. The Minecraft method defines a transition probability in its belief update. The implemented Decision Transformer estimates action values for action selection. The methods and experiments do not establish a trained predictor of the next environment state.",
+      "secs": 1744,
+      "ts": "2026-12-14T12:30:00.000Z"
+    },
+    {
+      "corpus_id": "S478",
+      "title": "MASTERING ATARI WITH DISCRETE WORLD MODELS",
+      "owner": "Tarun",
+      "decision": "include",
+      "primary": "",
+      "codes": [],
+      "checks": {
+        "I2/E2": "pass",
+        "I1/E1": "pass",
+        "I6/E6": "pass",
+        "I3/E3": "pass",
+        "I4/E4": "pass",
+        "I5/E5": "pass"
+      },
+      "category": "C1",
+      "also": [
+        "C2"
+      ],
+      "summary": "DreamerV2 learns a compact description of an Atari game from its images. The model predicts how the game state changes after an action, and the agent trains on the sequences the model generates.\n\nAcross 55 games, the median score after 200 million steps was 2.15 on a scale where 1.0 represents the human reference. IQN and Rainbow scored 1.29 and 1.47.",
+      "flagged": false,
+      "note": "DreamerV2 learns a recurrent state-space model with discrete stochastic latents from Atari observations and actions. It trains behavior on imagined action-conditioned state sequences and uses the original game for experience and evaluation.\n\nAcross 55 Atari games at 200M steps, median performance was 2.15× the human gamer reference versus 1.29× for IQN and 1.47× for Rainbow. The median limits the influence of extreme scores in a few games.",
+      "secs": 2336,
+      "ts": "2026-11-15T18:35:40.000Z"
+    },
+    {
+      "corpus_id": "S160",
+      "title": "Efficient Integration of External Knowledge to LLM-based World Models via Retrieval-Augmented Generation and Reinforcement Learning",
+      "owner": "Tarun",
+      "decision": "include",
+      "primary": "",
+      "codes": [],
+      "checks": {
+        "I2/E2": "pass",
+        "I1/E1": "pass",
+        "I6/E6": "pass",
+        "I3/E3": "pass",
+        "I4/E4": "pass",
+        "I5/E5": "pass"
+      },
+      "category": "C1",
+      "also": [
+        "C2"
+      ],
+      "summary": "A language model looks up similar past examples before predicting the result of an action. In Game24, where players combine numbers to make 24, it predicts what the puzzle looks like after an arithmetic step.\n\nThe 7-billion-parameter version got 85.3% of Game24 test cases right with one retrieved example, compared with 61.2% with none.",
+      "flagged": false,
+      "note": "The language model takes the current symbolic state and action and predicts the next state using retrieved transition examples. The examples provide context for a prediction. The evaluation does not measure persistence of changes in a continuing rollout.\n\nOn Game24, the 7B model reached 85.3% test accuracy with one retrieved example versus 61.2% zero-shot. BlocksWorld and BabyAI supply additional symbolic environment tests.",
+      "secs": 1350,
+      "ts": "2026-11-15T19:03:10.000Z"
+    },
+    {
+      "corpus_id": "S328",
+      "title": "DyMoDreamer: World Modeling with Dynamic Modulation",
+      "owner": "Tarun",
+      "decision": "include",
+      "primary": "",
+      "codes": [],
+      "checks": {
+        "I2/E2": "pass",
+        "I1/E1": "pass",
+        "I6/E6": "pass",
+        "I3/E3": "pass",
+        "I4/E4": "pass",
+        "I5/E5": "pass"
+      },
+      "category": "C1",
+      "also": [
+        "C3"
+      ],
+      "summary": "DyMoDreamer compares consecutive frames to find what moved. It uses those changes to help predict the next game state after an action.\n\nOn Atari 100k, its average score was 156.6 on a scale where 100 is the human reference. It also averaged 832 reward points on DeepMind Visual Control, which contains simulated movement and control tasks.",
+      "flagged": false,
+      "note": "DyMoDreamer highlights moving regions through frame differences and uses those cues to modulate a recurrent latent predictor. The next latent state depends on the agent’s action. The resulting rollouts train policies in the original environment.\n\nReported outcomes are 156.6% mean human-normalized score on Atari 100k, 832 mean return on DeepMind Visual Control and a 9.5% Crafter improvement at 1M steps. The benchmarks use different metrics and budgets.",
+      "secs": 1983,
+      "ts": "2026-11-16T08:41:03.000Z"
+    },
+    {
+      "corpus_id": "S276",
+      "title": "Toward stable world models: Measuring and addressing world instability in generative environments",
+      "owner": "Tarun",
+      "decision": "include",
+      "primary": "",
+      "codes": [],
+      "checks": {
+        "I2/E2": "pass",
+        "I1/E1": "pass",
+        "I6/E6": "pass",
+        "I3/E3": "pass",
+        "I4/E4": "pass",
+        "I5/E5": "pass"
+      },
+      "category": "C4",
+      "also": [
+        "C3"
+      ],
+      "summary": "The World Stability test moves a camera in a generated game scene, then reverses the controls to return to the starting viewpoint. The two views are compared to see if the model kept the scene consistent.\n\nOn Counter-Strike, the best tested setup lowered the visual difference from 0.879 to 0.732 on the LPIPS scale.",
+      "flagged": false,
+      "note": "The World Stability test applies a sequence of camera actions and then their inverses to action-conditioned video models. It measures the difference between the generated start and return views as evidence of scene drift. Tests cover CS:GO and DeepMind Lab.\n\nOn CS:GO, the strongest configuration reduced closed-loop LPIPS from 0.879 to 0.732. The protocol depends on an action with a meaningful inverse, limiting use for irreversible world changes.",
+      "secs": 1769,
+      "ts": "2026-11-16T09:16:32.000Z"
+    },
+    {
+      "corpus_id": "S033",
+      "title": "Learning Regularized Graphon Mean-Field Games with Unknown Graphons",
+      "owner": "Tarun",
+      "decision": "exclude",
+      "primary": "E6",
+      "codes": [
+        "E6"
+      ],
+      "checks": {
+        "I2/E2": "pass",
+        "I1/E1": "pass",
+        "I6/E6": "fail"
+      },
+      "category": "",
+      "also": [],
+      "summary": "",
+      "flagged": false,
+      "note": "E6. The empirical examples simulate an epidemic and firms making investment decisions over a graph. The graphon game is a game-theoretic formulation outside the review’s game, virtual-world and interactive-control domains.",
+      "secs": 2511,
+      "ts": "2026-11-16T10:05:23.000Z"
+    },
+    {
+      "corpus_id": "S206",
+      "title": "What Drives Success in Physical Planning with Joint-Embedding Predictive World Models?",
+      "owner": "Tarun",
+      "decision": "include",
+      "primary": "",
+      "codes": [],
+      "checks": {
+        "I2/E2": "pass",
+        "I1/E1": "pass",
+        "I6/E6": "pass",
+        "I3/E3": "pass",
+        "I4/E4": "pass",
+        "I5/E5": "pass"
+      },
+      "category": "C5",
+      "also": [
+        "C2",
+        "C4"
+      ],
+      "summary": "The study compares learned models that predict what an agent will see after a move. A planner uses those predictions to reach a target. In PointMaze the agent moves a ball to a goal. In Wall it may have to find a doorway between two rooms.\n\nThe chosen design performed better overall than DINO-WM and V-JEPA-2-AC across the navigation and robot-manipulation tests.",
+      "flagged": false,
+      "note": "Team ruling, 14 December 2026: include confirmed. The PointMaze and Wall tests stand on their own.\n\nJoint-embedding models predict the next visual representation for a proposed action. A planner uses those predictions to choose actions that reach a target. Wall and PointMaze give independent simulated navigation evidence, alongside separate robot-manipulation tests.\n\nThe design comparison reports improved aggregate planning performance against DINO-WM and V-JEPA-2-AC. Navigation results are the in-scope evidence.",
+      "secs": 2019,
+      "ts": "2026-12-14T12:30:00.000Z"
+    },
+    {
+      "corpus_id": "S082",
+      "title": "Pre-Trained Video Generative Models as World Simulators",
+      "owner": "Tarun",
+      "decision": "include",
+      "primary": "",
+      "codes": [],
+      "checks": {
+        "I2/E2": "pass",
+        "I1/E1": "pass",
+        "I6/E6": "pass",
+        "I3/E3": "pass",
+        "I4/E4": "pass",
+        "I5/E5": "pass"
+      },
+      "category": "C2",
+      "also": [
+        "C1"
+      ],
+      "summary": "Dynamic World Simulation adds action inputs to a video generator so it can predict what the next frames will show after a game move. In the platform game CoinRun, the authors use these predictions as extra training examples.\n\nWith those examples, the same learning algorithm’s average reward per run increased from 8.52 to 8.93.",
+      "flagged": false,
+      "note": "Dynamic World Simulation adds action conditioning to pretrained video generators and increases the training emphasis on motion associated with actions. It predicts future observations for Breakout, Battle Zone, CoinRun and Ninja.\n\nAdding generated transitions raises offline IQL CoinRun return from 8.52 to 8.93. This is evidence for a downstream training benefit. The main paper reports qualitative game video examples and refers to the extended version for additional game video metrics.",
+      "secs": 2039,
+      "ts": "2026-11-16T11:24:01.000Z"
+    },
+    {
+      "corpus_id": "S230",
+      "title": "The Matrix: Infinite-Horizon World Generation with Real-Time Moving Control",
+      "owner": "Tarun",
+      "decision": "include",
+      "primary": "",
+      "codes": [],
+      "checks": {
+        "I2/E2": "pass",
+        "I1/E1": "pass",
+        "I6/E6": "pass",
+        "I3/E3": "pass",
+        "I4/E4": "pass",
+        "I5/E5": "pass"
+      },
+      "category": "C3",
+      "also": [
+        "C2",
+        "C4"
+      ],
+      "summary": "The Matrix generates video as a player steers through a scene. The authors showed runs lasting about an hour at 720p, with settings learned from games including Forza Horizon 5 and Cyberpunk 2077.\n\nThe fastest version reached 16 frames per second on eight A100 GPUs. In the Forza Horizon 5 test, the speedup reduced the visual quality of the generated video.",
+      "flagged": false,
+      "note": "The Matrix generates video with a sliding window and movement conditioning while a player steers through the scene. It demonstrates hour-scale 720p generation in settings learned from games including Forza Horizon 5 and Cyberpunk 2077. Duration and consistency on revisits are separate properties.\n\nThe 2.7B model reached 16 FPS on eight A100s. On the Horizon 5 ablation, acceleration raises frame rate and worsens FVD. The performance claim depends on the reported hardware and quality trade-off.",
+      "secs": 1544,
+      "ts": "2026-11-16T11:51:45.000Z"
+    },
+    {
+      "corpus_id": "S394",
+      "title": "Neural Game Engine: Accurate learning of generalizable forward models from pixels.",
+      "owner": "Tarun",
+      "decision": "include",
+      "primary": "",
+      "codes": [],
+      "checks": {
+        "I2/E2": "pass",
+        "I1/E1": "pass",
+        "I6/E6": "pass",
+        "I3/E3": "pass",
+        "I4/E4": "pass",
+        "I5/E5": "pass"
+      },
+      "category": "C1",
+      "also": [
+        "C2",
+        "C5"
+      ],
+      "summary": "The Neural Game Engine uses the current screen and the player’s move to predict the next image and reward. It was tested in Sokoban, where the player pushes boxes onto target squares.\n\nIt got every tile and reward correct in the reported 500-step Sokoban tests and also worked across different level sizes. Random objects and changes that affect the whole screen were harder to model.",
+      "flagged": false,
+      "note": "The Neural Game Engine predicts the next frame and reward from game pixels and a player action. Selective gating helps preserve tile structure during multi-step prediction. Tests use ten deterministic General Video Game AI environments.\n\nFor Sokoban, the reported 500-step tests achieved perfect tile and reward accuracy and the approach transferred to different level sizes. Stochastic entities and changes spanning the entire game state remain limitations.",
+      "secs": 1162,
+      "ts": "2026-11-16T12:17:07.000Z"
+    },
+    {
+      "corpus_id": "S023",
+      "title": "MVP-MCTS: Language Modelling a Flexible Multi-Agent Planning Framework",
+      "owner": "Tarun",
+      "decision": "include",
+      "primary": "",
+      "codes": [],
+      "checks": {
+        "I2/E2": "pass",
+        "I1/E1": "pass",
+        "I6/E6": "pass",
+        "I3/E3": "pass",
+        "I4/E4": "pass",
+        "I5/E5": "pass"
+      },
+      "category": "C2",
+      "also": [
+        "C1"
+      ],
+      "summary": "In Overcooked, agents share a kitchen and have to finish a recipe together. The planner asks GPT-4o to predict the next kitchen state for a move, including where things are and what each agent is holding.\n\nIn the salad task with the open-divider layout, the version that searched through possible moves finished in 16 steps. The version without search took 50.",
+      "flagged": false,
+      "note": "MVP-MCTS uses GPT‑4o to generate possible next kitchen states during tree expansion in Overcooked. The structured state contains object positions and held items. The model also allocates subtasks while the planner searches over next moves.\n\nFor salad in the open-divider layout, the search version finished in 16 steps versus 50 without the search module (Table II). The evaluation measures task completion, with no separate next-state accuracy metric.",
+      "secs": 2383,
+      "ts": "2026-11-16T12:59:50.000Z"
+    },
+    {
+      "corpus_id": "S311",
+      "title": "Improving Model-Based Reinforcement Learning by Converging to Flatter Minima",
+      "owner": "Tarun",
+      "decision": "include",
+      "primary": "",
+      "codes": [],
+      "checks": {
+        "I2/E2": "pass",
+        "I1/E1": "pass",
+        "I6/E6": "pass",
+        "I3/E3": "pass",
+        "I4/E4": "pass",
+        "I5/E5": "pass"
+      },
+      "category": "C5",
+      "also": [
+        "C1",
+        "C4"
+      ],
+      "summary": "The study changes how the world model trains so small changes to the model have less effect on its errors. The agent still uses the same planner.\n\nAcross 20 Atari games, it raised TWISTER’s average human-normalized score by 27.6%. At the same batch size, training took about 1.7 times as long.",
+      "flagged": false,
+      "note": "Sharpness-aware training changes the objective of an action-conditioned world model while retaining the planner and policy. The experiments assess prediction error and control in Atari and DeepMind Control, with separate robotic control benchmarks.\n\nOn 20 Atari games, TWISTER’s mean human-normalized score improved by 27.6%. The training time multiplier was about 1.7× at the same batch size. The reported cost and benefit concern the training objective.",
+      "secs": 2359,
+      "ts": "2026-11-16T13:45:09.000Z"
+    },
+    {
+      "corpus_id": "S387",
+      "title": "Video-Enhanced Offline Reinforcement Learning: A Model-Based Approach",
+      "owner": "Tarun",
+      "decision": "include",
+      "primary": "",
+      "codes": [],
+      "checks": {
+        "I2/E2": "pass",
+        "I1/E1": "pass",
+        "I6/E6": "pass",
+        "I3/E3": "pass",
+        "I4/E4": "pass",
+        "I5/E5": "pass"
+      },
+      "category": "C2",
+      "also": [
+        "C1",
+        "C5"
+      ],
+      "summary": "VeoRL learns patterns from videos that do not show which actions were taken. It uses those patterns to guide what the world model predicts and what the game-playing agent learns from saved experience.\n\nIn MineDojo’s Minecraft tasks, log-gathering success rose from 10% to 35% compared with DreamerV2. Water-gathering success rose from 36% to 83%.",
+      "flagged": false,
+      "note": "VeoRL learns behavior representations from unlabeled video and uses them to guide an action-conditioned latent world model and offline policy learning. MineDojo provides game results, with separate CARLA and robot experiments.\n\nLog harvesting increased from 10% to 35% success and water harvesting from 36% to 83% versus DreamerV2. These metrics measure the learned agent’s task performance after video-informed training.",
+      "secs": 2440,
+      "ts": "2026-11-16T14:29:49.000Z"
+    },
+    {
+      "corpus_id": "S086",
+      "title": "DrivingDojo Dataset: Advancing Interactive and Knowledge-Enriched Driving World Model",
+      "owner": "Tarun",
+      "decision": "exclude",
+      "primary": "E6",
+      "codes": [
+        "E6"
+      ],
+      "checks": {
+        "I2/E2": "pass",
+        "I1/E1": "pass",
+        "I6/E6": "fail"
+      },
+      "category": "",
+      "also": [],
+      "summary": "",
+      "flagged": false,
+      "note": "Team ruling, 14 December 2026: exclude E6 confirmed. Real recorded driving video only.\n\nE6. The test scenarios start from recorded road footage. Table 4 measures how closely generated video follows both recorded and newly sampled driving trajectories. Figure 7 illustrates responses to alternative actions. The open question is whether those generated scenarios qualify as an interactive simulated environment under I6.",
+      "secs": 1539,
+      "ts": "2026-12-14T12:30:00.000Z"
+    },
+    {
+      "corpus_id": "S298",
+      "title": "RLVR-World: Training World Models with Reinforcement Learning",
+      "owner": "Tarun",
+      "decision": "include",
+      "primary": "",
+      "codes": [],
+      "checks": {
+        "I2/E2": "pass",
+        "I1/E1": "pass",
+        "I6/E6": "pass",
+        "I3/E3": "pass",
+        "I4/E4": "pass",
+        "I5/E5": "pass"
+      },
+      "category": "C1",
+      "also": [
+        "C4",
+        "C2"
+      ],
+      "summary": "In a text game, the model reads the current game state and a player action, then predicts what the game says changed. It gets training feedback when its answer matches the expected next state.\n\nThe 7-billion-parameter model’s test accuracy rose from 51.76% to 65.53%. It got 40.33% right in the harder cases where the action actually changed the state.",
+      "flagged": false,
+      "note": "RLVR-World uses verifiable rewards calculated from decoded next-state predictions. On text games, the model receives the current symbolic state and action and predicts the resulting state. The paper also investigates other domains separately.\n\nThe 7B model’s overall accuracy is 65.53% versus 51.76% with supervised fine-tuning. On actions that change the state, accuracy is 40.33%. Overall accuracy includes easier cases where the state remains the same.",
+      "secs": 2861,
+      "ts": "2026-11-16T15:55:09.000Z"
+    },
+    {
+      "corpus_id": "S162",
+      "title": "Leveraging World Model Disentanglement in Value-Based Multi-Agent Reinforcement Learning",
+      "owner": "Tarun",
+      "decision": "include",
+      "primary": "",
+      "codes": [],
+      "checks": {
+        "I2/E2": "pass",
+        "I1/E1": "pass",
+        "I6/E6": "pass",
+        "I3/E3": "pass",
+        "I4/E4": "pass",
+        "I5/E5": "pass"
+      },
+      "category": "C1",
+      "also": [
+        "C2"
+      ],
+      "summary": "The StarCraft world model separates changes caused by the agents’ actions, changes that happen on their own, and things that stay fixed. Agents use these predictions to practise working together.\n\nOn the hardest battle maps in the study, the method averaged a 67% win rate versus 56% for the strongest comparison on those maps.",
+      "flagged": false,
+      "note": "VDFD separates action-driven, independent and static factors in a latent world model. The agents train cooperative value functions with imagined outcomes generated by those components.\n\nOn the hardest StarCraft maps, mean win rate is 67% versus 56% for the strongest reported comparison in that group. Level-Based Foraging and multi-agent MuJoCo provide additional evaluations.",
+      "secs": 1527,
+      "ts": "2026-11-16T16:22:36.000Z"
+    },
+    {
+      "corpus_id": "S363",
+      "title": "ACTSAFE: ACTIVE EXPLORATION WITH SAFETY CONSTRAINTS FOR REINFORCEMENT LEARNING",
+      "owner": "Tarun",
+      "decision": "include",
+      "primary": "",
+      "codes": [],
+      "checks": {
+        "I2/E2": "pass",
+        "I1/E1": "pass",
+        "I6/E6": "pass",
+        "I3/E3": "pass",
+        "I4/E4": "pass",
+        "I5/E5": "pass"
+      },
+      "category": "C2",
+      "also": [
+        "C1",
+        "C5"
+      ],
+      "summary": "ACTSAFE predicts what a move will do and whether it might break a safety rule. The predictions help the agent explore tasks such as reaching a target or pressing a button in a simulator.\n\nIn Safety Gym, it broke the rules less often than the comparison methods and earned slightly less reward than LAMBDA. It also improved performance on a task where the agent has to swing a pole upright and gets little feedback while exploring.",
+      "flagged": false,
+      "note": "ACTSAFE learns probabilistic action-conditioned dynamics and estimates the reward and constraint risks of candidate plans. Learned rollouts guide exploration in Safety Gym. Sparse pole swing-up provides separate general simulated-control evidence.\n\nThe visual Safety Gym tests report fewer violations, with slightly lower return than LAMBDA. ACTSAFE also outperforms the compared methods in the sparse pole swing-up task. Return and violations measure different sides of the safety trade-off.",
+      "secs": 1232,
+      "ts": "2026-11-16T16:49:08.000Z"
+    },
+    {
+      "corpus_id": "S354",
+      "title": "Curious Replay for Model-based Adaptation",
+      "owner": "Tarun",
+      "decision": "include",
+      "primary": "",
+      "codes": [],
+      "checks": {
+        "I2/E2": "pass",
+        "I1/E1": "pass",
+        "I6/E6": "pass",
+        "I3/E3": "pass",
+        "I4/E4": "pass",
+        "I5/E5": "pass"
+      },
+      "category": "C2",
+      "also": [
+        "C5"
+      ],
+      "summary": "Curious Replay gives Dreamer more practice with experiences where its world model predicted the wrong effect of an action.\n\nIn Crafter, where the agent collects resources and makes tools, this raised DreamerV3’s achievement score from 14.5 to 19.4. The score combines how often the agent reached each goal. On the DeepMind Control tests, the scores were similar to training with uniformly sampled experiences.",
+      "flagged": false,
+      "note": "Curious Replay prioritizes transitions that an action-conditioned Dreamer model predicts poorly. This changes which experiences update the learned dynamics as the environment changes.\n\nDreamerV3’s Crafter score rose from 14.5 with uniform replay to 19.4. Overall DeepMind Control performance was similar. Benefits therefore vary across the reported domains.",
+      "secs": 1657,
+      "ts": "2026-11-16T17:18:45.000Z"
+    },
+    {
+      "corpus_id": "S425",
+      "title": "Prefrontal meta-control incorporating mental simulation enhances the adaptivity of reinforcement learning agents in dynamic environments",
+      "owner": "Tarun",
+      "decision": "include",
+      "primary": "",
+      "codes": [],
+      "checks": {
+        "I2/E2": "pass",
+        "I1/E1": "pass",
+        "I6/E6": "pass",
+        "I3/E3": "pass",
+        "I4/E4": "pass",
+        "I5/E5": "pass"
+      },
+      "category": "C2",
+      "also": [
+        "C5"
+      ],
+      "summary": "Meta-Dyna learns what happens after an action and uses those predictions for practice. It adjusts how much it relies on the model when the task or rules change.\n\nIn a modified Pong game with changing goals and outcomes, extra practice with the model helped the agent adapt faster with the same amount of actual gameplay.",
+      "flagged": false,
+      "note": "Meta-Dyna learns action-dependent state transitions and uses them to simulate experience. A meta-controller changes the balance of simulated and experienced transitions as goals and state dynamics change.\n\nTests cover a two-stage task, GridWorldLoCA and a stochastic Pong variant. In Pong, more simulated rollouts improved adaptation with the real-interaction budget fixed. The evaluation uses modified goals and transition probabilities.",
+      "secs": 1175,
+      "ts": "2026-11-16T17:40:20.000Z"
+    }
+  ],
+  "open_items": []
+}

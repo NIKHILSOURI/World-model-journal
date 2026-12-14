@@ -688,10 +688,10 @@
    "category": "",
    "also": [],
    "summary": "",
-   "flagged": true,
-   "note": "ICACITE 2024, 5 pp. No meaningful measured evaluation: results text describes its own figures as 'probably displays measures like efficiency, accuracy, or convergence rate', no numbers, tables or setup. Abstract and method closely paraphrase Rajeswaran et al. 2020 'A game theoretic framework for MBRL' (S037, also on this list), including the same tasks (InHand-Pen, 7DOF-Reacher, DKitty-Orient, DClaw-Turn). Flagged for the team as a possible paper-mill / plagiarised paper. Two copies of the PDF are in Full Papers.",
+   "flagged": false,
+   "note": "Team ruling, 14 December 2026: exclude E5 confirmed. The paper reproduces S037; S037 is kept as the source study.\n\nICACITE 2024, 5 pp. No meaningful measured evaluation: results text describes its own figures as 'probably displays measures like efficiency, accuracy, or convergence rate', no numbers, tables or setup. Abstract and method closely paraphrase Rajeswaran et al. 2020 'A game theoretic framework for MBRL' (S037, also on this list), including the same tasks (InHand-Pen, 7DOF-Reacher, DKitty-Orient, DClaw-Turn). Flagged for the team as a possible paper-mill / plagiarised paper. Two copies of the PDF are in Full Papers.",
    "secs": 0,
-   "ts": "2026-11-16T10:01:11.988Z"
+   "ts": "2026-12-14T12:30:00.000Z"
   },
   {
    "corpus_id": "S392",

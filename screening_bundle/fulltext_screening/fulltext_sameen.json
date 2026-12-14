@@ -1,0 +1,1519 @@
+{
+ "tool": "fulltext-desk",
+ "schema": 3,
+ "kind": "fulltext-decisions",
+ "review": "Interactive World Models for Games and Virtual Environments",
+ "screener": "Sameen",
+ "reviewer": "Sameen",
+ "corpus_name": "fulltext_corpus.json",
+ "assigned": 56,
+ "listed": 56,
+ "criteria_version": "2026-10-29",
+ "criteria_source": "builtin",
+ "exported_at": "2026-12-10T01:02:51.124Z",
+ "note": "This screener's own work only. Papers not listed are still to do, or were settled at retrieval (see fulltext_corpus.json).",
+ "decisions": [
+  {
+   "corpus_id": "S027",
+   "title": "Modular Networks Prevent Catastrophic Interference in Model-Based Multi-task Reinforcement Learning",
+   "owner": "Sameen",
+   "decision": "include",
+   "primary": "",
+   "codes": [],
+   "checks": {
+    "I2/E2": "pass",
+    "I1/E1": "pass",
+    "I6/E6": "pass",
+    "I3/E3": "pass",
+    "I4/E4": "pass",
+    "I5/E5": "pass"
+   },
+   "category": "C1",
+   "also": [
+    "C2",
+    "C3",
+    "C4",
+    "C5"
+   ],
+   "summary": "The method learns separate models of how actions change each task. Across three gridworld and two ViZDoom tasks, it reduces confusion between tasks and beats a same-size shared model on two gridworld tasks and both ViZDoom tasks.",
+   "flagged": false,
+   "note": "Published chapter: Springer 2022, DOI 10.1007/978-3-030-95470-3_23, collected volume PDF pp. 322–336 (printed pp. 299–313). ViZDoom uses one training run and 35 evaluation trials per task. Gridworld uses three training runs. Evidence for long-term persistence is limited.",
+   "secs": 0,
+   "ts": "2026-12-08T16:51:48.443Z"
+  },
+  {
+   "corpus_id": "S464",
+   "title": "Smaller World Models for Reinforcement Learning",
+   "owner": "Sameen",
+   "decision": "include",
+   "primary": "",
+   "codes": [],
+   "checks": {
+    "I2/E2": "pass",
+    "I1/E1": "pass",
+    "I6/E6": "pass",
+    "I3/E3": "pass",
+    "I4/E4": "pass",
+    "I5/E5": "pass"
+   },
+   "category": "C4",
+   "also": [
+    "C1",
+    "C2",
+    "C3",
+    "C5"
+   ],
+   "summary": "A compact model learns how Atari games respond to actions and uses those predictions to train a player. Across 36 games, it performs comparably to the selected SimPLe baseline while using 10.3 million parameters versus 74 million.",
+   "flagged": false,
+   "note": "Comparison uses a selected SimPLe variant, not its strongest result across all variants; baseline scores and runtime are taken from prior work. Imagined episodes terminate after 50 steps rather than learned termination. Rollouts show disappearing or duplicated objects and incorrect counters; results vary across seeds.",
+   "secs": 0,
+   "ts": "2026-12-08T16:44:05.460Z"
+  },
+  {
+   "corpus_id": "S066",
+   "title": "Deriving a Data-Efficient, Generalist Agent Through World Models",
+   "owner": "Sameen",
+   "decision": "include",
+   "primary": "",
+   "codes": [],
+   "checks": {
+    "I2/E2": "pass",
+    "I1/E1": "pass",
+    "I6/E6": "pass",
+    "I3/E3": "pass",
+    "I4/E4": "pass",
+    "I5/E5": "pass"
+   },
+   "category": "C1",
+   "also": [
+    "C2",
+    "C3",
+    "C4",
+    "C5"
+   ],
+   "summary": "One model predicts what happens after an action and helps train a separate player for each game. Across 26 Atari games, the average human-normalized score is 1.15. In a separate 3D task, the agent places an average of 1.86 out of two boxes.",
+   "flagged": false,
+   "note": "Strongest Atari results share the world model but use game-specific actor–critics; a fully shared policy is weaker overall. Atari baselines use published scores rather than reruns, and reported training times are not hardware-normalized. Pushblock uses 100K episodes, not Atari's 100K interactions. Limitations include accumulated prediction errors, multi-GPU training, and evaluation restricted to Atari and one simulated 3D task.",
+   "secs": 0,
+   "ts": "2026-12-08T16:44:05.460Z"
+  },
+  {
+   "corpus_id": "S431",
+   "title": "WALL-E: World Alignment by NeuroSymbolic Learning improves World Model-based LLM Agents",
+   "owner": "Sameen",
+   "decision": "include",
+   "primary": "",
+   "codes": [],
+   "checks": {
+    "I2/E2": "pass",
+    "I1/E1": "pass",
+    "I6/E6": "pass",
+    "I3/E3": "pass",
+    "I4/E4": "pass",
+    "I5/E5": "pass"
+   },
+   "category": "C1",
+   "also": [
+    "C2",
+    "C3",
+    "C4",
+    "C5"
+   ],
+   "summary": "WALL-E learns rules about objects and actions from previous interactions and uses them to improve a language model’s predictions for planning. It reports a 15.3% achievement score in Mars and solves 98% of the 134 household tasks tested in ALFWorld.",
+   "flagged": false,
+   "note": "Include under the team ruling accepting LLM-inferred rule/program world models, even without gradient-based fine-tuning. Rules mainly model local transition feasibility and assume deterministic outcomes; Appendix G acknowledges limited temporal expressiveness and stochastic robustness. Some baseline results are taken from prior work, and DreamerV3 uses a much larger interaction budget. Mars averages exclude the Default world; use Table 1's reward and score labels because the abstract/conclusion describe some reward improvements as success-rate improvements. Scene-graph memory is not evidence of validated long-term persistence.",
+   "secs": 0,
+   "ts": "2026-12-08T16:44:05.460Z"
+  },
+  {
+   "corpus_id": "I011",
+   "title": "MaxEnt Dreamer: Maximum Entropy Reinforcement Learning with World Model",
+   "owner": "Sameen",
+   "decision": "include",
+   "primary": "",
+   "codes": [],
+   "checks": {
+    "I2/E2": "pass",
+    "I1/E1": "pass",
+    "I6/E6": "pass",
+    "I3/E3": "pass",
+    "I4/E4": "pass",
+    "I5/E5": "pass"
+   },
+   "category": "C2",
+   "also": [
+    "C1",
+    "C3",
+    "C4",
+    "C5"
+   ],
+   "summary": "MaxEnt Dreamer encourages an agent to explore while it practices in a model that predicts the consequences of its actions. Across ten visual control tasks at 500,000 steps, it averages 876 points versus 711 for the reproduced Dreamer baseline.",
+   "flagged": false,
+   "note": "Use with caution: only two random seeds per task. D4PG, A3C and PlaNet scores are taken from prior work at different training budgets; Dreamer is reproduced locally. Improvements are mixed: cheetah-run drops from 864 to 638 and walker-walk from 988 to 976. Figure 5 also shows cases with greater accumulated error for the proposed method; the approximately ten-step versus four-to-five-step prediction claim in Figure 6 is qualitative, not a general persistence guarantee. Simulated MuJoCo/DMC tasks qualify under the team ruling. No measured FPS, latency or hardware-normalized compute comparison is established.",
+   "secs": 0,
+   "ts": "2026-12-08T16:44:05.460Z"
+  },
+  {
+   "corpus_id": "S252",
+   "title": "World Model Anomaly Detection with a Latent Linear Prior",
+   "owner": "Sameen",
+   "decision": "include",
+   "primary": "",
+   "codes": [],
+   "checks": {
+    "I2/E2": "pass",
+    "I1/E1": "pass",
+    "I6/E6": "pass",
+    "I3/E3": "pass",
+    "I4/E4": "pass",
+    "I5/E5": "pass"
+   },
+   "category": "C3",
+   "also": [
+    "C1",
+    "C2",
+    "C4",
+    "C5"
+   ],
+   "summary": "The method teaches DreamerV3 and STORM to spot unusual transitions in simulated practice and ignore them when updating value estimates. Across 26 Atari games, DreamerV3’s average human-normalized score rises from 112% to 121%. STORM shows a smaller gain, from 95% to 96%.",
+   "flagged": false,
+   "note": "Table 1's 112% to 121% is a nine-percentage-point gain, not a 9% relative improvement. Skipping about 11% of critic updates is not evidence of an 11% total-runtime saving. LP may reject rare valid transitions or sharp discontinuities; its explanation for STORM's low rejection rate is not directly validated. Appendix E's threshold and mechanism tests use a single seed despite Appendix H's broad five-seed wording. Heavy-tailed residuals mean the nominal Gaussian threshold does not establish an exact 5% false-positive rate. Pixel reconstructions alone do not reliably establish latent-state correctness (Appendix I).",
+   "secs": 0,
+   "ts": "2026-12-08T16:44:05.460Z"
+  },
+  {
+   "corpus_id": "S381",
+   "title": "UniZero: Generalized and Efficient Planning with Scalable Latent World Models",
+   "owner": "Sameen",
+   "decision": "include",
+   "primary": "",
+   "codes": [],
+   "checks": {
+    "I2/E2": "pass",
+    "I1/E1": "pass",
+    "I6/E6": "pass",
+    "I3/E3": "pass",
+    "I4/E4": "pass",
+    "I5/E5": "pass"
+   },
+   "category": "C1",
+   "also": [
+    "C2",
+    "C3",
+    "C4",
+    "C5"
+   ],
+   "summary": "UniZero keeps the current observation separate from its history of earlier actions and observations, giving its planner a clearer basis for predicting what happens next. Across Atari games, the median human-normalized score rises from 0.13 to 0.22 compared with reproduced MuZero, while the mean falls.",
+   "flagged": false,
+   "note": "Multitask UniZero shares its encoder/backbone but uses separate dynamics and decision heads per game; a shared-head variant reportedly loses about 50% performance. Atari results depend on metric and budget: Table 10 is at 200K environment steps, while the eight-game comparison is described at 400K; do not label every result a standard 100K comparison. §4.1's four-million-frame statement conflicts with Appendix A.2's correct 100K decisions/400K frames at frame skip four. VisualMatch modifies the earlier task's rewards/exploration duration, so its published SAC-GPT reference is not a confirmed matched-configuration rerun. Longer context is not always better, and the model does not generally reconstruct observations. Reported training cost is about four hours for one Atari 100K run on an A100 80GB; this is not measured interactive FPS or an established universal speedup over MuZero.",
+   "secs": 0,
+   "ts": "2026-12-08T16:44:05.460Z"
+  },
+  {
+   "corpus_id": "S361",
+   "title": "Hybrid MCTS++: An Adaptive Optimizer for Enhanced Game-Playing Performance",
+   "owner": "Sameen",
+   "decision": "exclude",
+   "primary": "E3",
+   "codes": [
+    "E3"
+   ],
+   "checks": {
+    "I2/E2": "pass",
+    "I1/E1": "pass",
+    "I6/E6": "pass",
+    "I3/E3": "fail"
+   },
+   "category": "",
+   "also": [],
+   "summary": "",
+   "flagged": false,
+   "note": "Exclude E3: the implemented Tic-Tac-Toe system uses hand-set winning/blocking move priors and random-play rollouts, with no demonstrated learned environment-transition model (§IV.A–C, p. 3). Using the game environment from the MuZero repository does not establish use of MuZero's learned dynamics. Neural-model integration is explicitly future work (§V.E–VI, pp. 4–5). This does not meet the team rule for planning improvements built on an existing learned world model.",
+   "secs": 0,
+   "ts": "2026-12-08T16:44:05.460Z"
+  },
+  {
+   "corpus_id": "S421",
+   "title": "Dual Process Dreamer: Fast and Slow Decision-Making with World Models",
+   "owner": "Sameen",
+   "decision": "include",
+   "primary": "",
+   "codes": [],
+   "checks": {
+    "I2/E2": "pass",
+    "I1/E1": "pass",
+    "I6/E6": "pass",
+    "I3/E3": "pass",
+    "I4/E4": "pass",
+    "I5/E5": "pass"
+   },
+   "category": "C2",
+   "also": [
+    "C1",
+    "C3",
+    "C4",
+    "C5"
+   ],
+   "summary": "Dual Process Dreamer uses a model of Sokoban to decide when to trust a fast policy and when to search more carefully. On 250 generated puzzles, it matches search-only success at 92% and reduces the reported trimmed average decision time from 0.344 to 0.243 seconds.",
+   "flagged": false,
+   "note": "Evaluation is limited to small deterministic, fully observable Sokoban; independent training-seed replication is not established. Reported uncertainty is bootstrap standard error over the evaluation, not evidence of multi-seed training robustness. Timing excludes values below the fifth and above the 95th percentiles. The classifier variant's total mean action time is worse than S2 (0.376 vs 0.344 s), despite a faster median. Selectors assume S2 is more capable and work best when difficulty decreases toward completion; imperfect imagined states can cause switching errors. S1 selection rates are not total-runtime savings, and matched 92% success is not proof of statistical equivalence.",
+   "secs": 0,
+   "ts": "2026-12-08T16:44:05.460Z"
+  },
+  {
+   "corpus_id": "S191",
+   "title": "From World Prediction to Interactive Simulation: A State-Managed Framework for Cosmos-like World Models",
+   "owner": "Sameen",
+   "decision": "exclude",
+   "primary": "E5",
+   "codes": [
+    "E5"
+   ],
+   "checks": {
+    "I2/E2": "pass",
+    "I1/E1": "pass",
+    "I6/E6": "pass",
+    "I3/E3": "pass",
+    "I4/E4": "pass",
+    "I5/E5": "fail"
+   },
+   "category": "",
+   "also": [],
+   "summary": "",
+   "flagged": false,
+   "note": "Exclude E5: the complete five-page paper specifies a state-managed Cosmos-like interactive-simulation framework, prototype design and evaluation plan, but reports no measured evaluation (§V–VI, pp. 4–5). Table I lists proposed operational criteria, not results. The conclusion states that prototype implementation and long-horizon evaluation are future work (§VIII, p. 5). The 0.80 acceptance thresholds and 20/50/100-step horizons are proposed test settings, not achieved performance. Flag for team confirmation of E5 coding: earlier model/interaction checks describe the proposed design, not an implemented system.\nCurrent explicit team flag: No; the exclusion still appears automatically in the tool's team-check list.",
+   "secs": 0,
+   "ts": "2026-12-08T16:44:05.460Z"
+  },
+  {
+   "corpus_id": "S207",
+   "title": "TRANSFORMER-BASED WORLD MODELS ARE HAPPY WITH 100K INTERACTIONS",
+   "owner": "Sameen",
+   "decision": "include",
+   "primary": "",
+   "codes": [],
+   "checks": {
+    "I2/E2": "pass",
+    "I1/E1": "pass",
+    "I6/E6": "pass",
+    "I3/E3": "pass",
+    "I4/E4": "pass",
+    "I5/E5": "pass"
+   },
+   "category": "C1",
+   "also": [
+    "C2",
+    "C3",
+    "C4",
+    "C5"
+   ],
+   "summary": "A Transformer learns to predict future Atari states, rewards, and when episodes end. An agent trains on those simulated outcomes. Across 26 games at 100,000 interactions each, it reaches a mean human-normalized score of 0.956 and a median of 0.505.",
+   "flagged": false,
+   "note": "Main comparisons use selected published baselines, not every contemporary planning/world-model method; TWM has five training runs per game versus 100 for several model-free comparator score sets. The 230-step Hero example is qualitative and does not establish general persistent-world accuracy. Deployment omits the transformer, so the reported 653 CPU frames/s is policy execution in Atari, not learned-world video generation speed. Table 3's 23.3-hour runtime is on a P100; do not mix it with the roughly ten-hour A100 figure. Training-time generated states and online encoded states can shift; longer imagination training has mixed effects in the low-data ablations.",
+   "secs": 0,
+   "ts": "2026-12-08T16:44:05.460Z"
+  },
+  {
+   "corpus_id": "S263",
+   "title": "EGOSIM: EGOCENTRIC EXPLORATION IN VIRTUAL WORLDS WITH MULTI-MODAL CONDITIONING",
+   "owner": "Sameen",
+   "decision": "exclude",
+   "primary": "E6",
+   "codes": [
+    "E6"
+   ],
+   "checks": {
+    "I2/E2": "pass",
+    "I1/E1": "pass",
+    "I6/E6": "fail"
+   },
+   "category": "",
+   "also": [],
+   "summary": "",
+   "flagged": false,
+   "note": "Team ruling, 14 December 2026: exclude E6 confirmed. Real recorded video only.\n\nRecommend Exclude E6: all reported benchmarks use RealEstate recorded video tours and Epic-Field egocentric recordings (§2.4/§3.1, p. 6; §3.2–3.3, pp. 8–9; Appendix A.1, p. 14), with no documented game or synthetic-environment evaluation. Camera poses and text meaningfully control the generated clips, so this is not an absence-of-interaction exclusion. Automatic exclusion-review question: determine whether this camera-controlled generated-world setting qualifies despite the explicit recorded-real-video-only exclusion. The existing team exception explicitly covers mixed real plus synthetic/game evaluation; such a mixture is not established here.\nCurrent explicit team flag: No; the exclusion still appears automatically in the tool's team-check list.",
+   "secs": 0,
+   "ts": "2026-12-14T12:30:00.000Z"
+  },
+  {
+   "corpus_id": "S098",
+   "title": "Emergence of Structured Behaviors from Curiosity-Based Intrinsic Motivation",
+   "owner": "Sameen",
+   "decision": "exclude",
+   "primary": "E4",
+   "codes": [
+    "E4"
+   ],
+   "checks": {
+    "I2/E2": "pass",
+    "I1/E1": "pass",
+    "I6/E6": "pass",
+    "I3/E3": "pass",
+    "I4/E4": "fail"
+   },
+   "category": "",
+   "also": [],
+   "summary": "",
+   "flagged": false,
+   "note": "Exclude E4. The implemented model infers a missing action from observations and surrounding actions (p. 2). The separate loss model predicts future model-error classes to guide exploration (p. 3). The Unity simulator provides scene transitions. Team question: confirm whether the inverse model passes the broader I3 representation check before failing I4.\nCurrent explicit team flag: No; the exclusion still appears automatically in the tool's team-check list.",
+   "secs": 0,
+   "ts": "2026-12-08T16:51:48.443Z"
+  },
+  {
+   "corpus_id": "S145",
+   "title": "Modelling Competitive Behaviors in Autonomous Driving Under Generative World Model",
+   "owner": "Sameen",
+   "decision": "include",
+   "primary": "",
+   "codes": [],
+   "checks": {
+    "I2/E2": "pass",
+    "I1/E1": "pass",
+    "I6/E6": "pass",
+    "I3/E3": "pass",
+    "I4/E4": "pass",
+    "I5/E5": "pass"
+   },
+   "category": "C2",
+   "also": [
+    "C1",
+    "C3",
+    "C4",
+    "C5"
+   ],
+   "summary": "The method learns from Argoverse driving records, then trains agents to respond to one another in a simulated traffic model. Tests across four held-out scenarios generally show smaller gaps from the target measure of strategic balance, with examples of competitive merging.",
+   "flagged": false,
+   "note": "Argoverse 2 supplies real-world training/context data, but evaluation is interactive learned traffic simulation rather than dataset-only forecasting. Scope is four selected scenarios with three seeds. CCE-gap measures exploitability, not collision reduction or real-road safety. Authors acknowledge omitted behavioral constraints and cooperative behavior. The main chapter refers to external appendices; exact appendix-table scores were not verified. Corpus/imprint year is 2025; publisher first-online date is 30 September 2024.",
+   "secs": 0,
+   "ts": "2026-12-08T16:44:05.460Z"
+  },
+  {
+   "corpus_id": "S149",
+   "title": "Language-Guided World Models A Model-Based Approach to AI Control",
+   "owner": "Sameen",
+   "decision": "include",
+   "primary": "",
+   "codes": [],
+   "checks": {
+    "I2/E2": "pass",
+    "I1/E1": "pass",
+    "I6/E6": "pass",
+    "I3/E3": "pass",
+    "I4/E4": "pass",
+    "I5/E5": "pass"
+   },
+   "category": "C1",
+   "also": [
+    "C2",
+    "C3",
+    "C4",
+    "C5"
+   ],
+   "summary": "EMMA-LWM uses a text manual to connect game objects and actions to their likely outcomes. On the hardest MESSENGER-WM split, precision for predicting nonzero rewards rises from 0.50 to 0.70, and average return rises from 0.30 to 0.62 under the reported imitation setup.",
+   "flagged": false,
+   "note": "Team ruling, 14 December 2026: include confirmed. Full-length peer-reviewed workshop paper passes I1.\n\nFull archival peer-reviewed workshop paper. Experiments use idealized entity-disentangled MESSENGER grids, not pixel-based worlds or physical robots; trajectories are at most 32 steps. Human feedback is simulated using manuals and rule-based/learned experts. Five world-model seeds support Table 1, but policy adaptation uses one selected world-model run; its reported confidence intervals are across environments. Appendix D says 10 test environments per split, whereas Table 6 says 30 per split: clarify this sampling description with the team. Return values are rewards, not success percentages; no general human-safety guarantee is established. Team flag also covers workshop status under the user instruction of 22 November 2026: confirm that this full peer-reviewed SpLU-RoboNLP 2024 workshop paper is eligible under I1; retain the existing sampling question.",
+   "secs": 0,
+   "ts": "2026-12-14T12:30:00.000Z"
+  },
+  {
+   "corpus_id": "S166",
+   "title": "Exploration-Driven Generative Interactive Environments",
+   "owner": "Sameen",
+   "decision": "include",
+   "primary": "",
+   "codes": [],
+   "checks": {
+    "I2/E2": "pass",
+    "I1/E1": "pass",
+    "I6/E6": "pass",
+    "I3/E3": "pass",
+    "I4/E4": "pass",
+    "I5/E5": "pass"
+   },
+   "category": "C2",
+   "also": [
+    "C1",
+    "C3",
+    "C4",
+    "C5"
+   ],
+   "summary": "AutoExplore uses the world model’s uncertainty to guide what gameplay it collects. On Adventure Island II, a model trained with those examples predicts the next frame more accurately than one trained with randomly collected gameplay.",
+   "flagged": false,
+   "note": "RetroAct's 974 annotated games are not all used in training: the main subsets contain 200 and 50 platformers, with three games in the exploration study. AutoExplore's intrinsic reward is environment-reward independent, but a separate explorer is trained per game and reward-trained agents are used for evaluation data. Reported numbers compare matched autoregressive fine-tuned models; ΔPSNR is a short-horizon action-effect metric, not game success. Main-text evidence does not establish long-term persistence, real-time speed or independent-seed replication. Manual behavior/control annotations remain part of the pipeline.",
+   "secs": 0,
+   "ts": "2026-12-08T16:44:05.460Z"
+  },
+  {
+   "corpus_id": "S147",
+   "title": "DIFFUSION MODELS ARE REAL-TIME GAME ENGINES",
+   "owner": "Sameen",
+   "decision": "include",
+   "primary": "",
+   "codes": [],
+   "checks": {
+    "I2/E2": "pass",
+    "I1/E1": "pass",
+    "I6/E6": "pass",
+    "I3/E3": "pass",
+    "I4/E4": "pass",
+    "I5/E5": "pass"
+   },
+   "category": "C1",
+   "also": [
+    "C2",
+    "C3",
+    "C4",
+    "C5"
+   ],
+   "summary": "GameNGen generates DOOM frames in response to player actions at 20 frames per second on one TPU. When shown pairs of three-second clips sampled after several minutes of generation, viewers identified the real game about half the time.",
+   "flagged": false,
+   "note": "The main model runs at 20 FPS on one TPU-v5; 50 FPS belongs to a separate distilled one-step variant, while training uses 128 TPU-v5e devices. PSNR 29.43/LPIPS 0.249 are teacher-forced next-frame results, not long-rollout state accuracy. The human 50% result concerns three-second excerpts after 5–10 minutes of generation. Only 64 frames (~3.2 seconds) of history are directly available; incorrect state heuristics, incomplete exploration and human/agent distribution shift remain limitations. Main evaluation is DOOM, with an additional Chrome Dino demonstration. New-game authoring and consumer-hardware deployment remain limited or untested.",
+   "secs": 0,
+   "ts": "2026-12-08T16:44:05.460Z"
+  },
+  {
+   "corpus_id": "S156",
+   "title": "Equivariant MuZero",
+   "owner": "Sameen",
+   "decision": "include",
+   "primary": "",
+   "codes": [],
+   "checks": {
+    "I2/E2": "pass",
+    "I1/E1": "pass",
+    "I6/E6": "pass",
+    "I3/E3": "pass",
+    "I4/E4": "pass",
+    "I5/E5": "pass"
+   },
+   "category": "C1",
+   "also": [
+    "C2",
+    "C4",
+    "C5"
+   ],
+   "summary": "Equivariant MuZero learns game dynamics that account for rotations, letting the planner apply what it learned to rotated layouts. In MiniPacman and Chaser, it earns higher returns than standard MuZero on rotated and unfamiliar mazes.",
+   "flagged": false,
+   "note": "Predicts action-conditioned latent states for MCTS; it does not render future game frames. Figure 3 reports returns across learner updates from three seeds per model variant (dark shading: ±1 SD; light: seed min/max), without tabulated endpoint scores or explicit significance tests. Exact planning-policy equivariance is conditional on component symmetry; stochastic execution can still produce different trajectories. Chaser uses a standard policy head, so it is a partial-equivariance experiment. Benefits diminish with more training data; known C4 symmetries and two maze games limit generality. No temporal-persistence or wall-clock/FPS benefit is established.",
+   "secs": 0,
+   "ts": "2026-12-08T16:44:05.460Z"
+  },
+  {
+   "corpus_id": "S329",
+   "title": "LEARNING TRANSFORMER-BASED WORLD MODELS WITH CONTRASTIVE PREDICTIVE CODING",
+   "owner": "Sameen",
+   "decision": "include",
+   "primary": "",
+   "codes": [],
+   "checks": {
+    "I2/E2": "pass",
+    "I1/E1": "pass",
+    "I6/E6": "pass",
+    "I3/E3": "pass",
+    "I4/E4": "pass",
+    "I5/E5": "pass"
+   },
+   "category": "C1",
+   "also": [
+    "C2",
+    "C3",
+    "C4",
+    "C5"
+   ],
+   "summary": "TWISTER teaches a Transformer to distinguish likely future states from alternatives and lets the agent practice inside the model. In 26 Atari games at 100,000 interactions each, the mean human-normalized score rises from 112% to 162% compared with the same model without that prediction objective.",
+   "flagged": false,
+   "note": "Atari 100k means 100k agent interactions/400k frames with action repeat; scores average five seeds. The 162%/77% figures are mean/median human-normalized returns; the matched No AC-CPC ablation is 112%/44%. Claims concern the paper's model-based comparison without look-ahead search. Removing future-action conditioning from CPC does not remove action conditioning from the dynamics. K=10 contrastive steps, H=15 imagination, attention context 8 and sequence length 64 are distinct; decoded rollouts do not prove persistent world memory. Appendix DMC scores use a separate 1M-step budget and are not percentages. No wall-clock/FPS advantage is measured.",
+   "secs": 0,
+   "ts": "2026-12-08T16:44:05.460Z"
+  },
+  {
+   "corpus_id": "S449",
+   "title": "NovaWM: An Action-Conditioned World Model for State Simulation in StarCraft II",
+   "owner": "Sameen",
+   "decision": "include",
+   "primary": "",
+   "codes": [],
+   "checks": {
+    "I2/E2": "pass",
+    "I1/E1": "pass",
+    "I6/E6": "pass",
+    "I3/E3": "pass",
+    "I4/E4": "pass",
+    "I5/E5": "pass"
+   },
+   "category": "C1",
+   "also": [
+    "C2",
+    "C3",
+    "C4",
+    "C5"
+   ],
+   "summary": "NovaWM predicts where units will be and how the StarCraft II state will change five seconds after an action. It improves enemy-position predictions over StarWM. In a small gameplay test, an agent using NovaWM wins five of 20 games versus two with a zero-shot model.",
+   "flagged": false,
+   "note": "Predicts partial structured observations at a fixed five-second horizon; it does not replace the SC2 engine. Historical Memory is a symbolic input tracker, hierarchy is prompt-level, and the learned predictor is LoRA-fine-tuned Qwen3-8B. Data cover Terran-vs.-Terran on Bel’Shir Vestige; each model is trained once with seed 42. Online results are preliminary: 5/20 wins versus 2/20 for zero-shot simulation, without established statistical significance or matched-seed replication. Queue F1 ties StarWM at 0.92. The stale-memory threshold is unspecified; no long-rollout persistence, inference-latency or total-cost benefit is measured.",
+   "secs": 0,
+   "ts": "2026-12-08T16:44:05.460Z"
+  },
+  {
+   "corpus_id": "S342",
+   "title": "Policy optimization with model-based explorations",
+   "owner": "Sameen",
+   "decision": "include",
+   "primary": "",
+   "codes": [],
+   "checks": {
+    "I2/E2": "pass",
+    "I1/E1": "pass",
+    "I6/E6": "pass",
+    "I3/E3": "pass",
+    "I4/E4": "pass",
+    "I5/E5": "pass"
+   },
+   "category": "C2",
+   "also": [
+    "C1",
+    "C4",
+    "C5"
+   ],
+   "summary": "POME uses a learned next-state model to identify surprising outcomes and encourage a PPO agent to explore them. Its fixed exploration bonus beats published PPO scores in 33 of 49 Atari games. A bonus that decreases over time beats PPO in 32.",
+   "flagged": false,
+   "note": "Main contribution is exploration/policy learning using a learned action-conditioned one-step image-state model. Constant α=0.1 beats published PPO scores on 33/49 games; α annealed from 0.1 to zero does so on 32/49. These count higher final game scores, not win probabilities or statistically established gains. Runs use 10M timesteps/game and three seeds; table PPO baselines are borrowed, not established as paired reruns. The policy uses real-environment rollouts rather than training wholly inside a simulator. Extremely sparse rewards can remove the exploration signal. No persistent-world, long-rollout fidelity or runtime benefit is demonstrated.",
+   "secs": 0,
+   "ts": "2026-12-08T16:44:05.460Z"
+  },
+  {
+   "corpus_id": "S141",
+   "title": "Enhanced Imagination and Feature Balancing for Cooperative Multi-agent Reinforcement Learning",
+   "owner": "Sameen",
+   "decision": "include",
+   "primary": "",
+   "codes": [],
+   "checks": {
+    "I2/E2": "pass",
+    "I1/E1": "pass",
+    "I6/E6": "pass",
+    "I3/E3": "pass",
+    "I4/E4": "pass",
+    "I5/E5": "pass"
+   },
+   "category": "C2",
+   "also": [
+    "C1",
+    "C3",
+    "C4",
+    "C5"
+   ],
+   "summary": "EIFB combines predicted outcomes with the current game state to help agents learn to cooperate. Across Predator-Prey and six StarCraft scenarios, gains vary. With QPLEX, median win rates rise from 25% to 92% on one map and fall from 41% to 5% on another.",
+   "flagged": false,
+   "note": "Four-seed medians; six SMAC scenarios, not the entire suite. Imagination and global-state balancing support centralized training; execution remains decentralized. Gains depend on mixer/scenario, and feature balancing hurts QPLEX on 6h_vs_8z. Main comparisons use tuned horizons/loss weights, with MBVD code changes and added rollout masks. No long-term persistence or runtime benefit is established. Team clarification: §4.2's four-of-six QMIX improvement claim differs from Table 2's final medians (three higher, three lower); clarify whether the narrative refers to learning curves. Use table values pending clarification.\nCurrent explicit team flag: No; retain the reporting caveat in Notes and qualify or omit affected numerical claims.",
+   "secs": 0,
+   "ts": "2026-12-08T16:51:48.443Z"
+  },
+  {
+   "corpus_id": "S193",
+   "title": "Proximal policy optimization with model-based methods",
+   "owner": "Sameen",
+   "decision": "not_retrieved",
+   "primary": "",
+   "codes": [],
+   "checks": {},
+   "category": "",
+   "also": [],
+   "summary": "",
+   "flagged": false,
+   "note": "Matching full text for Li et al. (2022), DOI 10.3233/JIFS-211935, could not be obtained. The Sameen retrieval tab, row 25, says “Acquired - Nikhil” and links only to the DOI. No matching copy was found in the collected files or either connected Drive, and the publisher restricts access. The available POME PDF is Pan et al. (2019), record S342.",
+   "secs": 0,
+   "ts": "2026-12-08T16:51:48.443Z"
+  },
+  {
+   "corpus_id": "S439",
+   "title": "Deep Hierarchical Planning from Pixels",
+   "owner": "Sameen",
+   "decision": "include",
+   "primary": "",
+   "codes": [],
+   "checks": {
+    "I2/E2": "pass",
+    "I1/E1": "pass",
+    "I6/E6": "pass",
+    "I3/E3": "pass",
+    "I4/E4": "pass",
+    "I5/E5": "pass"
+   },
+   "category": "C2",
+   "also": [
+    "C1",
+    "C4",
+    "C5"
+   ],
+   "summary": "Director splits decisions between a manager that sets goals and a worker that acts in a learned world model. It learns some Ant maze and Pin Pad tasks where flat agents fail, with about 20% more training compute time than DreamerV2.",
+   "flagged": false,
+   "note": "Hierarchical control within a learned RSSM; simulated quadruped tasks and game benchmarks, not physical-robot deployment. The manager switches goals every eight steps; this is not a memory horizon. Sparse-benchmark curves report mean ± SD over five seeds, not exact success percentages. Pin Pad exposes activation history, so it does not independently test long-term memory. Standard and task-reward worker variants differ. Training is reported as 20% longer than DreamerV2, using one V100 per run and under 24 hours. Collected PDF lacks the separate appendices; exact supplementary aggregate scores/ablations were not verified.",
+   "secs": 0,
+   "ts": "2026-12-08T16:44:05.460Z"
+  },
+  {
+   "corpus_id": "S052",
+   "title": "ORACLE: End-to-End Model Based Reinforcement Learning",
+   "owner": "Sameen",
+   "decision": "include",
+   "primary": "",
+   "codes": [],
+   "checks": {
+    "I2/E2": "pass",
+    "I1/E1": "pass",
+    "I6/E6": "pass",
+    "I3/E3": "pass",
+    "I4/E4": "pass",
+    "I5/E5": "pass"
+   },
+   "category": "C1",
+   "also": [
+    "C2",
+    "C4",
+    "C5"
+   ],
+   "summary": "ORACLE learns how actions change observations, rewards, and costs, then trains several policies inside the model and combines their choices by voting. Its best reported settings converge at 390,000 steps in CartPole, 600,000 in DeepRTS Deathmatch, and 725,000 in HalfCheetah.",
+   "flagged": false,
+   "note": "Complete collected 14-page conference chapter; simulated control and DeepRTS, not physical-robot deployment. Model learning uses observed expert/RL interaction before ensemble policy training, so do not interpret the title as zero target-environment data. Table 2 convergence counts average five repetitions, rounded to 1,000; N/A means no convergence within 1M steps. Shared-model Table 3 repeats SWA Off / VQ On / LL 30 / AGC On with 565,000 and 596,000 steps, while the prose recommends all settings enabled: flagged for clarification. HalfCheetah is labeled v0 in the methods/Table 2 but v1 in Figure 1. Pretraining data, matched total interaction/compute budgets and curve uncertainty are incompletely specified. Latent leap 30 is not a memory horizon; joint multi-environment training is not held-out task generalization.\nCurrent explicit team flag: No; retain the reporting caveat in Notes and qualify or omit affected numerical claims.",
+   "secs": 0,
+   "ts": "2026-12-08T16:44:05.460Z"
+  },
+  {
+   "corpus_id": "S391",
+   "title": "An Empirical Analysis of Gumbel MuZero on Stochastic and Deterministic Einstein Würfelt Nicht!",
+   "owner": "Sameen",
+   "decision": "include",
+   "primary": "",
+   "codes": [],
+   "checks": {
+    "I2/E2": "pass",
+    "I1/E1": "pass",
+    "I6/E6": "pass",
+    "I3/E3": "pass",
+    "I4/E4": "pass",
+    "I5/E5": "pass"
+   },
+   "category": "C4",
+   "also": [
+    "C1",
+    "C2",
+    "C5"
+   ],
+   "summary": "The study varies how much search a MuZero player performs during training for Einstein Würfelt Nicht. In the stochastic game, the player trained with six simulations wins 55% against one trained with 50, when both use 50 simulations at test time. The advantage disappears in deterministic variants.",
+   "flagged": false,
+   "note": "Full collected conference chapter; published 2024 for TAAI 2023. Uses an existing combined Gumbel/Stochastic MuZero learned dynamics model, which qualifies under the scope ruling. Simulation counts concern training: original EWN compares m6n6 with m6n50, with both evaluated at n=50. No-dice variants compare 18 with 50 training simulations and also change the branching factor. Random-board evaluations use 1,440 games; fixed-board evaluations use 100 with softmax action sampling. Independent training repetitions and confidence intervals are not specified. Table 2 shows deterministic-variant underperformance, not zero wins in all four. Do not infer a deployment speedup, memory horizon, cross-game generalization or sole causal mechanism from these results.",
+   "secs": 0,
+   "ts": "2026-12-08T16:44:05.460Z"
+  },
+  {
+   "corpus_id": "S485",
+   "title": "Model-Based Reinforcement Learning in Differential Graphical Games",
+   "owner": "Sameen",
+   "decision": "exclude",
+   "primary": "E6",
+   "codes": [
+    "E6"
+   ],
+   "checks": {
+    "I2/E2": "pass",
+    "I1/E1": "pass",
+    "I6/E6": "fail"
+   },
+   "category": "",
+   "also": [],
+   "summary": "",
+   "flagged": false,
+   "note": "Team ruling, 14 December 2026. Exclude E6: the only test is an abstract five-agent scalar formation-tracking simulation. \"Graphical games\" means game-theoretic control over a communication graph, not a game, virtual world or standard simulated-control benchmark. Same call as S033, S183 and S438.",
+   "secs": 0,
+   "ts": "2026-12-14T12:00:00.000Z"
+  },
+  {
+   "corpus_id": "S309",
+   "title": "Reinforcement learning in building controls: A comparative study of algorithms considering model availability and policy representation",
+   "owner": "Sameen",
+   "decision": "exclude",
+   "primary": "E6",
+   "codes": [
+    "E6"
+   ],
+   "checks": {
+    "I2/E2": "pass",
+    "I1/E1": "pass",
+    "I6/E6": "fail"
+   },
+   "category": "",
+   "also": [],
+   "summary": "",
+   "flagged": false,
+   "note": "Recommend Exclude E6, with team review: the experiments concern building/HVAC energy management and thermal comfort only (§3.1–3.2, pp. 7–8; §4–5, pp. 9–14). Gym-Eplus wraps an EnergyPlus five-zone office simulation; supply-air temperature actions affect thermal states, so this is genuine interactive simulated control, not a non-interactive dataset. The recommendation follows the energy-domain exclusion reading, but I6's broad simulated-environment wording could support inclusion. Gnu-RL learns an action-conditioned linear thermal model (§2.4, pp. 6–7), and measured results are reported; do not recode this as E3, E4 or E5. Confirm whether simulated building-energy control is intended to qualify. Later checks remain unassessed after I6 pending that ruling.\nCurrent explicit team flag: No; the exclusion still appears automatically in the tool's team-check list.",
+   "secs": 0,
+   "ts": "2026-12-08T16:44:05.460Z"
+  },
+  {
+   "corpus_id": "S307",
+   "title": "Decentralized Transformers with Centralized Aggregation are Sample-Efficient Multi-Agent World Models",
+   "owner": "Sameen",
+   "decision": "include",
+   "primary": "",
+   "codes": [],
+   "checks": {
+    "I2/E2": "pass",
+    "I1/E1": "pass",
+    "I6/E6": "pass",
+    "I3/E3": "pass",
+    "I4/E4": "pass",
+    "I5/E5": "pass"
+   },
+   "category": "C1",
+   "also": [
+    "C2",
+    "C3",
+    "C4",
+    "C5"
+   ],
+   "summary": "MARIE shares information across agents to predict the consequences of their actions and generate practice for their policies. In one StarCraft II scenario, it reaches a 78.4% win rate at 200,000 steps versus 13.4% for MAMBA. It also tests simulated multi-agent control.",
+   "flagged": false,
+   "note": "Full collected 28-page TMLR article including appendices; journal year is 2025, as recorded in the corrected desk corpus. Uses vector observations and learned latent/token dynamics, not rendered video. SMAC budgets are 100k/200k/400k environment steps with four seeds; default imagination horizons are 15/8/5. The 25-step error analysis and horizon ablation do not establish persistent-world memory. Deployment avoids dynamics/aggregation inference but retains VQ-VAE observation preprocessing. MARIE is larger than MAMBA; reported model sizes are MB. Rough training cost is 1–4 days and 22 GB GPU memory on an RTX 3090. MAMuJoCo is best on two of three tasks; MAMBA's Walker curve stops at 1M steps. Aggregation FLOPs are component costs, not end-to-end latency.",
+   "secs": 0,
+   "ts": "2026-12-08T16:51:48.443Z"
+  },
+  {
+   "corpus_id": "S341",
+   "title": "Neuromorphic dreaming as a pathway to efficient learning in artificial agents",
+   "owner": "Sameen",
+   "decision": "include",
+   "primary": "",
+   "codes": [],
+   "checks": {
+    "I2/E2": "pass",
+    "I1/E1": "pass",
+    "I6/E6": "pass",
+    "I3/E3": "pass",
+    "I4/E4": "pass",
+    "I5/E5": "pass"
+   },
+   "category": "C4",
+   "also": [
+    "C1",
+    "C2",
+    "C5"
+   ],
+   "summary": "A spiking neural network predicts the results of actions so an agent can practice simplified Pong on a neuromorphic chip. Across ten runs per condition, the average final return rises from −0.2380 to 0.3580, and step time increases from 18.4 to 36.8 milliseconds.",
+   "flagged": false,
+   "note": "Twelve-page collected file includes a publisher cover; subtract one for article page numbers. In-scope Pong game evaluated using neuromorphic compute hardware, not a physical robot. Four state variables and 100-frame episodes simplify the task; this is not pixel-based full-game Atari evaluation. Ten runs per condition; reported final returns average the last 50 games. Figure 3 dashed curves are means; solid curves are 80th percentiles. Only readouts learn on the host computer; both policies use 510 hidden neurons and dreaming adds a separate 510-neuron model. Policy learning rates differ: 0.004 baseline versus 0.002 dreaming. Step times are 18.4/36.8 ms; no end-to-end energy saving is measured. Separate supplementary fidelity plots were not included in the collected file. The 100/50-frame schedule is not a memory horizon.",
+   "secs": 0,
+   "ts": "2026-12-08T16:44:05.460Z"
+  },
+  {
+   "corpus_id": "S455",
+   "title": "BECOME A PROFICIENT PLAYER WITH LIMITED DATA THROUGH WATCHING PURE VIDEOS",
+   "owner": "Sameen",
+   "decision": "include",
+   "primary": "",
+   "codes": [],
+   "checks": {
+    "I2/E2": "pass",
+    "I1/E1": "pass",
+    "I6/E6": "pass",
+    "I3/E3": "pass",
+    "I4/E4": "pass",
+    "I5/E5": "pass"
+   },
+   "category": "C1",
+   "also": [
+    "C2",
+    "C4",
+    "C5"
+   ],
+   "summary": "FICC learns how actions change a game by watching videos without action labels, then adapts those predictions for planning. Across 26 Atari games, mean human-normalized score is 1.184 versus 0.638 for EfficientZero trained from scratch, after replay pretraining and 50,000 downstream steps per game.",
+   "flagged": false,
+   "note": "Action-free video is used for pretraining only; downstream actual actions are mapped through an adapter into a learned forward dynamics model (§4.3). Main results use 1M replay transitions for pretraining plus 50k downstream environment steps; the 50k pretraining optimizer steps are a different unit. Mean/median HNS are 1.184/0.360, not win rates; three seeds and 100 evaluations per game are described. The claimed 85.6%/65.1% gains over scratch are relative increases. SGI uses a different action-labeled pretraining corpus/budget. Six-game shared pretraining is followed by separate fine-tuning on those same games. Figure 5 latent actions use adjacent observed states; five-step visualization is not blind future prediction or persistence evidence. Continuous-action handling and total compute efficiency remain unestablished.",
+   "secs": 0,
+   "ts": "2026-12-08T16:44:05.460Z"
+  },
+  {
+   "corpus_id": "S319",
+   "title": "Executable World Models for ARC-AGI-3 in the Era of Coding Agents",
+   "owner": "Sameen",
+   "decision": "include",
+   "primary": "",
+   "codes": [],
+   "checks": {
+    "I2/E2": "pass",
+    "I1/E1": "pass",
+    "I6/E6": "pass",
+    "I3/E3": "pass",
+    "I4/E4": "pass",
+    "I5/E5": "pass"
+   },
+   "category": "C5",
+   "also": [
+    "C1",
+    "C2",
+    "C3",
+    "C4"
+   ],
+   "summary": "A coding agent builds Python models of how games respond to actions, checks their predictions against observed outcomes, and uses them to plan moves. On 25 public ARC-AGI-3 games, GPT-5.5 with high reasoning solves 15 games versus eight for GPT-5.4 with the same setting.",
+   "flagged": false,
+   "note": "Complete collected thirteen-page conference chapter. World models are LLM-inferred Python transition programs updated from observations, not supplied game engines or neural weight-fitted simulators. Single playthrough per game/configuration across 25 public games; RHAE measures action efficiency, not solved-game percentage. Tables retain interrupted runs (audit: 10 for GPT-5.4, seven for GPT-5.5). Most development used public ls20; private validation and clean component ablations remain untested. Revised-harness leakage controls are author-reported, and direct game-client access can bypass the plan executor. Refactoring is MDL-like prompting, not formal MDL optimization. Difficult games can take roughly 48 hours; scored action efficiency is not wall-clock or total-compute efficiency. Persistence is within a playthrough, with clean workspaces between evaluations.",
+   "secs": 0,
+   "ts": "2026-12-08T16:44:05.460Z"
+  },
+  {
+   "corpus_id": "S359",
+   "title": "Diffusion for World Modeling: Visual Details Matter in Atari",
+   "owner": "Sameen",
+   "decision": "include",
+   "primary": "",
+   "codes": [],
+   "checks": {
+    "I2/E2": "pass",
+    "I1/E1": "pass",
+    "I6/E6": "pass",
+    "I3/E3": "pass",
+    "I4/E4": "pass",
+    "I5/E5": "pass"
+   },
+   "category": "C1",
+   "also": [
+    "C2",
+    "C3",
+    "C4",
+    "C5"
+   ],
+   "summary": "DIAMOND generates Atari frames in response to actions using a diffusion model, giving an agent a place to practice. Across 26 games, it raises the mean human-normalized score over STORM, with a much smaller improvement in the middle half of scores.",
+   "flagged": false,
+   "note": "Collected 28-page arXiv v2 of the NeurIPS 2024 main-track paper. The scaled playable CS:GO section was added after acceptance. Atari: 100k real-environment actions/game, 26 games, five seeds; mean improvement over STORM is clearer than the near-equal IQM, and BBF/EfficientZero have higher overall means under different approaches. About 2.9 days/run on RTX 4090; 13M total parameters versus 4M dynamics-only. Four-frame dynamics history and 15-step policy-training horizon are distinct from 1,000-step drift tests. The one-step ablation selects ten top games and has only one seed, versus five-seed default results. Keep scaled CS:GO's 381M parameters/10 Hz separate from Appendix M's smaller 122M/7.4-Hz, 20-step offline experiment; the latter uses six initial frames, recorded actions and 16-frame clips. Novel-action degeneration and short memory remain; pixel stability is not persistent world correctness. Recorded motorway driving is ancillary, not the basis for game-domain eligibility.",
+   "secs": 0,
+   "ts": "2026-12-08T16:44:05.460Z"
+  },
+  {
+   "corpus_id": "S038",
+   "title": "Mind the Model, Not the Agent: The Primacy Bias in Model-Based RL",
+   "owner": "Sameen",
+   "decision": "include",
+   "primary": "",
+   "codes": [],
+   "checks": {
+    "I2/E2": "pass",
+    "I1/E1": "pass",
+    "I6/E6": "pass",
+    "I3/E3": "pass",
+    "I4/E4": "pass",
+    "I5/E5": "pass"
+   },
+   "category": "C1",
+   "also": [
+    "C2",
+    "C4",
+    "C5"
+   ],
+   "summary": "The study finds that world models can become biased toward early training experience and tests periodically resetting their weights. Resets help most when early overfitting is pronounced. On DeepMind Control tasks, the aggregate score improves slightly, with overlapping 95% confidence intervals.",
+   "flagged": false,
+   "note": "Complete collected eight-page ECAI 2024 paper; referenced Appendices A/C are not included. Main DMC/Atari aggregates select the best results across model-update ratios for each method. DMC gains are modest with overlapping 95% intervals; HalfCheetah shows little benefit. MBPO resets the last two hidden layers of all seven models every 20k steps. DreamerV2 resets only its transition-predictor hidden layer using 20% old plus 80% random weights; the stated 200k-environment-step interval needs clarification for Atari 100k (team flag). Do not assume an unstated frame/action conversion or alternate schedule. Model-accuracy tests are MBPO-only; the one-million-step SAC runs supply diagnostic data. AutoMBPO's model-update ratio is fixed in the comparison, and no wall-clock/compute savings are measured. “10” is sometimes shorthand for a default-ratio multiplier, not necessarily ten optimizer updates per step. This concerns learning plasticity, not persistent world-state memory.\nCurrent explicit team flag: No; retain the reporting caveat in Notes and qualify or omit affected numerical claims.",
+   "secs": 0,
+   "ts": "2026-12-08T16:44:05.460Z"
+  },
+  {
+   "corpus_id": "S245",
+   "title": "Towards safe reinforcement-learning in industrial grid-warehousing",
+   "owner": "Sameen",
+   "decision": "include",
+   "primary": "",
+   "codes": [],
+   "checks": {
+    "I2/E2": "pass",
+    "I1/E1": "pass",
+    "I6/E6": "pass",
+    "I3/E3": "pass",
+    "I4/E4": "pass",
+    "I5/E5": "pass"
+   },
+   "category": "C2",
+   "also": [
+    "C1",
+    "C3",
+    "C4",
+    "C5"
+   ],
+   "summary": "The method predicts how actions change a warehouse or game and lets an agent practice in those simulations. Across warehouse, Atari, and strategy-game tests, it often reduces events marked by negative rewards. Longer predictions become less reliable, and two DeepLineWars settings fail to converge.",
+   "flagged": false,
+   "note": "Full collected eighteen-page journal paper. Direct Atari, DeepRTS and DeepLineWars experiments establish game-domain eligibility despite the warehouse/autonomous-vehicle motivation. “Failure rate” counts negative rewards, not validated physical catastrophes; benefits are mixed and no general safety guarantee follows. Team flag: Table 1 gives DeepRTS-1v1 error 255.99 at 100 steps, while prose says 284; the caption's two-dimensional error units also need care. Use the table value without inventing a pixel-error percentage. Forty-step rollouts map two million pretraining steps to a reported 50k target-simulator interactions, not a complete budget including expert/model data. One-million-samples/sec refers to ASRS-Lab on HPC, not DVAE generation speed. Figure 11 covers a subset averaged over 100 runs; two DeepLineWars configurations diverged and stopped early. Extensive tuning and accumulated prediction error limit generality; future VQ-VAE/temporal-convolution improvements were not implemented here.\nCurrent explicit team flag: No; retain the reporting caveat in Notes and qualify or omit affected numerical claims.\nVerified Table 1, PDF p. 14: the ASRS-Lab-41x41 errors at 10 and 100 prediction steps are 0.43 and 43.02.",
+   "secs": 0,
+   "ts": "2026-12-08T16:51:48.443Z"
+  },
+  {
+   "corpus_id": "S405",
+   "title": "Beyond Single-Speed Reasoning: Coordinating Fast and Slow Dynamics for Efficient World Modeling",
+   "owner": "Sameen",
+   "decision": "include",
+   "primary": "",
+   "codes": [],
+   "checks": {
+    "I2/E2": "pass",
+    "I1/E1": "pass",
+    "I6/E6": "pass",
+    "I3/E3": "pass",
+    "I4/E4": "pass",
+    "I5/E5": "pass"
+   },
+   "category": "C1",
+   "also": [
+    "C2",
+    "C3",
+    "C4",
+    "C5"
+   ],
+   "summary": "The model pairs fast and slow predictions of what happens after an action. When those predictions disagree, the agent is encouraged to explore. It reports stronger returns across driving, simulated control, and Atari tests. In variable-weather CARLA, it scores 606 versus TWISTER’s 501.",
+   "flagged": false,
+   "note": "Complete collected nine-page AAAI 2026 paper. Five-seed averages; six selected Atari games, six DMC tasks and six CARLA weather settings, not a full 26-game Atari evaluation. Tables provide returns without per-cell uncertainty; higher point estimates do not establish significance. Atari values are raw returns. The slow update interval k is introduced but its numeric setting and complete training configuration are not supplied. Fast-only action selection coexists with slow-branch training and curiosity computation; no runtime, FPS, memory, parameter or compute comparison establishes total savings. Lower prior–posterior loss is indirect evidence of coherence, not a measured open-loop horizon or persistent-memory guarantee. Table 4's pooled CARLA/DMC score has unspecified aggregation and should remain separate from main-table results. The fast-fast comparison lacks parameter/compute counts. Weather-setting performance does not establish unseen-weather/map transfer.",
+   "secs": 0,
+   "ts": "2026-12-08T16:44:05.460Z"
+  },
+  {
+   "corpus_id": "S338",
+   "title": "The bottleneck simulator: A model-based deep reinforcement learning approach",
+   "owner": "Sameen",
+   "decision": "include",
+   "primary": "",
+   "codes": [],
+   "checks": {
+    "I2/E2": "pass",
+    "I1/E1": "pass",
+    "I6/E6": "pass",
+    "I3/E3": "pass",
+    "I4/E4": "pass",
+    "I5/E5": "pass"
+   },
+   "category": "C1",
+   "also": [
+    "C2",
+    "C4",
+    "C5"
+   ],
+   "summary": "The Bottleneck Simulator groups similar game states, learns how actions move between groups, and uses those predictions for practice. In Home World, the best setting completes an average of 63.3% of games versus 57.5% for state abstraction and 30.1% for the starting Q-learning player.",
+   "flagged": false,
+   "note": "Complete collected 42-page JAIR 2020 article including appendices. Home World independently establishes game-domain eligibility; Alexa dialogue is a separate application. The simulator predicts action-conditioned abstract next states and samples compatible full states, rather than generating new textual worlds. Home World uses a warm-started policy and roughly 1,500 model-training transitions, plus repeated 20-episode game evaluations every 150 simulator rollouts for selection/stopping. Table 1's learned variants use ten runs/95% intervals; the starting baseline was trained once per setting. Performance varies with cluster count and can trail state abstraction. Dialogue A/B results are mixed, and evaluations inside the learned simulator can be optimistic. Keep game data, 500k dialogue transitions, crowd labels, simulated rollouts and live ratings separate. Error bounds are conditional and counting-complexity claims are not measured compute savings. No persistent-memory or broad text-world generalization claim is established.",
+   "secs": 0,
+   "ts": "2026-12-08T16:44:05.460Z"
+  },
+  {
+   "corpus_id": "S111",
+   "title": "STORM: Efficient Stochastic Transformer based World Models for Reinforcement Learning",
+   "owner": "Sameen",
+   "decision": "include",
+   "primary": "",
+   "codes": [],
+   "checks": {
+    "I2/E2": "pass",
+    "I1/E1": "pass",
+    "I6/E6": "pass",
+    "I3/E3": "pass",
+    "I4/E4": "pass",
+    "I5/E5": "pass"
+   },
+   "category": "C1",
+   "also": [
+    "C2",
+    "C3",
+    "C4",
+    "C5"
+   ],
+   "summary": "STORM uses a Transformer to predict what happens after Atari actions and train a player on those predictions. Across 26 games, mean human-normalized score is 126.7% with one Freeway demonstration and 122.3% without it. Training takes 4.3 hours on one RTX 3090.",
+   "flagged": false,
+   "note": "Complete collected twenty-page NeurIPS 2023 paper with Appendices A–F. The 126.7% mean HNS includes one Freeway trajectory from a pretrained DQN agent (2,048 action steps/8,192 game frames); no-demo mean is 122.3%. Median is 58.4%, not an IQM or completion rate. Five seeds; 20 evaluation episodes per checkpoint; headline scores use final checkpoints. Figure 6 shading is the seed min–max range, not confidence intervals. Training: 100k actions/400k game frames per game, with separate evaluation and offline-demo resources. A run takes 4.3h on RTX 3090; some comparator V100 times are extrapolated. Training FPS is not playable-model rendering FPS. Distinguish 64-step model training sequences, 8-step imagination context, 16-step imagined training horizon and 16-step environment context. The 56-step decoded rollout is qualitative. Small-object errors, model non-stationarity and starting-state distribution mismatch remain limitations; no unlimited world persistence is shown.",
+   "secs": 0,
+   "ts": "2026-12-08T16:44:05.460Z"
+  },
+  {
+   "corpus_id": "S049",
+   "title": "SCALING OFFLINE MODEL-BASED RL VIA JOINTLY-OPTIMIZED WORLD-ACTION MODEL PRETRAINING",
+   "owner": "Sameen",
+   "decision": "include",
+   "primary": "",
+   "codes": [],
+   "checks": {
+    "I2/E2": "pass",
+    "I1/E1": "pass",
+    "I6/E6": "pass",
+    "I3/E3": "pass",
+    "I4/E4": "pass",
+    "I5/E5": "pass"
+   },
+   "category": "C1",
+   "also": [
+    "C2",
+    "C4",
+    "C5"
+   ],
+   "summary": "JOWA trains one Transformer to predict the effects of actions and estimate how valuable those actions are, then searches possible moves. On 15 Atari games using prerecorded data, its middle-half average human-normalized score is 78.9% versus 50.2% for EDT.",
+   "flagged": false,
+   "note": "Full collected 23-page ICLR 2025 paper. Team flag: PDF abstract claims 71.4% average improvement, while official proceedings HTML says 31.6%; retain exact table scores pending version/aggregation clarification. Pretraining uses 10M transitions per game across 15 games (150M total; about 6B tokens), not an Atari 100k budget. 78.9% is IQM HNS; median is 45.6%. Held-out transfer uses 5k expert transitions per game plus 50k fine-tuning updates and selects the best checkpoint; 64.7% is IQM DQN-normalized score, not HNS or zero-shot performance. Sixteen evaluation episodes are not independent training seeds; tables lack confidence intervals. Main pretraining excludes synthetic transitions/planning; model use is decision-time search, with synthetic segments also described for fine-tuning. Search improves scores but is slower than no search; its MCTS speed comparison covers seven selected games. Optimality claims are conditional. Synthetic pretraining worsens results in a separate COMBO-based ablation. No persistent-memory result is established.\nCurrent explicit team flag: No; retain the reporting caveat in Notes and qualify or omit affected numerical claims.",
+   "secs": 0,
+   "ts": "2026-12-08T16:44:05.460Z"
+  },
+  {
+   "corpus_id": "S226",
+   "title": "TRANSFORMERS ARE SAMPLE-EFFICIENT WORLD MODELS",
+   "owner": "Sameen",
+   "decision": "include",
+   "primary": "",
+   "codes": [],
+   "checks": {
+    "I2/E2": "pass",
+    "I1/E1": "pass",
+    "I6/E6": "pass",
+    "I3/E3": "pass",
+    "I4/E4": "pass",
+    "I5/E5": "pass"
+   },
+   "category": "C1",
+   "also": [
+    "C2",
+    "C4",
+    "C5"
+   ],
+   "summary": "IRIS compresses Atari images into tokens and predicts new frames, rewards, and when the game ends in response to actions. Across 26 games with 100,000 real actions each, it reaches an average human-normalized score of 1.046 and exceeds the human reference on ten games.",
+   "flagged": false,
+   "note": "Complete collected 21-page ICLR 2023 paper, including Appendices A–H; this is IRIS, distinct from TWM/S207. Main Atari 100k results: five training seeds per game, 100 end-of-training evaluation episodes; mean HNS 1.046, median 0.289, IQM 0.501, 10/26 superhuman games. Historical best-result claim is limited to compared methods without lookahead; EfficientZero's listed search-based results are higher. Model uses 16 image tokens, 20-timestep context and a separate 20-step imagination horizon. A 64-token ablation covers three games only; qualitative coherent rollouts do not establish persistent-world accuracy. Small-object loss and rare-stage double exploration remain failure modes. Ten-million-step results change the update ratio and are separate from the headline. Freeway uses exploration temperature 0.01, distinct from evaluation temperature 0.5. Original compute: about seven days for two Atari environments sharing one A100, averaged by the authors to 3.5 days/environment; do not treat this as individual-run latency or total benchmark cost. No dedicated memory/persistence study or playable rendering FPS is established.",
+   "secs": 0,
+   "ts": "2026-12-08T16:44:05.460Z"
+  },
+  {
+   "corpus_id": "S243",
+   "title": "Hieros: Hierarchical Imagination on Structured State Space Sequence World Models",
+   "owner": "Sameen",
+   "decision": "include",
+   "primary": "",
+   "codes": [],
+   "checks": {
+    "I2/E2": "pass",
+    "I1/E1": "pass",
+    "I6/E6": "pass",
+    "I3/E3": "pass",
+    "I4/E4": "pass",
+    "I5/E5": "pass"
+   },
+   "category": "C2",
+   "also": [
+    "C1",
+    "C3",
+    "C4",
+    "C5"
+   ],
+   "summary": "Hieros learns several levels of decision-making, with higher levels proposing goals and lower levels choosing actions inside learned dynamics. In the assessed version, it achieves a mean human-normalized score of 120% and a median of 56% across 25 Atari games at 100,000 actions each.",
+   "flagged": false,
+   "note": "Assessed the complete collected 23-page arXiv v3 (18 February 2024); ICML 2024 publication verified separately. Results apply to a 25-game Atari subset, omitting UpNDown: three seeds, 100k chosen actions/400k repeated frames per game; reported mean/median/IQM HNS 120%/56%/53%. Several baseline aggregates do not reproduce from the rounded printed 25-game rows; flag aggregation scope rather than claiming a verified matched-subset advantage. Figures 9 and 12 reverse condition/color mappings between legends and captions/prose, so replay/subgoal-ablation directions need clarification. Ablations cover four games; shading is the three-run range. Three hierarchy levels, k=4, 64-step training sequences and a separate 16-step imagination horizon; no unlimited persistence guarantee. Hierarchy and S5 modeling can hurt Pong/Breakout and miss small-object motion. Approx. 14h/game on A100 40GB; 37.1M reported parameters; GPU capacity is not measured peak memory and training time is not rendering FPS. ETBS uses τ=0.3 rather than exact uniform replay. Reporting/extraction caveat:for baseline aggregation and contradictory ablation labels.\nCurrent explicit team flag: No; retain the reporting caveat in Notes and qualify or omit affected numerical claims.",
+   "secs": 0,
+   "ts": "2026-12-08T16:44:05.460Z"
+  },
+  {
+   "corpus_id": "I230",
+   "title": "Generated Reality: Human-centric World Simulation using Interactive Video Generation with Hand and Camera Control",
+   "owner": "Sameen",
+   "decision": "include",
+   "primary": "",
+   "codes": [],
+   "checks": {
+    "I2/E2": "pass",
+    "I1/E1": "pass",
+    "I6/E6": "pass",
+    "I3/E3": "pass",
+    "I4/E4": "pass",
+    "I5/E5": "pass"
+   },
+   "category": "C2",
+   "also": [
+    "C1",
+    "C4",
+    "C5"
+   ],
+   "summary": "Generated Reality uses a video model to update a virtual scene in response to head and hand movements. In an 11-person VR study, participants complete tasks with 71.2% accuracy versus 3.0% for the baseline. The system generates 11 frames per second with 1.4 seconds of latency.",
+   "flagged": false,
+   "note": "Full collected 11-page CVPR Findings 2026 paper; its separately referenced user-study Appendix is not included. All six eligibility checks pass: real recorded training data supports an implemented interactive VR generator. Main category C2; additional C1/C4/C5; no dedicated persistence contribution. Distinguish 14B offline conditioning ablations from the causal 5B system (5B teacher→5B student), 12-frame chunks, and remote H100 inference from Quest 3 tracking/display. Reported 11 FPS coexists with 1.4-second latency; visual drift appears after a few seconds. Three user tasks yield accuracy 71.2% vs 3.0% and perceived control 4.21 vs 1.74/7. The study has 11 participants, eight-second tasks and four randomized trials per task/person (two per condition); the baseline retains head-pose conditioning. Flag only the unreported statistical-test details and operational success-assessment procedure; do not assert verified statistical significance. Hybrid hand control is best on pose metrics, with modest gains over skeleton-only; joint control balances modalities rather than beating every specialist. Use aligned 3D pose metrics separately from 2D pixel error. Low latency, durable stereo worlds and skill transfer are not demonstrated.\nCurrent explicit team flag: No; retain the reporting caveat in Notes and qualify or omit affected numerical claims.",
+   "secs": 0,
+   "ts": "2026-12-08T16:44:05.460Z"
+  },
+  {
+   "corpus_id": "S417",
+   "title": "Dyna-Validator: A Model-based Reinforcement Learning Method with Validated Simulated Experiences",
+   "owner": "Sameen",
+   "decision": "include",
+   "primary": "",
+   "codes": [],
+   "checks": {
+    "I2/E2": "pass",
+    "I1/E1": "pass",
+    "I6/E6": "pass",
+    "I3/E3": "pass",
+    "I4/E4": "pass",
+    "I5/E5": "pass"
+   },
+   "category": "C2",
+   "also": [
+    "C1",
+    "C4",
+    "C5"
+   ],
+   "summary": "Dyna-Validator predicts Atari frames and rewards, then filters out unreliable simulated experiences before an agent learns from them. In ten games, the paper reports the best scores over five runs. On MsPacman, it reaches 7,563.21 versus 896.30 for Dyna-DQN.",
+   "flagged": false,
+   "note": "Complete collected 18-page 2023 journal article. Main contribution is validator-controlled Dyna policy learning; C2 main, C1/C4/C5 additional. Action-conditioned four-frame grayscale model predicts next image/reward; a conditional classifier accepts transitions above 0.8 and truncates rejected rollouts. Its score is not certified dynamics accuracy. Four-game planning curves use ten runs; the ten-game table instead reports maximal raw scores over five training runs, with aggregation/checkpoint selection unclear. Flag the stated 100k-real-frame budget versus the 125k-update/500k-step model curriculum and action/frame accounting; do not assume either a clean Atari100k budget or verified extra real data. Selected planning caps are task-specific and require sweeps; accepted rollout lengths can be shorter. Model errors still lose small objects and long-term dependencies. No device-level compute savings or real-robot experiment is demonstrated. Keep raw-score comparisons separate from normalized aggregates and matched-budget claims.\nCurrent explicit team flag: No; retain the reporting caveat in Notes and qualify or omit affected numerical claims.",
+   "secs": 0,
+   "ts": "2026-12-08T16:44:05.460Z"
+  },
+  {
+   "corpus_id": "S133",
+   "title": "Robust Ensemble Adversarial Model-Based Reinforcement Learning",
+   "owner": "Sameen",
+   "decision": "include",
+   "primary": "",
+   "codes": [],
+   "checks": {
+    "I2/E2": "pass",
+    "I1/E1": "pass",
+    "I6/E6": "pass",
+    "I3/E3": "pass",
+    "I4/E4": "pass",
+    "I5/E5": "pass"
+   },
+   "category": "C2",
+   "also": [
+    "C1",
+    "C4",
+    "C5"
+   ],
+   "summary": "REAL trains a player against difficult simulated outcomes by letting an adversary choose which of three learned models predicts each move. Across Frozen Lake, CartPole, and Pendulum, it reports the clearest gain over averaging the models on CartPole.",
+   "flagged": false,
+   "note": "Team ruling, 14 December 2026: include confirmed. Full-length peer-reviewed workshop paper passes I1.\n\nComplete collected nine-page peer-reviewed ALA 2022 workshop paper, including Appendix A. REAL uses three learned dynamics models; an adversary selects a model per state/action during imagined policy training. Frozen Lake uses probabilistic transitions and tabular policies; Cartpole/Pendulum use deterministic models with policy-gradient learning. Strongest reported baseline gain is Cartpole; Frozen Lake variants perform similarly and Pendulum mainly shows an early-learning benefit. Outcomes are plotted rather than tabulated; Frozen Lake explicitly uses ten runs and ±one standard error, and Pendulum states ten runs. Flag the baseline inconsistency: ε=1 is described as random model selection, whereas the experiments/continuous-task plots use averaged model outputs. Those operators differ, limiting attribution solely to adversarial learning. Rollout caps 100/300/200 are termination-truncated settings, not proven prediction horizons. No global maximin-convergence, persistent-memory or device-speed guarantee is established. Main C2; additional C1/C4/C5. Team flag also covers workshop status under the user instruction of22 November2026: confirm eligibility of the full peer-reviewed ALA2022 workshop paper under I1, without discarding the existing baseline-definition question.",
+   "secs": 0,
+   "ts": "2026-12-14T12:30:00.000Z"
+  },
+  {
+   "corpus_id": "S025",
+   "title": "Intelligent energy management for hybrid electric vehicles based on data-driven real-time dynamic programming",
+   "owner": "Sameen",
+   "decision": "exclude",
+   "primary": "E6",
+   "codes": [
+    "E6"
+   ],
+   "checks": {
+    "I2/E2": "pass",
+    "I1/E1": "pass",
+    "I6/E6": "fail"
+   },
+   "category": "",
+   "also": [],
+   "summary": "",
+   "flagged": false,
+   "note": "Recommend Exclude E6, with team review of the energy-management/simulated-control boundary. The application is HEV fuel and battery-energy management: states are power demand and SOC; actions are engine speed/generator torque (§3.2, p. 5). Experiments use driving-cycle powertrain simulation and a PC/Speedgoat HIL plant (§4–5, pp. 9–15), rather than a game or driving-world benchmark. The “adaptive virtual environment” genuinely supports action-responsive model-based optimization using learned AR/PRS models and RLS updates (§3.3, pp. 6–7). Do not label it non-interactive or exclude for absence of a learned model/evaluation. E6 mentions energy, but its non-interactive qualifier and I6's broad interactive-simulation wording make this scope interpretation unresolved, as with S309. Confirm whether such powertrain energy-control environments qualify. Leave I3/I4/I5, categories and included-only Summary unfilled pending that ruling.\nCurrent explicit team flag: No; the exclusion still appears automatically in the tool's team-check list.",
+   "secs": 0,
+   "ts": "2026-12-08T16:44:05.460Z"
+  },
+  {
+   "corpus_id": "S260",
+   "title": "Improving Model-Based Reinforcement Learning with Internal State Representations through Self-Supervision",
+   "owner": "Sameen",
+   "decision": "include",
+   "primary": "",
+   "codes": [],
+   "checks": {
+    "I2/E2": "pass",
+    "I1/E1": "pass",
+    "I6/E6": "pass",
+    "I3/E3": "pass",
+    "I4/E4": "pass",
+    "I5/E5": "pass"
+   },
+   "category": "C1",
+   "also": [
+    "C2",
+    "C3",
+    "C4",
+    "C5"
+   ],
+   "summary": "The method adds two training objectives to MuZero so its learned state better reflects what the agent observes and how that changes. Together, they raise mean return from 281.42 to 410.59 on CartPole and from −34.86 to 100.46 on LunarLander.",
+   "flagged": false,
+   "note": "Complete collected eight-page IJCNN 2021 paper. Uses muzero-general with auxiliary reconstruction and stop-gradient latent-consistency losses; MCTS still plans in learned latent dynamics, and the decoder can be removed after training. Own experiments are CartPole-v1/LunarLander-v2, not the original MuZero Chess/Go/Atari benchmarks or a demonstrated robot deployment. Results average 32/25 runs; Table II gives mean ± SD over the final 500 training steps, not confidence intervals or best-checkpoint scores. Budgets are 10k/30k optimizer steps, K=10 and 50 MCTS simulations, not specified environment-step totals. Both losses improve means; consistency alone has modest CartPole benefit. Reward-free pretraining uses a separate 5k-update phase, helps early LunarLander learning but lowers final CartPole mean. The authors explicitly leave direct latent-consistency and beyond-K prediction validation to future work. GPU experiment duration is about 2–3 days without normalized allocation or inference latency. Main C1; additional C2/C3/C4/C5; team flag No.",
+   "secs": 0,
+   "ts": "2026-12-08T16:44:05.460Z"
+  },
+  {
+   "corpus_id": "S225",
+   "title": "Sample Efficient Deep Reinforcement Learning With Online State Abstraction and Causal Transformer Model Prediction",
+   "owner": "Sameen",
+   "decision": "include",
+   "primary": "",
+   "codes": [],
+   "checks": {
+    "I2/E2": "pass",
+    "I1/E1": "pass",
+    "I6/E6": "pass",
+    "I3/E3": "pass",
+    "I4/E4": "pass",
+    "I5/E5": "pass"
+   },
+   "category": "C1",
+   "also": [
+    "C2",
+    "C3",
+    "C4",
+    "C5"
+   ],
+   "summary": "AMPL groups similar states and uses a Transformer to predict what happens after an action and what reward follows. Agents learn from those predictions. The method records the highest mean score on 14 of 26 Atari games and improves learning on the tested simulated control tasks.",
+   "flagged": false,
+   "note": "Complete collected 15-page IEEE TNNLS article; issue year 2024, first online 15 August 2023. AMPL uses β-VAE → adaptive multistep-bisimulation abstraction → action-conditioned causal Transformer latent/reward prediction, with imagined trajectories and multistep λ-target SAC. Main C1; additional C2/C3/C4/C5. Five-seed Atari 100k means: best algorithm score in 14/26 games; clean/noisy DMControl curves report means and SD. The authors report 39.1% distractor-task improvement, without a complete endpoint/aggregation table. Reporting/extraction caveat: Figure 8 Atari ablations use M-steps to 200 and text says 200M, whereas the principal table and sensitivity tests use 100k; do not treat those ablations as matched-budget 100k evidence. CTMP removal also switches to one-step SAC, confounding architecture and model usage. Default L=20; longer rollouts are not consistently better, and no direct prediction-error-versus-horizon or persistent-world-memory evaluation is given. Theoretical loss bound is tabular and qualitative for the neural implementation. Training throughput is 36.4 frames/s on Pong and 36.1 on Cheetah-Run on i9-12900H/RTX3080, not rendering/inference FPS. Personal verification pending; tool entry not confirmed.\nCurrent explicit team flag: No; retain the reporting caveat in Notes and qualify or omit affected numerical claims.\nVerified Table III, PDF p. 11: Upndown at L=10 is 7951 ± 2376.",
+   "secs": 0,
+   "ts": "2026-12-08T16:51:48.443Z"
+  },
+  {
+   "corpus_id": "S185",
+   "title": "Synthesizing world models for bilevel planning",
+   "owner": "Sameen",
+   "decision": "include",
+   "primary": "",
+   "codes": [],
+   "checks": {
+    "I2/E2": "pass",
+    "I1/E1": "pass",
+    "I6/E6": "pass",
+    "I3/E3": "pass",
+    "I4/E4": "pass",
+    "I5/E5": "pass"
+   },
+   "category": "C2",
+   "also": [
+    "C1",
+    "C4",
+    "C5"
+   ],
+   "summary": "TheoryCoder uses GPT-4o to write and revise Python models of how game actions change the world. It uses those models for planning in four game environments, completing each reported curriculum with seven or fewer model-writing calls versus 19 to 49 calls for direct planning.",
+   "flagged": false,
+   "note": "Complete collected 35-page TMLR paper; July 2025 per PDF and official index (corpus volume says June). Learns only the low-level Python action-conditioned transition model; PDDL domain/problem files and predicate/checker structure are supplied. Uses GPT-4o synthesis, Fast Downward and BFS on structured text states, not pixels. Main C2; additional C1/C4/C5; omit C3. Primary curriculum API totals are 1/1/2/7 versus GPT-o1 25/19/49/39 for Sokoban/Push Boulders/BabyAI/Keke; zero queries means model reuse, not zero planning or interactions. Table 4 alone explicitly averages five runtime runs, with 500-second timeouts. Reporting/extraction caveat: §4.7 reports stuck runs requiring restart without failure frequency or aggregation into headline success/query/token tables; Table 3 environment-step accounting is also unclear. Keep the separate WorldCoder 50-request protocol, token totals and Keke heavy-prompt baseline distinct. Two harder Keke levels fail, one after 25 calls. Custom ten-level game uses four calls; it does not establish absence of all pretraining priors. Hand-engineered abstractions and deterministic-grid scope limit generality. Personal verification pending; tool entry not confirmed.\nCurrent explicit team flag: No; retain the reporting caveat in Notes and qualify or omit affected numerical claims.",
+   "secs": 0,
+   "ts": "2026-12-08T16:44:05.460Z"
+  },
+  {
+   "corpus_id": "S106",
+   "title": "DURABLE-RL: A Dynamic Uncertainty-aware Hybrid Reinforcement Learning Framework with Adaptive Buffer and Ensemble Modelling",
+   "owner": "Sameen",
+   "decision": "include",
+   "primary": "",
+   "codes": [],
+   "checks": {
+    "I2/E2": "pass",
+    "I1/E1": "pass",
+    "I6/E6": "pass",
+    "I3/E3": "pass",
+    "I4/E4": "pass",
+    "I5/E5": "pass"
+   },
+   "category": "C2",
+   "also": [
+    "C1",
+    "C4",
+    "C5"
+   ],
+   "summary": "DURABLE-RL learns several models of how actions change the environment and aims to use imagined practice when the predictions are reliable. The paper reports better results on Atari and MuJoCo, but conflicting tables and unclear cross-task averaging leave the size of the gains unresolved.",
+   "flagged": false,
+   "note": "Team ruling, 14 December 2026: include confirmed; use with caution, the reported tables conflict (ruling 8).\n\nComplete collected 16-page IJIES 2025 article. All six eligibility checks pass on stated Atari/MuJoCo tests and learned action-conditioned transition ensembles used for SAC-style policy training; inclusion is not validation of numerical claims. Main C2; additional C1/C4/C5; omit C3. Declares 1M environment steps, five seeds, evaluation every 5k over 10 episodes, RTX3090, five-step synthetic rollouts and N=5. Team flag Yes, major: task-level aggregation is unspecified; episodic returns conflict (892 in Table 4, 910 in Table 7, 530 in discussion, 2650 in conclusion). Reported classification accuracy 91.2% differs from the displayed 13/15 confusion-matrix cases (86.7%), with subset/ground-truth provenance unexplained. Efficiency 0.91 lacks reproducible normalization; LSTM-RL's claimed 21% gain has no main-table baseline. Table 10 has tiny p-values but all listed 95% CIs cross zero, without estimand/units; visual plots do not clearly show the asserted SD. Increasing sigmoid labeled synthetic ratio conflicts with high-uncertainty real-data preference; Algorithm 2 hard-thresholds and prints predicted next state in the real-buffer branch. Do not harmonize these into verified effect sizes or significance. Personal verification pending; tool entry not confirmed.",
+   "secs": 0,
+   "ts": "2026-12-14T12:30:00.000Z"
+  },
+  {
+   "corpus_id": "S059",
+   "title": "Towards biologically plausible model-based reinforcement learning in recurrent spiking networks by dreaming new experiences",
+   "owner": "Sameen",
+   "decision": "include",
+   "primary": "",
+   "codes": [],
+   "checks": {
+    "I2/E2": "pass",
+    "I1/E1": "pass",
+    "I6/E6": "pass",
+    "I3/E3": "pass",
+    "I4/E4": "pass",
+    "I5/E5": "pass"
+   },
+   "category": "C2",
+   "also": [
+    "C1",
+    "C4",
+    "C5"
+   ],
+   "summary": "A spiking neural network predicts what happens after each action and lets a player practice through imagined experience. The agent learns simplified Pong faster than when it practices only in the game. It also improves at Boxing when the model uses compressed images.",
+   "flagged": false,
+   "note": "Complete collected nine-page Scientific Reports 2024 paper. Two recurrent spiking modules, 500 neurons each, learn policy and action-conditioned next-state/reward dynamics. Main C2; additional C1/C4/C5; omit C3; team flag No. Core loop learns online without detailed trajectory replay; dreams update policy while world-model weights remain frozen. Main Pong task uses four RAM-derived coordinates, 100-step awake and 50-step dream horizons, not a full standard Pong/Atari 100k benchmark. Figures 2–3 learning curves: means dashed, 80th percentiles solid, standard-error shading, ten realizations. Figure 4 Boxing uses a median and 20th/80th percentiles; dreaming benefits depend on an autoencoder trained on 10,000 random-policy frames, so account for that extra data/preprocessing. Online “planning” generates policy-learning data rather than doing MCTS. Continued awake model learning is necessary; freezing it stalls or worsens improvement. Pong-pixel results refer to separate Figure S1, absent from the collected archive and not independently inspected. Reported 1–2 CPU hours per realization are software cost; neuromorphic efficiency and biological validation are not measured. Personal verification pending; tool entry not confirmed.",
+   "secs": 0,
+   "ts": "2026-12-08T16:44:05.460Z"
+  },
+  {
+   "corpus_id": "S273",
+   "title": "A Model-Based Solution to the Offline Multi-Agent Reinforcement Learning Coordination Problem",
+   "owner": "Sameen",
+   "decision": "include",
+   "primary": "",
+   "codes": [],
+   "checks": {
+    "I2/E2": "pass",
+    "I1/E1": "pass",
+    "I6/E6": "pass",
+    "I3/E3": "pass",
+    "I4/E4": "pass",
+    "I5/E5": "pass"
+   },
+   "category": "C2",
+   "also": [
+    "C1",
+    "C4",
+    "C5"
+   ],
+   "summary": "MOMA-PPO learns from recorded interactions to predict what happens when several agents act together, then trains their individual policies in simulation. It matches or exceeds reported model-free averages on the tested cooperative tasks, including a normalized return of 1.42 versus 1.33 in one simulated Ant task.",
+   "flagged": false,
+   "note": "Complete collected 17-page arXiv v2, dated 18 Jan 2024, including appendices; matching AAMAS 2024 Full Research Paper status verified in official index (proceedings pp.141–150). Main C2; additional C1/C4/C5; omit C3; team flag No. Learns centralized state/reward/termination ensemble from offline data, then trains decentralized policies through synthetic interactions with MAPPO. Seven models trained, best five retained. The world model is memoryless; ten-step histories belong to agents. Coordination-game results use ten seeds; MuJoCo uses three; final evaluation is 100 greedy episodes and tables give mean±SEM, not SD/CI. Normalized scores are not success percentages. Distinguish learned-model results from MOMA-PPO-gt and MAIQL-ft's extra ground-truth simulator data. Coverage matters: partial Ant-expert remains only 0.18. Preserve disclosed discarded/retrained collapsed MAIQL seed on full-observation Ant-expert. Model training is 3M updates; policy training 100k updates/~200M synthetic interactions, not real-data savings. Longest policy run six days on P100; model up to three days; hardware/evaluation differs across baselines. Clipping and uncertainty cutoffs prevent model exploitation but do not establish persistent or arbitrarily long accurate worlds. Personal verification pending; tool entry not confirmed.",
+   "secs": 0,
+   "ts": "2026-12-08T16:44:05.460Z"
+  },
+  {
+   "corpus_id": "S343",
+   "title": "Learning Robust Dynamics through Variational Sparse Gating",
+   "owner": "Sameen",
+   "decision": "include",
+   "primary": "",
+   "codes": [],
+   "checks": {
+    "I2/E2": "pass",
+    "I1/E1": "pass",
+    "I6/E6": "pass",
+    "I3/E3": "pass",
+    "I4/E4": "pass",
+    "I5/E5": "pass"
+   },
+   "category": "C1",
+   "also": [
+    "C2",
+    "C3",
+    "C4",
+    "C5"
+   ],
+   "summary": "The models learn which parts of an environment’s internal representation to update after an action and carry the rest forward. In BringBackShapes without distractors, the share of visited objects left unscored falls from 14.67% with DreamerV2 to 1.38% with VSG.",
+   "flagged": false,
+   "note": "Verified local source: retrival/S343-Learning-Robust-Dynamics-NeurIPS-2022.pdf. Official main-conference DOI 10.52202/068431-0118. Table 1 supports the Summary. Keep the 4.9-score and training-budget discrepancy in the extraction notes.",
+   "secs": 0,
+   "ts": "2026-12-08T16:51:48.443Z"
+  },
+  {
+   "corpus_id": "I184",
+   "title": "Playable Environments: Video Manipulation in Space and Time",
+   "owner": "Sameen",
+   "decision": "include",
+   "primary": "",
+   "codes": [],
+   "checks": {
+    "I2/E2": "pass",
+    "I1/E1": "pass",
+    "I6/E6": "pass",
+    "I3/E3": "pass",
+    "I4/E4": "pass",
+    "I5/E5": "pass"
+   },
+   "category": "C1",
+   "also": [
+    "C2",
+    "C3",
+    "C4",
+    "C5"
+   ],
+   "summary": "Playable Environments learns how objects move in response to user actions and renders the result from a controllable camera. In its tennis benchmark, it reaches 95.7% accuracy in matching actions to motion versus 73.5% for the best corresponding CADDY result. It also tests Minecraft viewpoints.",
+   "flagged": false,
+   "note": "Complete collected ten-page CVPR 2022 paper, pp.3574–3583. Main C1; additional C2/C3/C4/C5. Learns compositional style-modulated non-rigid radiance fields plus LSTM object dynamics; users supply discrete object actions/camera/style changes after encoding an initial image. Action labels are unsupervised, but cameras, detections, ground plane and predefined objects are assumed. C3 covers explicit object state and temporal discriminator/style consistency, not proven indefinite world memory. Minecraft provides direct game-domain evidence despite real-video Tennis training. Action evaluation reconstructs held-out sequences using inferred target actions; this is not blind forecasting or a game success rate. Table 3 Tennis: 95.7% Δ-Acc, FVD485; metric-specific best CADDY values are 73.5% and727 from different variants. Some FID/ADD/MDR ablations favor baselines; do not claim all-metric superiority. Reporting/extraction caveat: clarify Δ-MSE scaling across percentage-captioned tables (32.8 versus0.293/0.271); preserve printed values. Human κ0.444 versus0.353 is agreement, not accuracy; participant/protocol details and limitations are in a separate uncollected supplement. No measured real-time FPS, hardware efficiency or indefinite-persistence result is established in this main paper. Personal verification pending; tool entry not confirmed.\nCurrent explicit team flag: No; retain the reporting caveat in Notes and qualify or omit affected numerical claims.",
+   "secs": 0,
+   "ts": "2026-12-08T16:44:05.460Z"
+  },
+  {
+   "corpus_id": "S389",
+   "title": "Improving TransformerWorld Models for Data-Efficient RL",
+   "owner": "Sameen",
+   "decision": "include",
+   "primary": "",
+   "codes": [],
+   "checks": {
+    "I2/E2": "pass",
+    "I1/E1": "pass",
+    "I6/E6": "pass",
+    "I3/E3": "pass",
+    "I4/E4": "pass",
+    "I5/E5": "pass"
+   },
+   "category": "C1",
+   "also": [
+    "C2",
+    "C3",
+    "C4",
+    "C5"
+   ],
+   "summary": "The study improves how a Transformer represents images and predicts their changes after actions, then uses those predictions for practice. After one million Craftax-classic steps, the agent reaches 69.66% normalized reward and a 31.77% achievement score. It beats the cited human reward while trailing human achievement scores.",
+   "flagged": false,
+   "note": "Complete collected 25-page ICML 2025 paper and Appendices A–F read. All checks Yes; main C1, additional C2/C3/C4/C5. Action-conditioned transformer predicts visual tokens/reward/termination for Dyna PPO training after 200k-step warmup; not decision-time tree search. At 1M Craftax-classic interactions, M5 slow reward69.66±1.20%, score31.77±1.43%; best MFRL55.49±1.33%,16.77±1.11% (ten seeds, SEM). Fast and slow use500 versus4000 world-model updates; fast is used for ablations/rollout diagnostics. Human65.0 reward/50.5 score and several published comparators are prior Crafter results, not exact Craftax-classic matches; no overall statistically superhuman conclusion. C3 covers measured rollout consistency/drift, not indefinite persistence; 99% is the auxiliary symbol evaluator's accuracy. Grid-aligned patch size is oracle-provided, with poorer alternatives; all models retain map errors. Full-Craftax and four MinAtar results support broader grid-game applicability, with adapted training settings. Reporting/extraction caveat: full-Craftax buffer48k in prose versus128k in Table8, whose classic/full assignments conflict with AppendixA; clarify timing hardware because §4 says8H100 but §3.2 best-MFRL15min is1A100. Preserve raw reported times. Personal verification pending; tool entry not confirmed.\nCurrent explicit team flag: No; retain the reporting caveat in Notes and qualify or omit affected numerical claims.",
+   "secs": 0,
+   "ts": "2026-12-08T16:44:05.460Z"
+  },
+  {
+   "corpus_id": "S242",
+   "title": "LEARNING TO ACT WITHOUT ACTIONS",
+   "owner": "Sameen",
+   "decision": "include",
+   "primary": "",
+   "codes": [],
+   "checks": {
+    "I2/E2": "pass",
+    "I1/E1": "pass",
+    "I6/E6": "pass",
+    "I3/E3": "pass",
+    "I4/E4": "pass",
+    "I5/E5": "pass"
+   },
+   "category": "C2",
+   "also": [
+    "C1",
+    "C4",
+    "C5"
+   ],
+   "summary": "LAPO infers actions from gameplay recordings and learns to predict what those actions will do. In 16 Procgen games, it recovers expert-level performance on average within four million online interactions. With fewer than 256 labeled examples, its offline setup matches PPO trained from scratch for four million steps.",
+   "flagged": false,
+   "note": "Complete collected 17-page ICLR 2024 paper and Appendices A.1–A.5 read. All checks Yes; main C2, additional C1/C4/C5; C3 not selected. Joint IDM/FDM predicts next pixels from prior observations and inferred latent actions, using VQ as a bottleneck, then behavior-clones a policy and decodes it into true actions. FDM is a representation-training component, not demonstrated online imagination/search. Across16 Procgen games, three-seed mean expert-relative performance recovers the expert on average within4M online interactions; scratch PPO reaches44%, and9/16 tasks exceed their experts. Offline decoding with<256 labels matches4M-step scratch PPO, not expert-level aggregate play. Pretraining already uses about8M synthetic expert-video frames plus70k dynamics/60k BC updates; no web-scale footage or one cross-game generalist is demonstrated. Main uncertainty is SD, not SEM. True labels are absent in latent pretraining but used for decoding/diagnostics; latents can encode off-screen/stochastic effects and are not one-to-one true actions. Lower no-VQ FDM loss coexists with worse control. One extra past frame does not establish persistence. Reporting/extraction caveat: expert training is50M frames in§5 versus25M in§6.1; preserve4M-interaction adaptation budget and clarify total-data comparisons. Personal verification pending; tool entry not confirmed.\nCurrent explicit team flag: No; retain the reporting caveat in Notes and qualify or omit affected numerical claims.",
+   "secs": 0,
+   "ts": "2026-12-08T16:44:05.460Z"
+  },
+  {
+   "corpus_id": "S179",
+   "title": "Decentralized but Not Compromised: Modular Architecture with Refined Observation for Multi-Agent Model-Based Reinforcement Learning",
+   "owner": "Sameen",
+   "decision": "include",
+   "primary": "",
+   "codes": [],
+   "checks": {
+    "I2/E2": "pass",
+    "I1/E1": "pass",
+    "I6/E6": "pass",
+    "I3/E3": "pass",
+    "I4/E4": "pass",
+    "I5/E5": "pass"
+   },
+   "category": "C2",
+   "also": [
+    "C1",
+    "C3",
+    "C4",
+    "C5"
+   ],
+   "summary": "MARO trains StarCraft agents on a shared world model, then lets each act using only its local observations. On the SMAC Corridor map, it reports an 86.8% win rate at 400,000 steps versus 71.0% for MARIE. One timing test also finds faster decisions than centralized MARO.",
+   "flagged": false,
+   "note": "Complete collected eight-page IROS2025 paper read; DOI10.1109/IROS60139.2025.11245885. All checks Yes; mainC2, additionalC1/C3/C4/C5. Actual experiments are SMAC games, not physical robotics. Centralized action-conditioned RSSM predicts observation vectors/reward/termination/available actions for imagined training; decentralized deployed actors use raw local observations and DSDN, while the training critic still uses model features. C3 covers tested short-history initialization (lengths1–4, chosen3), not indefinite persistence. Three-seed table reports corridor86.8(4.3)% at400k versusMARIE71.0(13.8)%; MARO is not best on every map. Parenthetical uncertainty type/evaluation aggregation is undefined. One3s_vs_3z hardware test reports1.3vs2.3ms and agent sizes0.08Mvs0.47M, not total training cost. Reporting/extraction caveat: clarify uncertainty/evaluation protocol, undefined input unit432vs15,360“nbyte” and per-agent/joint timing basis; numerical rolloutH/bufferK/activation threshold are absent. Keep raw values. Acknowledged post-peak overfitting and stochastic-SMACv2 divergence/collapse limit robustness claims. Personal verification pending; tool entry not confirmed.\nCurrent explicit team flag: No; retain the reporting caveat in Notes and qualify or omit affected numerical claims.",
+   "secs": 0,
+   "ts": "2026-12-08T16:44:05.460Z"
+  }
+ ],
+ "open_items": []
+}

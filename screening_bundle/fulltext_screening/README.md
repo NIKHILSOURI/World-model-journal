@@ -59,6 +59,17 @@ Agreed during full-text screening (16 November 2026). Apply them to your own pap
 | Mostly real-world video plus some synthetic or game data, with user camera navigation as the action | Include | I6 passes |
 | Passes every check but reports results weakly (e.g. pooled across environments) | Include; say "use with caution" in the note | I5 passes |
 
+Added at the joint review of flagged papers (14 December 2026):
+
+| Case | Ruling | Check |
+|---|---|---|
+| Robot-manipulation suites such as RLBench, even when simulated | Out of scope; the MuJoCo ruling covers control benchmarks only | I6 fails (E6) |
+| Abstract game-theory or networked-control settings (Markov, graphon or graphical games) with no game, virtual world or standard benchmark, including theory-only papers | Out of scope; domain is checked before evaluation | I6 fails (E6) |
+| Only real recorded video, with no game or synthetic data | Out of scope | I6 fails (E6) |
+| Full-length peer-reviewed workshop papers | Full papers | I1 passes |
+| Benchmark papers that evaluate standard learned world models (e.g. DreamerV3, TD-MPC2) | Include | I4 passes |
+| Scene or world expansion that runs automatically, never driven by an agent's or user's action | No meaningful interaction | I4 fails (E4) |
+
 ## Picking the category
 
 | Key | Category | Pick it when the main contribution is... | Contribution in the paper |
